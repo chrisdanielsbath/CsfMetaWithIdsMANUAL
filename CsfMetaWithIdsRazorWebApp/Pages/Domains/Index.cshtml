@@ -1,0 +1,64 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Domains.IndexModel
+
+@{
+    ViewData["Title"] = "Domains";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    Domains
+</p>
+<h1>Domains</h1>
+<p>
+    <a asp-page="Create" asp-route-modelId="@Model.ModelId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Domains[0].DomainName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Domains[0].DomainType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Domains[0].DomainDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Domains[0].BasedOnDomainValueString)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Domains[0].ExampleValueAsString)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Domains)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.DomainName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DomainType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DomainDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BasedOnDomainValueString)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ExampleValueAsString)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-domainId="@item.DomainId">Details</a> |
+                <a asp-page="./Edit" asp-route-domainId="@item.DomainId">Edit</a> |
+                <a asp-page="./Delete" asp-route-domainId="@item.DomainId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

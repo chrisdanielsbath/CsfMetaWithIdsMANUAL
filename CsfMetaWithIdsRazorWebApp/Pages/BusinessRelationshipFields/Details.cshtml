@@ -1,0 +1,68 @@
+@page "/BusinessRelationshipFields/{businessRelationshipFieldId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.BusinessRelationshipFields.DetailsModel
+
+@{
+    ViewData["Title"] = "BusinessRelationshipField Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">BusinessRelationshipFields</a> &gt;
+    @Model.BusinessRelationshipField.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.BusinessRelationshipField.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-businessRelationshipFieldId="@Model.BusinessRelationshipField.BusinessRelationshipFieldId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="BusinessRelationshipField.BusinessRelationshipFieldId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="BusinessRelationshipField.BusinessRelationshipFieldId" class="control-label"></label>
+                <input asp-for="BusinessRelationshipField.BusinessRelationshipFieldId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessRelationshipField.RelationshipValueString" class="control-label"></label>
+                <input asp-for="BusinessRelationshipField.RelationshipValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessRelationshipField.ChildFieldValueString" class="control-label"></label>
+                <input asp-for="BusinessRelationshipField.ChildFieldValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessRelationshipField.ParentBusinessIndexFieldValueString" class="control-label"></label>
+                <input asp-for="BusinessRelationshipField.ParentBusinessIndexFieldValueString" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.BusinessRelationshipField.RelationshipValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.BusinessRelationshipField.RelationshipValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.BusinessRelationshipField.ChildFieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.BusinessRelationshipField.ChildFieldValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.BusinessRelationshipField.ParentBusinessIndexFieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.BusinessRelationshipField.ParentBusinessIndexFieldValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-businessRelationshipFieldId="@Model.BusinessRelationshipField.BusinessRelationshipFieldId">Edit</a> |
+    <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+</div>

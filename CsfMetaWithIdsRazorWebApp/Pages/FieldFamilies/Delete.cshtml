@@ -1,0 +1,49 @@
+@page "/FieldFamilies/{fieldFamilyId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.FieldFamilies.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete FieldFamily";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">FieldFamilies</a> &gt;
+    @Model.FieldFamily.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.FieldFamily.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.FieldFamily.EntityValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.FieldFamily.EntityValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.FieldFamily.FieldFamilyName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.FieldFamily.FieldFamilyName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.FieldFamily.FieldFamilySeqNo)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.FieldFamily.FieldFamilySeqNo)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="FieldFamily.FieldFamilyId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+        </div>
+    </form>
+</div>

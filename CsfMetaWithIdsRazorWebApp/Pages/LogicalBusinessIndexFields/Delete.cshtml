@@ -1,0 +1,50 @@
+@page "/LogicalBusinessIndexFields/{logicalBusinessIndexFieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalBusinessIndexFields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete LogicalBusinessField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">LogicalBusinessFields</a> &gt;
+    @Model.LogicalBusinessIndexField.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.LogicalBusinessIndexField.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalBusinessIndexField.IndexValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalBusinessIndexField.IndexValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalBusinessIndexField.FieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalBusinessIndexField.FieldValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalBusinessIndexField.SeqNo)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.LogicalBusinessIndexField.SeqNo)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="LogicalBusinessIndexField.LogicalBusinessIndexFieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-indexId="@Model.IndexId">Back to List</a>
+        </div>
+    </form>
+</div>

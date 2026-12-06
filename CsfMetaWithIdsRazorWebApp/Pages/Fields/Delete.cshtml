@@ -1,0 +1,140 @@
+@page "/Fields/{fieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Fields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete Field";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">Fields</a> &gt;
+    @Model.Field.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.Field.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Scalar Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.FieldName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.FieldName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.DbColumnName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.DbColumnName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.DomainValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Field.DomainValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsIdentity)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsIdentity)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.FieldDescription)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.FieldDescription)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.FieldLabel)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.FieldLabel)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.ExampleValueAsString)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.ExampleValueAsString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.FieldUsage)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.FieldUsage)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsScalarFieldToSerialiseInPersistenceModel)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsScalarFieldToSerialiseInPersistenceModel)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsScalarFieldToSerialiseInDomainModel)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsScalarFieldToSerialiseInDomainModel)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsSeqNoField)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsSeqNoField)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsDiscriminatorField)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsDiscriminatorField)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.FieldFamilyValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Field.FieldFamilyValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsXmlAttribute)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsXmlAttribute)
+        </dd>
+        <h4>Common Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.EntityValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Field.EntityValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsNullable)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsNullable)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.IsUpdatable)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.IsUpdatable)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Field.PropertySeq)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Field.PropertySeq)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="Field.FieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,53 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Indexes.IndexModel
+
+@{
+    ViewData["Title"] = "Indexes";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    Indexes
+</p>
+<h1>Indexes</h1>
+<p>
+    <a asp-page="Create" asp-route-entityId="@Model.EntityId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Indexes[0].IndexName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Indexes[0].DbIndexName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Indexes[0].IndexType)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Indexes)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.IndexName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DbIndexName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IndexType)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-indexId="@item.IndexId">Details</a> |
+                <a asp-page="./Edit" asp-route-indexId="@item.IndexId">Edit</a> |
+                <a asp-page="./Delete" asp-route-indexId="@item.IndexId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

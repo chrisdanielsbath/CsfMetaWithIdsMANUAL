@@ -1,0 +1,193 @@
+{
+  "Models": [
+    {
+      "ModelName": "MyModel",
+      "ModelPurpose": "Blueprint",
+      "DefaultStringLength": 200,
+      "DataTypes": [
+        {
+          "DataTypeName": "MyDataType",
+          "SqlServerDataType": "binary",
+          "OracleDataType": "raw",
+          "MySqlDataType": "binary",
+          "MongoDbDataType": "binData",
+          "DotNetDataType": "byte[]",
+          "JavaDataType": "byte[]",
+          "XmlDataType": "xs:base64Binary",
+          "ExampleValueAsString": "a1b2c3d4",
+          "JsonDataType": "String",
+          "JsonFormat": "date-time",
+          "OpenApiDataType": "String",
+          "OpenApiFormat": "date-time",
+          "ErsDataType": "BINARY",
+          "BasicDataType": "Binary",
+          "MinLength": 1,
+          "MaxLength": 4000,
+          "MinValue": 1,
+          "MaxValue": 4000,
+          "TotalDigits": 5,
+          "DecimalPlaces": 2,
+          "DatePrecision": 7,
+          "HasLength": true,
+          "HasTotalDigits": true,
+          "HasDecimalPlaces": true,
+          "HasIdentity": true,
+          "HasDatePrecision": true
+        }
+      ],
+      "Enumerations": [
+        {
+          "EnumerationName": "MyEnumeration",
+          "EnumerationDescription": "My Enumeration Description",
+          "DataTypeName": "MyDataType",
+          "EnumeratedValues": [
+            {
+              "EnumeratedValue": "MyValue",
+              "EnumeratedValueDescription": "My Enumerated Value Description"
+            }
+          ]
+        }
+      ],
+      "Domains": [
+        {
+          "DomainName": "MyDomain",
+          "DomainType": "Restriction",
+          "DomainDescription": "MyDomainDescription",
+          "DataTypeName": "MyDataType",
+          "EnumerationName": "MyEnumeration",
+          "BasedOnDomainName": "xs:string",
+          "ExampleValueAsString": "a1b2c3d4",
+          "MinLength": 1,
+          "MaxLength": 4000,
+          "MinValue": 1,
+          "MaxValue": 4000,
+          "TotalDigits": 5,
+          "DecimalPlaces": 2,
+          "DatePrecision": 7
+        }
+      ],
+      "Entities": [
+        {
+          "EntityName": "MyEntity",
+          "DbSchemaName": "dbo",
+          "DbTableName": "MyTable",
+          "EntityDescription": "A real-world thing",
+          "IsCollectionItem": true,
+          "ToStringExpression": "{x.}FirstField",
+          "IsCreatable": true,
+          "IsUpdatable": true,
+          "IsDeletable": true,
+          "Includes": [
+            "{x.}ParentEntity"
+          ],
+          "FieldFamilies": [
+            "MyFieldFamily"
+          ],
+          "SubTypes": [
+            {
+              "SubTypeName": "MySubType",
+              "SubTypeSeqNo": 1,
+              "SubTypeFieldFamilies": [
+                "MyFieldFamily"
+              ]
+            }
+          ],
+          "Fields": [
+            {
+              "FieldName": "MyField",
+              "DbColumnName": "MyColumnName",
+              "DomainName": "MyDomain",
+              "IsNullable": true,
+              "IsIdentity": true,
+              "IsUpdatable": true,
+              "FieldDescription": "The description of this field",
+              "FieldLabel": "My Field Label",
+              "ExampleValueAsString": "a1b2c3d4",
+              "FieldUsage": "Common",
+              "IsScalarFieldToSerialiseInPersistenceModel": true,
+              "IsScalarFieldToSerialiseInDomainModel": true,
+              "IsSeqNoField": true,
+              "IsDiscriminatorField": true,
+              "FieldFamilyName": "MyFieldFamily",
+              "PropertySeq": 1,
+              "IsXmlAttribute": true
+            }
+          ],
+          "Indexes": [
+            {
+              "IndexName": "MyIndex",
+              "DbIndexName": "PK_Address",
+              "IndexType": "PrimaryKeyLogicalKey",
+              "IndexFields": [
+                "MyField"
+              ],
+              "LogicalIndexFields": [
+                "MyField"
+              ],
+              "LogicalBusinessFields": [
+                "MyField"
+              ],
+              "BusinessFields": [
+                "MyField"
+              ]
+            }
+          ]
+        }
+      ],
+      "Relationships": [
+        {
+          "RelationshipName": "MyRelationship",
+          "DbForeignKeyName": "FK_Child_Parent",
+          "ChildCollectionName": "Children",
+          "ChildItemName": "Child",
+          "ChildPropertySeq": 2,
+          "ChildPropertyDescription": "The children",
+          "ChildVerbPhrase": "is referenced by",
+          "ChildQualifier": "string",
+          "ChildEntityName": "MyChildEntity",
+          "ParentPropertyName": "Parent",
+          "ParentPropertyDescription": "The parent",
+          "ParentPropertySeq": 2,
+          "ParentVerbPhrase": "references",
+          "ParentQualifier": "string",
+          "ParentEntityName": "MyParentEntity",
+          "ParentIndexName": "PkParent",
+          "ChildFieldFamilyName": "MyFieldFamily",
+          "ParentFieldFamilyName": "MyFieldFamily",
+          "GrandparentQualifier": "string",
+          "ConceptualRelationshipType": "UniqueContainer",
+          "IsPropagating": true,
+          "MinOccurrences": 5,
+          "MaxOccurrences": 5,
+          "SelectorType": "Dropdown",
+          "RelationshipType": "ParentChild",
+          "OutputExplicitXmlCollectionElement": true,
+          "RelationshipFields": [
+            {
+              "ChildFieldName": "MyChildField",
+              "ParentFieldName": "MyParentField"
+            }
+          ],
+          "LogicalRelationshipFields": [
+            {
+              "ChildFieldName": "MyChildField",
+              "ParentFieldName": "MyParentField"
+            }
+          ],
+          "LogicalBusinessRelationshipFields": [
+            {
+              "ChildFieldName": "MyChildField",
+              "ParentFieldName": "MyParentField"
+            }
+          ],
+          "BusinessRelationshipFields": [
+            {
+              "ChildFieldName": "MyChildField",
+              "ParentFieldName": "MyParentField"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

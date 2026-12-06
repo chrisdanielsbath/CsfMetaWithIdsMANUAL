@@ -1,0 +1,3872 @@
+{
+  "ModelName": "CsfMetaModel",
+  "DefaultStringLength": 200,
+  "DataTypes": [
+    {
+      "DataTypeName": "binary",
+      "SqlServerDataType": "binary",
+      "OracleDataType": "raw",
+      "MySqlDataType": "binary",
+      "MongoDbDataType": "binData",
+      "DotNetDataType": "byte[]",
+      "JavaDataType": "byte[]",
+      "XmlDataType": "xs:base64Binary",
+      "ExampleValueAsString": "a1b2c3d4",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "byte",
+      "ErsDataType": "BINARY",
+      "BasicDataType": "Binary",
+      "MaxLength": 4000,
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "bit",
+      "SqlServerDataType": "bit",
+      "OracleDataType": "number",
+      "MySqlDataType": "bool",
+      "MongoDbDataType": "number",
+      "DotNetDataType": "bool",
+      "JavaDataType": "Boolean",
+      "XmlDataType": "xs:boolean",
+      "ExampleValueAsString": "1",
+      "JsonDataType": "Boolean",
+      "OpenApiDataType": "Boolean",
+      "ErsDataType": "BIT",
+      "BasicDataType": "Boolean"
+    },
+    {
+      "DataTypeName": "blob",
+      "SqlServerDataType": "varbinary",
+      "OracleDataType": "blob",
+      "MySqlDataType": "longblob",
+      "MongoDbDataType": "binData",
+      "DotNetDataType": "byte[]",
+      "JavaDataType": "byte[]",
+      "XmlDataType": "xs:base64Binary",
+      "ExampleValueAsString": "a1b2c3d4",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "byte",
+      "ErsDataType": "VARBINARY_slash_BLOB",
+      "BasicDataType": "Binary",
+      "MaxLength": 4000,
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "byte",
+      "SqlServerDataType": "tinyint",
+      "OracleDataType": "number",
+      "MySqlDataType": "tinyint",
+      "MongoDbDataType": "int",
+      "DotNetDataType": "byte",
+      "JavaDataType": "Byte",
+      "XmlDataType": "xs:byte",
+      "ExampleValueAsString": "255",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Integer",
+      "OpenApiFormat": "int32",
+      "ErsDataType": "TINYINT",
+      "BasicDataType": "Integer",
+      "HasIdentity": true
+    },
+    {
+      "DataTypeName": "datetime",
+      "SqlServerDataType": "datetime2",
+      "OracleDataType": "timestamp",
+      "MySqlDataType": "datetime",
+      "MongoDbDataType": "date",
+      "DotNetDataType": "DateTime",
+      "JavaDataType": "java.sql.Date",
+      "XmlDataType": "xs:dateTime",
+      "ExampleValueAsString": "1900-01-01T00:00:00Z",
+      "JsonDataType": "String",
+      "JsonFormat": "date-time",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "date-time",
+      "ErsDataType": "DATETIMN",
+      "BasicDataType": "Date",
+      "DatePrecision": 7,
+      "HasDatePrecision": true
+    },
+    {
+      "DataTypeName": "datetimeoffset",
+      "SqlServerDataType": "datetimeoffset",
+      "OracleDataType": "timestamp with time zone",
+      "MySqlDataType": "datetime",
+      "MongoDbDataType": "date",
+      "DotNetDataType": "DateTimeOffset",
+      "JavaDataType": "java.sql.Timestamp",
+      "XmlDataType": "xs:dateTime",
+      "ExampleValueAsString": "1900-01-01T00:00:00Z",
+      "JsonDataType": "String",
+      "JsonFormat": "date-time",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "date-time",
+      "ErsDataType": "DATETIMEOFFSET",
+      "BasicDataType": "Date",
+      "DatePrecision": 7,
+      "HasDatePrecision": true
+    },
+    {
+      "DataTypeName": "decimal",
+      "SqlServerDataType": "decimal",
+      "OracleDataType": "number",
+      "MySqlDataType": "decimal",
+      "MongoDbDataType": "decimal",
+      "DotNetDataType": "decimal",
+      "JavaDataType": "Double",
+      "XmlDataType": "xs:decimal",
+      "ExampleValueAsString": "1.234",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Number",
+      "ErsDataType": "DECIMAL",
+      "BasicDataType": "Decimal",
+      "TotalDigits": 18,
+      "DecimalPlaces": 3,
+      "HasTotalDigits": true,
+      "HasDecimalPlaces": true,
+      "HasIdentity": true
+    },
+    {
+      "DataTypeName": "double",
+      "SqlServerDataType": "float",
+      "OracleDataType": "double",
+      "MySqlDataType": "double",
+      "MongoDbDataType": "double",
+      "DotNetDataType": "double",
+      "JavaDataType": "Double",
+      "XmlDataType": "xs:double",
+      "ExampleValueAsString": "1.234",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Number",
+      "OpenApiFormat": "double",
+      "ErsDataType": "DOUBLE_PRECISION",
+      "BasicDataType": "Decimal"
+    },
+    {
+      "DataTypeName": "float",
+      "SqlServerDataType": "real",
+      "OracleDataType": "float",
+      "MySqlDataType": "float",
+      "MongoDbDataType": "double",
+      "DotNetDataType": "float",
+      "JavaDataType": "Float",
+      "XmlDataType": "xs:float",
+      "ExampleValueAsString": "1.234",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Number",
+      "OpenApiFormat": "float",
+      "ErsDataType": "REAL_slash_SMALLFLOAT",
+      "BasicDataType": "Decimal"
+    },
+    {
+      "DataTypeName": "int16",
+      "SqlServerDataType": "smallint",
+      "OracleDataType": "number",
+      "MySqlDataType": "smallint",
+      "MongoDbDataType": "int",
+      "DotNetDataType": "short",
+      "JavaDataType": "Short",
+      "XmlDataType": "xs:short",
+      "ExampleValueAsString": "32767",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Integer",
+      "OpenApiFormat": "int32",
+      "ErsDataType": "SMALLINT",
+      "BasicDataType": "Integer",
+      "HasIdentity": true
+    },
+    {
+      "DataTypeName": "int32",
+      "SqlServerDataType": "int",
+      "OracleDataType": "number",
+      "MySqlDataType": "int",
+      "MongoDbDataType": "long",
+      "DotNetDataType": "int",
+      "JavaDataType": "Integer",
+      "XmlDataType": "xs:int",
+      "ExampleValueAsString": "2147483647",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Integer",
+      "OpenApiFormat": "int32",
+      "ErsDataType": "INTEGER",
+      "BasicDataType": "Integer",
+      "HasIdentity": true
+    },
+    {
+      "DataTypeName": "int64",
+      "SqlServerDataType": "bigint",
+      "OracleDataType": "number",
+      "MySqlDataType": "bigint",
+      "MongoDbDataType": "decimal",
+      "DotNetDataType": "long",
+      "JavaDataType": "Long",
+      "XmlDataType": "xs:integer",
+      "ExampleValueAsString": "9223372036854775807",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Integer",
+      "OpenApiFormat": "int64",
+      "ErsDataType": "BIGINT",
+      "BasicDataType": "Integer",
+      "HasIdentity": true
+    },
+    {
+      "DataTypeName": "numeric",
+      "SqlServerDataType": "numeric",
+      "OracleDataType": "number",
+      "MySqlDataType": "decimal",
+      "MongoDbDataType": "decimal",
+      "DotNetDataType": "decimal",
+      "JavaDataType": "Double",
+      "XmlDataType": "xs:decimal",
+      "ExampleValueAsString": "1.234",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Number",
+      "ErsDataType": "NUMERIC",
+      "BasicDataType": "Decimal",
+      "TotalDigits": 18,
+      "DecimalPlaces": 3,
+      "HasTotalDigits": true,
+      "HasDecimalPlaces": true,
+      "HasIdentity": true
+    },
+    {
+      "DataTypeName": "sqlchar",
+      "SqlServerDataType": "char",
+      "OracleDataType": "char",
+      "MySqlDataType": "char",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "String",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "string",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "CHAR",
+      "BasicDataType": "String",
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "sqldate",
+      "SqlServerDataType": "date",
+      "OracleDataType": "date",
+      "MySqlDataType": "date",
+      "MongoDbDataType": "date",
+      "DotNetDataType": "DateTime",
+      "JavaDataType": "java.sql.Date",
+      "XmlDataType": "xs:date",
+      "ExampleValueAsString": "1900-01-01",
+      "JsonDataType": "String",
+      "JsonFormat": "date",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "date",
+      "ErsDataType": "DATE",
+      "BasicDataType": "Date"
+    },
+    {
+      "DataTypeName": "sqldatetime",
+      "SqlServerDataType": "datetime",
+      "OracleDataType": "date",
+      "MySqlDataType": "datetime",
+      "MongoDbDataType": "date",
+      "DotNetDataType": "DateTime",
+      "JavaDataType": "java.sql.Date",
+      "XmlDataType": "xs:dateTime",
+      "ExampleValueAsString": "1900-01-01T00:00:00Z",
+      "JsonDataType": "String",
+      "JsonFormat": "date-time",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "date-time",
+      "ErsDataType": "DATETIME",
+      "BasicDataType": "Date"
+    },
+    {
+      "DataTypeName": "sqlmoney",
+      "SqlServerDataType": "money",
+      "OracleDataType": "number",
+      "MySqlDataType": "decimal",
+      "MongoDbDataType": "decimal",
+      "DotNetDataType": "decimal",
+      "JavaDataType": "Double",
+      "XmlDataType": "xs:decimal",
+      "ExampleValueAsString": "1.23",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Number",
+      "ErsDataType": "MONEY",
+      "BasicDataType": "Decimal"
+    },
+    {
+      "DataTypeName": "sqlnchar",
+      "SqlServerDataType": "nchar",
+      "OracleDataType": "nchar",
+      "MySqlDataType": "char",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "String",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "string",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "NCHAR",
+      "BasicDataType": "String",
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "sqlntext",
+      "SqlServerDataType": "ntext",
+      "OracleDataType": "nclob",
+      "MySqlDataType": "text",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "String",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "string",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "NTEXT_slash_LONG_NVARCHAR",
+      "BasicDataType": "String"
+    },
+    {
+      "DataTypeName": "sqlrowversion",
+      "SqlServerDataType": "rowversion",
+      "OracleDataType": "ora-ROWSCN",
+      "MySqlDataType": "varbinary",
+      "MongoDbDataType": "binData",
+      "DotNetDataType": "byte[]",
+      "JavaDataType": "byte[]",
+      "XmlDataType": "xs:base64Binary",
+      "ExampleValueAsString": "a1b2c3d4",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "byte",
+      "ErsDataType": "ROWVERSION",
+      "BasicDataType": "Binary"
+    },
+    {
+      "DataTypeName": "sqlsmalldatetime",
+      "SqlServerDataType": "smalldatetime",
+      "OracleDataType": "date",
+      "MySqlDataType": "datetime",
+      "MongoDbDataType": "date",
+      "DotNetDataType": "DateTime",
+      "JavaDataType": "java.sql.Date",
+      "XmlDataType": "xs:dateTime",
+      "ExampleValueAsString": "1900-01-01T00:00:00Z",
+      "JsonDataType": "String",
+      "JsonFormat": "date-time",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "date-time",
+      "ErsDataType": "SMALLDATETIME",
+      "BasicDataType": "Date"
+    },
+    {
+      "DataTypeName": "sqlsmallmoney",
+      "SqlServerDataType": "smallmoney",
+      "OracleDataType": "number",
+      "MySqlDataType": "decimal",
+      "MongoDbDataType": "decimal",
+      "DotNetDataType": "decimal",
+      "JavaDataType": "Double",
+      "XmlDataType": "xs:decimal",
+      "ExampleValueAsString": "1.23",
+      "JsonDataType": "Number",
+      "OpenApiDataType": "Number",
+      "ErsDataType": "SMALLMONEY",
+      "BasicDataType": "Decimal"
+    },
+    {
+      "DataTypeName": "sqltext",
+      "SqlServerDataType": "text",
+      "OracleDataType": "clob",
+      "MySqlDataType": "text",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "String",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "string",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "TEXT",
+      "BasicDataType": "String"
+    },
+    {
+      "DataTypeName": "sqltime",
+      "SqlServerDataType": "time",
+      "OracleDataType": "date",
+      "MySqlDataType": "time",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "TimeSpan",
+      "JavaDataType": "java.sql.Time",
+      "XmlDataType": "xs:time",
+      "ExampleValueAsString": "00:00:00",
+      "JsonDataType": "String",
+      "JsonFormat": "time",
+      "OpenApiDataType": "String",
+      "ErsDataType": "TIME_slash_DATETIME",
+      "BasicDataType": "Date",
+      "DatePrecision": 7,
+      "HasDatePrecision": true
+    },
+    {
+      "DataTypeName": "sqluniqueidentifier",
+      "SqlServerDataType": "uniqueidentifier",
+      "OracleDataType": "raw",
+      "MySqlDataType": "varbinary",
+      "MongoDbDataType": "binData",
+      "DotNetDataType": "System.Guid",
+      "JavaDataType": "byte[]",
+      "XmlDataType": "xs:base64Binary",
+      "ExampleValueAsString": "a1b2c3d4",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "byte",
+      "ErsDataType": "UNIQUEID",
+      "BasicDataType": "Binary"
+    },
+    {
+      "DataTypeName": "sqlvariant",
+      "SqlServerDataType": "sql-variant",
+      "OracleDataType": "long raw",
+      "MySqlDataType": "varbinary",
+      "MongoDbDataType": "binData",
+      "DotNetDataType": "object",
+      "JavaDataType": "byte[]",
+      "XmlDataType": "xs:base64Binary",
+      "ExampleValueAsString": "anything",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "byte",
+      "ErsDataType": "VARIANT",
+      "BasicDataType": "Binary"
+    },
+    {
+      "DataTypeName": "string",
+      "SqlServerDataType": "nvarchar",
+      "OracleDataType": "nvarchar2",
+      "MySqlDataType": "varchar",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "String",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "string",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "NVARCHAR",
+      "BasicDataType": "String",
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "varbinary",
+      "SqlServerDataType": "varbinary",
+      "OracleDataType": "long raw",
+      "MySqlDataType": "varbinary",
+      "MongoDbDataType": "binData",
+      "DotNetDataType": "byte[]",
+      "JavaDataType": "byte[]",
+      "XmlDataType": "xs:base64Binary",
+      "ExampleValueAsString": "a1b2c3d4",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "OpenApiFormat": "byte",
+      "ErsDataType": "VARBINARY_slash_BLOB",
+      "BasicDataType": "Binary",
+      "MaxLength": 4000,
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "varchar",
+      "SqlServerDataType": "varchar",
+      "OracleDataType": "varchar2",
+      "MySqlDataType": "varchar",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "String",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "string",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "VARCHAR",
+      "BasicDataType": "String",
+      "HasLength": true
+    },
+    {
+      "DataTypeName": "xml",
+      "SqlServerDataType": "xml",
+      "OracleDataType": "xmltype",
+      "MySqlDataType": "text",
+      "MongoDbDataType": "string",
+      "DotNetDataType": "string",
+      "JavaDataType": "java.sql.SQLXML",
+      "XmlDataType": "xs:string",
+      "ExampleValueAsString": "<tag>content</tag>",
+      "JsonDataType": "String",
+      "OpenApiDataType": "String",
+      "ErsDataType": "XML",
+      "BasicDataType": "Xml"
+    }
+  ],
+  "Enumerations": [
+    {
+      "EnumerationName": "BasicDataType",
+      "EnumerationDescription": "The logical data type",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "String",
+          "EnumeratedValueDescription": "Accepts textual values"
+        },
+        {
+          "EnumeratedValue": "Integer",
+          "EnumeratedValueDescription": "Accepts integer values"
+        },
+        {
+          "EnumeratedValue": "Decimal",
+          "EnumeratedValueDescription": "Accepts decimal values"
+        },
+        {
+          "EnumeratedValue": "Date",
+          "EnumeratedValueDescription": "Accepts datetime values"
+        },
+        {
+          "EnumeratedValue": "Boolean",
+          "EnumeratedValueDescription": "Accepts Boolean values"
+        },
+        {
+          "EnumeratedValue": "Binary",
+          "EnumeratedValueDescription": "Accepts binary values"
+        },
+        {
+          "EnumeratedValue": "Xml",
+          "EnumeratedValueDescription": "Accepts XML values"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "ConceptualRelationshipType",
+      "EnumerationDescription": "The type of relationship to be used within conceptual models",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "UniqueContainer",
+          "EnumeratedValueDescription": "The secondary entity forms part of the unique identifier for the primary entity, and acts as the unique container when the model is expressed in a hierarchical structure"
+        },
+        {
+          "EnumeratedValue": "Identifying",
+          "EnumeratedValueDescription": "The secondary entity forms part of the unique identifier for the primary entity, but does not act as the unique container"
+        },
+        {
+          "EnumeratedValue": "Descriptive",
+          "EnumeratedValueDescription": "The secondary entity provides non-identifying, descriptive detail about the primary entity"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "DomainType",
+      "EnumerationDescription": "The type of domain.  This can be a) a Basic domain, b) a domain corresponding to an Enumeration or, c) a domain that is based on another domain, placing Restrictions upon the allowable values",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "Basic",
+          "EnumeratedValueDescription": "The domain is a Basic domain, corresponding to a regular data type"
+        },
+        {
+          "EnumeratedValue": "Enumeration",
+          "EnumeratedValueDescription": "The domain only accepts values from a constrained vocabulary (aka an Enumeration)"
+        },
+        {
+          "EnumeratedValue": "Restriction",
+          "EnumeratedValueDescription": "The domain only accepts values that meet specific criteria, e.g. in terms of size and range"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "ErsDataType",
+      "EnumerationDescription": "The data type that is used within ER/Studio",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "BIGINT",
+          "EnumeratedValueDescription": "64 bit integer"
+        },
+        {
+          "EnumeratedValue": "BINARY",
+          "EnumeratedValueDescription": "Binary value"
+        },
+        {
+          "EnumeratedValue": "BIT",
+          "EnumeratedValueDescription": "Single bit, 0 or 1"
+        },
+        {
+          "EnumeratedValue": "CHAR",
+          "EnumeratedValueDescription": "Fixed length string of 1 or more characters"
+        },
+        {
+          "EnumeratedValue": "COUNTER",
+          "EnumeratedValueDescription": "Integer"
+        },
+        {
+          "EnumeratedValue": "DATE",
+          "EnumeratedValueDescription": "Date"
+        },
+        {
+          "EnumeratedValue": "DATETIME",
+          "EnumeratedValueDescription": "Date and Time"
+        },
+        {
+          "EnumeratedValue": "DATETIMEOFFSET",
+          "EnumeratedValueDescription": "Date, Time and Timezone"
+        },
+        {
+          "EnumeratedValue": "DATETIMN",
+          "EnumeratedValueDescription": "Date and Time (nullable)"
+        },
+        {
+          "EnumeratedValue": "DECIMAL",
+          "EnumeratedValueDescription": "Decimal"
+        },
+        {
+          "EnumeratedValue": "DECIMALN",
+          "EnumeratedValueDescription": "Decimal (nullable)"
+        },
+        {
+          "EnumeratedValue": "DOUBLE_PRECISION",
+          "EnumeratedValueDescription": "Double precision floating point number"
+        },
+        {
+          "EnumeratedValue": "FLOAT",
+          "EnumeratedValueDescription": "Single precision floating point number"
+        },
+        {
+          "EnumeratedValue": "FLOATN",
+          "EnumeratedValueDescription": "Single precision floating point number (nullable)"
+        },
+        {
+          "EnumeratedValue": "GEOGRAPHY",
+          "EnumeratedValueDescription": "Location on the Earth"
+        },
+        {
+          "EnumeratedValue": "GEOMETRY",
+          "EnumeratedValueDescription": "Location within a flat Euclidean co-ordinate system"
+        },
+        {
+          "EnumeratedValue": "HIERARCHYID",
+          "EnumeratedValueDescription": "Identifier of a node within a hierarchy"
+        },
+        {
+          "EnumeratedValue": "IMAGE_slash_LONG_BINARY",
+          "EnumeratedValueDescription": "Binary Large Object"
+        },
+        {
+          "EnumeratedValue": "INTEGER",
+          "EnumeratedValueDescription": "Integer"
+        },
+        {
+          "EnumeratedValue": "INTERVAL",
+          "EnumeratedValueDescription": "A duration"
+        },
+        {
+          "EnumeratedValue": "INTN",
+          "EnumeratedValueDescription": "Integer (nullable)"
+        },
+        {
+          "EnumeratedValue": "LONG_VARCHAR",
+          "EnumeratedValueDescription": "Long variable-length string of character data"
+        },
+        {
+          "EnumeratedValue": "MLSLABEL_slash_VARCHAR",
+          "EnumeratedValueDescription": "Operating System Label"
+        },
+        {
+          "EnumeratedValue": "MONEY",
+          "EnumeratedValueDescription": "Money"
+        },
+        {
+          "EnumeratedValue": "MONEYN",
+          "EnumeratedValueDescription": "Money (nullable)"
+        },
+        {
+          "EnumeratedValue": "NCHAR",
+          "EnumeratedValueDescription": "Fixed length string of 1 or more Unicode characters"
+        },
+        {
+          "EnumeratedValue": "NTEXT_slash_LONG_NVARCHAR",
+          "EnumeratedValueDescription": "Text (Unicode)"
+        },
+        {
+          "EnumeratedValue": "NUMERIC",
+          "EnumeratedValueDescription": "Numeric"
+        },
+        {
+          "EnumeratedValue": "NUMERICN",
+          "EnumeratedValueDescription": "Numeric (nullable)"
+        },
+        {
+          "EnumeratedValue": "NVARCHAR",
+          "EnumeratedValueDescription": "Variable length string of Unicode characters"
+        },
+        {
+          "EnumeratedValue": "PICTURE",
+          "EnumeratedValueDescription": "Picture"
+        },
+        {
+          "EnumeratedValue": "REAL_slash_SMALLFLOAT",
+          "EnumeratedValueDescription": "Floating point number"
+        },
+        {
+          "EnumeratedValue": "ROWID_slash_VARCHAR",
+          "EnumeratedValueDescription": "ROWID"
+        },
+        {
+          "EnumeratedValue": "ROWVERSION",
+          "EnumeratedValueDescription": "ROWVERSION"
+        },
+        {
+          "EnumeratedValue": "SERIAL_slash_INTEGER",
+          "EnumeratedValueDescription": "Serial/Integer"
+        },
+        {
+          "EnumeratedValue": "SMALLDATETIME",
+          "EnumeratedValueDescription": "Date and Time"
+        },
+        {
+          "EnumeratedValue": "SMALLINT",
+          "EnumeratedValueDescription": "16 bit integer"
+        },
+        {
+          "EnumeratedValue": "SMALLMONEY",
+          "EnumeratedValueDescription": "Money"
+        },
+        {
+          "EnumeratedValue": "TEXT",
+          "EnumeratedValueDescription": "Text"
+        },
+        {
+          "EnumeratedValue": "TIME_slash_DATETIME",
+          "EnumeratedValueDescription": "Date and Time"
+        },
+        {
+          "EnumeratedValue": "TIMESTAMP_slash_DATE",
+          "EnumeratedValueDescription": "Timestamp"
+        },
+        {
+          "EnumeratedValue": "TINYINT",
+          "EnumeratedValueDescription": "8 bit integer"
+        },
+        {
+          "EnumeratedValue": "UNIQUEID",
+          "EnumeratedValueDescription": "Unique Identifier"
+        },
+        {
+          "EnumeratedValue": "VARBINARY_slash_BLOB",
+          "EnumeratedValueDescription": "Binary Large Object"
+        },
+        {
+          "EnumeratedValue": "VARCHAR",
+          "EnumeratedValueDescription": "Variable length string of characters"
+        },
+        {
+          "EnumeratedValue": "VARIANT",
+          "EnumeratedValueDescription": "Variant"
+        },
+        {
+          "EnumeratedValue": "XML",
+          "EnumeratedValueDescription": "XML"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "FieldUsage",
+      "EnumerationDescription": "Reflects the way in which the field should be implemented within each model",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "Common",
+          "EnumeratedValueDescription": "The field should appear in both Domain models and Persistence models, as a physical field"
+        },
+        {
+          "EnumeratedValue": "Implied",
+          "EnumeratedValueDescription": "The field should appear in both Domain models and Persistence models, as an implied field"
+        },
+        {
+          "EnumeratedValue": "PersistenceOnly",
+          "EnumeratedValueDescription": "The field should appear in Persistence models only, as a physical field "
+        },
+        {
+          "EnumeratedValue": "ImpliedInPersistenceOnly",
+          "EnumeratedValueDescription": "The field should appear in Persistence models only, as an implied field"
+        },
+        {
+          "EnumeratedValue": "ImpliedInPersistence",
+          "EnumeratedValueDescription": "The field should appear as a physical field with Domain models, but should appear as an implied field within Persistence models"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "IndexFieldType",
+      "EnumerationDescription": "The type of index field",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "IndexField",
+          "EnumeratedValueDescription": "A field within the standard variant of the Index"
+        },
+        {
+          "EnumeratedValue": "LogicalIndexField",
+          "EnumeratedValueDescription": "A field within the logical variant of the Index"
+        },
+        {
+          "EnumeratedValue": "LogicalBusinessField",
+          "EnumeratedValueDescription": "A business field within the logical business variant of the Index"
+        },
+        {
+          "EnumeratedValue": "BusinessField",
+          "EnumeratedValueDescription": "A field within the business variant of the Index"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "IndexType",
+      "EnumerationDescription": "The type of index",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "InversionEntry",
+          "EnumeratedValueDescription": "The index is used to boost query performance"
+        },
+        {
+          "EnumeratedValue": "PrimaryKey",
+          "EnumeratedValueDescription": "The index is used to uniquely identify each record, and is used as the primary key.  A separate logical key index exists"
+        },
+        {
+          "EnumeratedValue": "PrimaryKeyLogicalKey",
+          "EnumeratedValueDescription": "The index is used to uniquely identify each record, and is used as both the primary key and the logical key"
+        },
+        {
+          "EnumeratedValue": "AlternateKey",
+          "EnumeratedValueDescription": "The index can be used to uniquely identify each record, but is not used as the primary key or logical key"
+        },
+        {
+          "EnumeratedValue": "AlternateKeyLogicalKey",
+          "EnumeratedValueDescription": "The index can be used to uniquely identify each record, and is used as the logical key"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "JsonDataType",
+      "EnumerationDescription": "The data type used within JSON documents",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "String",
+          "EnumeratedValueDescription": "Accepts textual values"
+        },
+        {
+          "EnumeratedValue": "Number",
+          "EnumeratedValueDescription": "Accepts numeric values"
+        },
+        {
+          "EnumeratedValue": "Object",
+          "EnumeratedValueDescription": "Accepts objects"
+        },
+        {
+          "EnumeratedValue": "Array",
+          "EnumeratedValueDescription": "Accepts arrays"
+        },
+        {
+          "EnumeratedValue": "Boolean",
+          "EnumeratedValueDescription": "Accepts Boolean values"
+        },
+        {
+          "EnumeratedValue": "Null",
+          "EnumeratedValueDescription": "Accepts the value null"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "ModelPurpose",
+      "EnumerationDescription": "The purpose for which the model has been created.  This can be either a) to act as a Blueprint, b) to describe structures used for Persistence, c) to describe a Domain, or d) to describe a Presentation layer",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "Blueprint",
+          "EnumeratedValueDescription": "The model is designed to serve as a blueprint, from which persistence and domain models can be derived"
+        },
+        {
+          "EnumeratedValue": "Persistence",
+          "EnumeratedValueDescription": "The model describes the structure of the data which will be persisted, and therefore includes persistence-only concerns such as internal identifiers"
+        },
+        {
+          "EnumeratedValue": "Domain",
+          "EnumeratedValueDescription": "The model describes the structure of the data that will be meaningful to business users, and therefore excludes persistence-only concerns such as internal identifiers"
+        },
+        {
+          "EnumeratedValue": "Presentation",
+          "EnumeratedValueDescription": "The model describes the structure in which data will be presented, and therefore seeks to include only the information that is visible to the end-user (as far as possible)"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "ModelStyle",
+      "EnumerationDescription": "The style of model.  This can be a) a Relational model, b) a Hierarchical model or c) a Fully Normalised model",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "Relational",
+          "EnumeratedValueDescription": "The model is a Relational model, reflecting all relationships between entities"
+        },
+        {
+          "EnumeratedValue": "Hierarchical",
+          "EnumeratedValueDescription": "The model is a Hierarchical model, reflecting only those relationships between entities that are expressed through nesting"
+        },
+        {
+          "EnumeratedValue": "FullyNormalised",
+          "EnumeratedValueDescription": "The model is a Fully Normalised, generalised model, in which many-to-many tables are used extensively"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "OpenApiDataType",
+      "EnumerationDescription": "The data type used within Open API specifications",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "String",
+          "EnumeratedValueDescription": "Accepts textual values"
+        },
+        {
+          "EnumeratedValue": "Number",
+          "EnumeratedValueDescription": "Accepts numeric values"
+        },
+        {
+          "EnumeratedValue": "Integer",
+          "EnumeratedValueDescription": "Accepts integer values"
+        },
+        {
+          "EnumeratedValue": "Boolean",
+          "EnumeratedValueDescription": "Accepts Boolean values"
+        },
+        {
+          "EnumeratedValue": "Array",
+          "EnumeratedValueDescription": "Accepts arrays"
+        },
+        {
+          "EnumeratedValue": "Object",
+          "EnumeratedValueDescription": "Accepts objects"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "RelationshipDirection",
+      "EnumerationDescription": "The direction which is being considered when describing a relationship (to be used as an argument within functions)",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "ToPrimary",
+          "EnumeratedValueDescription": "Consider the primary entity's role with respect to the secondary entity"
+        },
+        {
+          "EnumeratedValue": "ToSecondary",
+          "EnumeratedValueDescription": "Consider the secondary entity's role with respect to the primary entity"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "RelationshipFieldType",
+      "EnumerationDescription": "The type of relationship field",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "RelationshipField",
+          "EnumeratedValueDescription": "A pair of fields within the standard variant of the Relationship"
+        },
+        {
+          "EnumeratedValue": "LogicalRelationshipField",
+          "EnumeratedValueDescription": "A pair of fields within the logical variant of the Relationship"
+        },
+        {
+          "EnumeratedValue": "LogicalBusinessRelationshipField",
+          "EnumeratedValueDescription": "A pair of business fields within the logical business variant of the Relationship"
+        },
+        {
+          "EnumeratedValue": "BusinessRelationshipField",
+          "EnumeratedValueDescription": "A pair of fields within the business variant of the Relationship"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "RelationshipType",
+      "EnumerationDescription": "The detailed manner in which the relationship is expressed within hierarchical structures such as XML documents or JSON documents",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "Reference",
+          "EnumeratedValueDescription": "The primary entity contains a reference to the secondary entity"
+        },
+        {
+          "EnumeratedValue": "ParentChild",
+          "EnumeratedValueDescription": "Multiple instances of the secondary entity are nested within the primary entity"
+        },
+        {
+          "EnumeratedValue": "NestedObject",
+          "EnumeratedValueDescription": "Nesting is used to fully describe the single instance of the secondary entity which is referenced by the primary entity"
+        },
+        {
+          "EnumeratedValue": "DescriptiveReference",
+          "EnumeratedValueDescription": "Nesting is used to partially describe the single instance of the secondary entity which is referenced by the primary entity.  The nested item is a \"reference\" which holds more than just an identifier - it also contains some additional information about the referenced object, with the aim of reducing the need for the secondary entity to be fetched separately."
+        },
+        {
+          "EnumeratedValue": "Subtype",
+          "EnumeratedValueDescription": "The secondary entity extends the primary entity, providing additional information that is relevant to a particular of that entity."
+        },
+        {
+          "EnumeratedValue": "UniqueChild",
+          "EnumeratedValueDescription": "A single instance of the secondary entity is nested within the primary entity"
+        },
+        {
+          "EnumeratedValue": "PassThrough",
+          "EnumeratedValueDescription": "The relationship forms part of the path between two entities, but it is not exposed within hierarchical renderings: it is \"collapsed\" or \"passed-through\") ."
+        }
+      ]
+    },
+    {
+      "EnumerationName": "SelectorType",
+      "EnumerationDescription": "The type of control that should be used when collecting data for this field",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "Dropdown",
+          "EnumeratedValueDescription": "A dropdown list should be rendered"
+        },
+        {
+          "EnumeratedValue": "Searchable",
+          "EnumeratedValueDescription": "A searchable text box should be rendered"
+        }
+      ]
+    },
+    {
+      "EnumerationName": "SimpleRelationshipType",
+      "EnumerationDescription": "The technique that is used to express the relationship within hierarchical structures such as XML documents or JSON documents",
+      "DataTypeName": "string",
+      "EnumeratedValues": [
+        {
+          "EnumeratedValue": "NestingRelationship",
+          "EnumeratedValueDescription": "Nesting is used to express the relationship"
+        },
+        {
+          "EnumeratedValue": "ReferenceRelationship",
+          "EnumeratedValueDescription": "The identifier of a foreign object is provided in order to enable the relationship to be traversed"
+        },
+        {
+          "EnumeratedValue": "SubtypeRelationship",
+          "EnumeratedValueDescription": "The details of a subtype and its supertype are combined in a single structure"
+        },
+        {
+          "EnumeratedValue": "PassThrough",
+          "EnumeratedValueDescription": "The relationship forms part of the path between two entities, but it is not exposed within hierarchical renderings: it is \"collapsed\" or \"passed-through\") ."
+        }
+      ]
+    }
+  ],
+  "Concepts": [
+    {
+      "ConceptName": "bool",
+      "ConceptDescription": "Boolean",
+      "ConceptType": "DataType",
+      "DataTypeName": "bit",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "csf-autoid",
+      "ConceptDescription": "Auto-generated integer identifier",
+      "ConceptType": "DataType",
+      "DataTypeName": "int32",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "csf-seqno",
+      "ConceptDescription": "Sequence number",
+      "ConceptType": "DataType",
+      "DataTypeName": "int32",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "csf-string",
+      "ConceptDescription": "String",
+      "ConceptType": "DataType",
+      "DataTypeName": "string",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "decimal",
+      "ConceptDescription": "Decimal number",
+      "ConceptType": "DataType",
+      "DataTypeName": "decimal",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "int",
+      "ConceptDescription": "32 bit integer",
+      "ConceptType": "DataType",
+      "DataTypeName": "int32",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "string",
+      "ConceptDescription": "String",
+      "ConceptType": "DataType",
+      "DataTypeName": "string",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "BasicDataType",
+      "ConceptDescription": "The logical data type",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "BasicDataType",
+      "ExampleValueAsString": "Binary",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ConceptualRelationshipType",
+      "ConceptDescription": "The type of relationship to be used within conceptual models",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "ConceptualRelationshipType",
+      "ExampleValueAsString": "UniqueContainer",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DomainType",
+      "ConceptDescription": "The type of domain.  This can be a) a Basic domain, b) a domain corresponding to an Enumeration or, c) a domain that is based on another domain, placing Restrictions upon the allowable values",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "DomainType",
+      "ExampleValueAsString": "Restriction",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ErsDataType",
+      "ConceptDescription": "The name of the corresponding ER/Studio data type",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "ErsDataType",
+      "ExampleValueAsString": "BINARY",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "FieldUsage",
+      "ConceptDescription": "Reflects the way in which the field should be implemented within each model",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "FieldUsage",
+      "ExampleValueAsString": "Common",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IndexType",
+      "ConceptDescription": "The type of index",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "IndexType",
+      "ExampleValueAsString": "PrimaryKeyLogicalKey",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "JsonDataType",
+      "ConceptDescription": "The name of the corresponding JSON data type",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "JsonDataType",
+      "ExampleValueAsString": "String",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ModelPurpose",
+      "ConceptDescription": "The purpose for which the model has been created.  This can be either a) to act as a Blueprint, b) to describe structures used for Persistence, c) to describe a Domain, or d) to describe a Presentation layer",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "ModelPurpose",
+      "ExampleValueAsString": "Blueprint",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "OpenApiDataType",
+      "ConceptDescription": "The name of the corresponding OpenAPI data type",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "OpenApiDataType",
+      "ExampleValueAsString": "String",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "RelationshipType",
+      "ConceptDescription": "The detailed manner in which the relationship is expressed within hierarchical structures such as XML documents or JSON documents",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "RelationshipType",
+      "ExampleValueAsString": "ParentChild",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "SelectorType",
+      "ConceptDescription": "The type of control that should be used when collecting data for this field",
+      "ConceptType": "Enumeration",
+      "EnumerationName": "SelectorType",
+      "ExampleValueAsString": "Dropdown",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ChildCollectionName",
+      "ConceptDescription": "The name that is used to describe the collection of child entities",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "Children",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ChildItemName",
+      "ConceptDescription": "The name of a single item within the collection of child entities",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "Child",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ChildPropertyDescription",
+      "ConceptDescription": "The description of the property (of the parent entity) which is used to access the child entity or the collection of child entities",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "The children",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ChildPropertySeq",
+      "ConceptDescription": "The sequence number of the property (of the parent entity) which returns the child entity or the collection of child entities",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "2",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ChildQualifier",
+      "ConceptDescription": "The qualifier that should appear in statements of the form 'A [parent entity] [verb phrase] [a | a number of] [QUALIFIER] [child entity | child entities]'",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ChildVerbPhrase",
+      "ConceptDescription": "The verb phrase that should appear in statements of the form 'A [parent entity] [VERB PHRASE] [a child entity | a number of child entities]'",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "is referenced by",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DataTypeName",
+      "ConceptDescription": "The name of the Data Type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyDataType",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DatePrecision",
+      "ConceptDescription": "The maximum number of decimal places permitted when representing fractions of a second",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "7",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DbColumnName",
+      "ConceptDescription": "The name of the database column",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyColumnName",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DbForeignKeyName",
+      "ConceptDescription": "The name of the database foreign key constraint that represents the relationship",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "FK_Child_Parent",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DbIndexName",
+      "ConceptDescription": "The name of the database index",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "PK_Address",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DbSchemaName",
+      "ConceptDescription": "The name of the database schema",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "dbo",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DbTableName",
+      "ConceptDescription": "The name of the database table",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyTable",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DecimalPlaces",
+      "ConceptDescription": "The maximum number of decimal places permitted",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "2",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DefaultStringLength",
+      "ConceptDescription": "The default length of a string",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "200",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DomainDescription",
+      "ConceptDescription": "The default description to be assigned to fields within this domain",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyDomainDescription",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DomainName",
+      "ConceptDescription": "The name of the Domain",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyDomain",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "DotNetDataType",
+      "ConceptDescription": "The name of the corresponding .NET data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "byte[]",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "EntityDescription",
+      "ConceptDescription": "The definition that describes one instance of the entity, typically starting with one of the words 'A', 'An' or 'Reflects'",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "A real-world thing",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "EntityName",
+      "ConceptDescription": "The name of the Entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyEntity",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "EnumeratedValue",
+      "ConceptDescription": "The selected value from the Enumeration, conveying a particular meaning",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyValue",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "EnumeratedValueDescription",
+      "ConceptDescription": "The description of the Enumerated Value",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "My Enumerated Value Description",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "EnumerationDescription",
+      "ConceptDescription": "The description of the Enumeration",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "My Enumeration Description",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "EnumerationName",
+      "ConceptDescription": "The name of the Enumeration, identifying a set of enumerated values",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyEnumeration",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ExampleValueAsString",
+      "ConceptDescription": "The string representation of an appropriate example value",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "a1b2c3d4",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "FieldDescription",
+      "ConceptDescription": "The description of the Field, typically beginning with the word 'The'",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "The description of this field",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "FieldLabel",
+      "ConceptDescription": "The label to be displayed next to this field when it appears within user interfaces",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "My Field Label",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "FieldName",
+      "ConceptDescription": "The name of the Field",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyField",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "HasDatePrecision",
+      "ConceptDescription": "Reflects whether the data type is one which supports a date precision",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "HasDecimalPlaces",
+      "ConceptDescription": "Reflects whether the data type is one which can have a limit on the number of decimal places",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "HasIdentity",
+      "ConceptDescription": "Reflects whether the data type is one which can be used as an identity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "HasLength",
+      "ConceptDescription": "Reflects whether the data type is one which can have a length limit",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "HasTotalDigits",
+      "ConceptDescription": "Reflects whether the data type is one which can have a limit on the number of digits",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IncludePath",
+      "ConceptDescription": "The Linq expression, starting from the current entity, that defines an item to be hydrated when hydrating the current entity, starting with the string {x.} as a placeholder for the current entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "{x.}ParentEntity",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IndexName",
+      "ConceptDescription": "The name of the index",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyIndex",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsCollectionItem",
+      "ConceptDescription": "Reflects whether the entity represents a object within a collection of objects",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsCreatable",
+      "ConceptDescription": "Reflects whether instances of the entity can be created by end users",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsDeletable",
+      "ConceptDescription": "Reflects whether instances of the entity can be deleted by end users",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsDiscriminatorField",
+      "ConceptDescription": "Reflects whether the field acts as the discriminator, differentiating between different subtypes",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsDomainObjectScalarItemField",
+      "ConceptDescription": "Reflects whether the field holds the scalar value that can be used to represent a domain object",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsIdentity",
+      "ConceptDescription": "Reflects whether the field contains an auto-generated integer identity value",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsNullable",
+      "ConceptDescription": "Reflects whether the field accepts null values",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "false",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsPropagating",
+      "ConceptDescription": "Reflects whether the identifying properties of the parent object should be propagated down the object hierarchy",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsScalarItemField",
+      "ConceptDescription": "Reflects whether the field holds the scalar value within an entity that exists to represent a scalar value",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsSeqNoField",
+      "ConceptDescription": "Reflects whether the field holds the sequence number that determines element ordering",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsUpdatable",
+      "ConceptDescription": "Reflects whether instances of the item can be updated by end users",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "IsXmlAttribute",
+      "ConceptDescription": "Reflects whether the field should be rendered as an XML Attribute within XML renderings of the entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "JavaDataType",
+      "ConceptDescription": "The name of the corresponding Java data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "byte[]",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "JsonFormat",
+      "ConceptDescription": "The name of the corresponding JSON format",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "date-time",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MaxLength",
+      "ConceptDescription": "The maximum permissible length of a string value, in characters",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "4000",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MaxOccurrences",
+      "ConceptDescription": "The maximum permissible number of occurrences of the child Entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "5",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MaxValue",
+      "ConceptDescription": "The maximum permissible numeric value",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "decimal",
+      "ExampleValueAsString": "4000",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MinLength",
+      "ConceptDescription": "The minimum permissible length of a string value, in characters",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "1",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MinOccurrences",
+      "ConceptDescription": "The minimum permissible number of occurrences of the child Entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "5",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MinValue",
+      "ConceptDescription": "The minimum permissible numeric value",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "decimal",
+      "ExampleValueAsString": "1",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ModelName",
+      "ConceptDescription": "The name of the model",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyModel",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MongoDbDataType",
+      "ConceptDescription": "The name of the corresponding Mongo DB data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "binData",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "MySqlDataType",
+      "ConceptDescription": "The name of the corresponding MySql data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "binary",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "OpenApiFormat",
+      "ConceptDescription": "The name of the corresponding OpenAPI format",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "date-time",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "OracleDataType",
+      "ConceptDescription": "The name of the corresponding Oracle data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "raw",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "OutputExplicitXmlCollectionElement",
+      "ConceptDescription": "Reflects whether an explicit complex xml element should be used to represent the collection as a whole, within XML renditions",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "bool",
+      "ExampleValueAsString": "true",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ParentPropertyDescription",
+      "ConceptDescription": "The description of the property (of the child entity) which returns the parent entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "The parent",
+      "MaxLength": 400,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ParentPropertyName",
+      "ConceptDescription": "The name of the property (of the child entity) which returns the parent entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "Parent",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ParentPropertySeq",
+      "ConceptDescription": "The sequence number of the property (of the child entity) which returns the parent entity",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "2",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ParentQualifier",
+      "ConceptDescription": "The qualifier that should appear in statements of the form 'A [child entity] [verb phrase] a [parent entity] (as a [QUALIFIER] [parent entity])'",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ParentVerbPhrase",
+      "ConceptDescription": "The verb phrase that should appear in statements of the form 'A [child entity] [VERB PHRASE] a [parent entity]'",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "references",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "PropertySeq",
+      "ConceptDescription": "The sequence number that is used to determine the order in which properties should be listed",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "1",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "RelationshipName",
+      "ConceptDescription": "The name of the Relationship",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "MyRelationship",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "SqlServerDataType",
+      "ConceptDescription": "The name of the corresponding SQL Server data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "binary",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "ToStringExpression",
+      "ConceptDescription": "The .NET expression that should be used to derive a string represenatation of the entity, optionally involving the string {x.} as a placeholder for the entity itself",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "{x.}FirstField",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "TotalDigits",
+      "ConceptDescription": "The maximum number of digits permitted",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "int",
+      "ExampleValueAsString": "5",
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "XmlDataType",
+      "ConceptDescription": "The name of the corresponding XML data type",
+      "ConceptType": "Scalar",
+      "BasedOnConceptName": "string",
+      "ExampleValueAsString": "xs:base64Binary",
+      "MaxLength": 200,
+      "PropertyFamilies": [],
+      "SubTypes": [],
+      "Properties": []
+    },
+    {
+      "ConceptName": "BusinessIndexField",
+      "ConceptDescription": "A field that appears within the business variant of an Index in order to help consumers to find particular records",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "BusinessIndexField",
+      "ToStringExpression": "{x.}FieldName",
+      "Includes": [
+        "{x.}Field"
+      ],
+      "Qualifiers": [
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Index",
+          "ConceptName": "Index",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 7,
+          "ChildCollectionName": "BusinessFields",
+          "ChildItemName": "BusinessField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "Field",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 21,
+          "ChildCollectionName": "BusinessIndexFields",
+          "ChildItemName": "BusinessIndexField",
+          "RelationshipType": "Reference",
+          "IsScalarItemRelationship": true,
+          "ScalarItemRelationshipFieldName": "FieldName",
+          "PropertySeq": 1
+        }
+      ]
+    },
+    {
+      "ConceptName": "BusinessRelationshipField",
+      "ConceptDescription": "A field that appears within the business variant of a Relationship in order to support navigation between Entities",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "BusinessRelationshipField",
+      "ToStringExpression": "{x.}ChildFieldName",
+      "Includes": [
+        "{x.}ChildField",
+        "{x.}ParentBusinessIndexField"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Relationship",
+          "ConceptName": "Relationship",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 27,
+          "ChildCollectionName": "BusinessRelationshipFields",
+          "ChildItemName": "BusinessRelationshipField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "ChildField",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "ParentQualifier": "Child",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 25,
+          "ChildCollectionName": "BusinessRelationshipFields",
+          "ChildItemName": "BusinessRelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "ParentBusinessIndexField",
+          "ConceptName": "BusinessIndexField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Parent",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 3,
+          "ChildCollectionName": "BusinessRelationshipFields",
+          "ChildItemName": "BusinessRelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 2
+        }
+      ]
+    },
+    {
+      "ConceptName": "DataType",
+      "ConceptDescription": "A basic data type that determines the type of values a scalar variable may take",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "DataType",
+      "ToStringExpression": "{x.}DataTypeName",
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Model",
+          "ConceptName": "Model",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 4,
+          "ChildCollectionName": "DataTypes",
+          "ChildItemName": "DataType",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 28
+        },
+        {
+          "PropertyName": "DataTypeName",
+          "ConceptName": "DataTypeName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "DataTypeName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "SqlServerDataType",
+          "ConceptName": "SqlServerDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "SqlServerDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "OracleDataType",
+          "ConceptName": "OracleDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "OracleDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "MySqlDataType",
+          "ConceptName": "MySqlDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MySqlDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 4
+        },
+        {
+          "PropertyName": "MongoDbDataType",
+          "ConceptName": "MongoDbDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MongoDbDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 5
+        },
+        {
+          "PropertyName": "DotNetDataType",
+          "ConceptName": "DotNetDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DotNetDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 6
+        },
+        {
+          "PropertyName": "JavaDataType",
+          "ConceptName": "JavaDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "JavaDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 7
+        },
+        {
+          "PropertyName": "XmlDataType",
+          "ConceptName": "XmlDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "XmlDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 8
+        },
+        {
+          "PropertyName": "ExampleValueAsString",
+          "ConceptName": "ExampleValueAsString",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ExampleValueAsString",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 9
+        },
+        {
+          "PropertyName": "JsonDataType",
+          "ConceptName": "JsonDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "JsonDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 10
+        },
+        {
+          "PropertyName": "JsonFormat",
+          "ConceptName": "JsonFormat",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "JsonFormat",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 11
+        },
+        {
+          "PropertyName": "OpenApiDataType",
+          "ConceptName": "OpenApiDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "OpenApiDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 12
+        },
+        {
+          "PropertyName": "OpenApiFormat",
+          "ConceptName": "OpenApiFormat",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "OpenApiFormat",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 13
+        },
+        {
+          "PropertyName": "ErsDataType",
+          "ConceptName": "ErsDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ErsDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 14
+        },
+        {
+          "PropertyName": "BasicDataType",
+          "ConceptName": "BasicDataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "BasicDataType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 15
+        },
+        {
+          "PropertyName": "MinLength",
+          "ConceptName": "MinLength",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MinLength",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 16
+        },
+        {
+          "PropertyName": "MaxLength",
+          "ConceptName": "MaxLength",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MaxLength",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 17
+        },
+        {
+          "PropertyName": "MinValue",
+          "ConceptName": "MinValue",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MinValue",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 18
+        },
+        {
+          "PropertyName": "MaxValue",
+          "ConceptName": "MaxValue",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MaxValue",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 19
+        },
+        {
+          "PropertyName": "TotalDigits",
+          "ConceptName": "TotalDigits",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "TotalDigits",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 20
+        },
+        {
+          "PropertyName": "DecimalPlaces",
+          "ConceptName": "DecimalPlaces",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DecimalPlaces",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 21
+        },
+        {
+          "PropertyName": "DatePrecision",
+          "ConceptName": "DatePrecision",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DatePrecision",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 22
+        },
+        {
+          "PropertyName": "HasLength",
+          "ConceptName": "HasLength",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "HasLength",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 23
+        },
+        {
+          "PropertyName": "HasTotalDigits",
+          "ConceptName": "HasTotalDigits",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "HasTotalDigits",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 24
+        },
+        {
+          "PropertyName": "HasDecimalPlaces",
+          "ConceptName": "HasDecimalPlaces",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "HasDecimalPlaces",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 25
+        },
+        {
+          "PropertyName": "HasIdentity",
+          "ConceptName": "HasIdentity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "HasIdentity",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 26
+        },
+        {
+          "PropertyName": "HasDatePrecision",
+          "ConceptName": "HasDatePrecision",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "HasDatePrecision",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 27
+        }
+      ]
+    },
+    {
+      "ConceptName": "Domain",
+      "ConceptDescription": "A specialised data type that determines the type of values a scalar variable may take",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Domain",
+      "ToStringExpression": "{x.}DomainName",
+      "Includes": [
+        "{x.}DataType",
+        "{x.}Enumeration"
+      ],
+      "Qualifiers": [
+        "BasedOn"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Model",
+          "ConceptName": "Model",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 6,
+          "ChildCollectionName": "Domains",
+          "ChildItemName": "Domain",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 15
+        },
+        {
+          "PropertyName": "DomainName",
+          "ConceptName": "DomainName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "DomainName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "DomainType",
+          "ConceptName": "DomainType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DomainType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "DomainDescription",
+          "ConceptName": "DomainDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DomainDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "ExampleValueAsString",
+          "ConceptName": "ExampleValueAsString",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ExampleValueAsString",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 7
+        },
+        {
+          "PropertyName": "MinLength",
+          "ConceptName": "MinLength",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MinLength",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 8
+        },
+        {
+          "PropertyName": "MaxLength",
+          "ConceptName": "MaxLength",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MaxLength",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 9
+        },
+        {
+          "PropertyName": "MinValue",
+          "ConceptName": "MinValue",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MinValue",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 10
+        },
+        {
+          "PropertyName": "MaxValue",
+          "ConceptName": "MaxValue",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MaxValue",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 11
+        },
+        {
+          "PropertyName": "TotalDigits",
+          "ConceptName": "TotalDigits",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "TotalDigits",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 12
+        },
+        {
+          "PropertyName": "DecimalPlaces",
+          "ConceptName": "DecimalPlaces",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DecimalPlaces",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 13
+        },
+        {
+          "PropertyName": "DatePrecision",
+          "ConceptName": "DatePrecision",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DatePrecision",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 14
+        },
+        {
+          "PropertyName": "DataType",
+          "ConceptName": "DataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 29,
+          "ChildCollectionName": "Domains",
+          "ChildItemName": "Domain",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 4
+        },
+        {
+          "PropertyName": "Enumeration",
+          "ConceptName": "Enumeration",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "ParentQualifier": "",
+          "ChildQualifier": "Derived",
+          "ChildPropertySeq": 6,
+          "ChildCollectionName": "DerivedDomains",
+          "ChildItemName": "DerivedDomain",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 5
+        },
+        {
+          "PropertyName": "BasedOnDomain",
+          "ConceptName": "Domain",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "ParentQualifier": "BasedOn",
+          "ChildQualifier": "Derived",
+          "ChildPropertySeq": 16,
+          "ChildCollectionName": "DerivedDomains",
+          "ChildItemName": "DerivedDomain",
+          "SelectorType": "Searchable",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 6
+        }
+      ]
+    },
+    {
+      "ConceptName": "Entity",
+      "ConceptDescription": "A class with a set of properties that makes it suitable to represent a particular class of real-world object",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Entity",
+      "ToStringExpression": "{x.}EntityName",
+      "Qualifiers": [
+        "Child",
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Model",
+          "ConceptName": "Model",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 7,
+          "ChildCollectionName": "Entities",
+          "ChildItemName": "Entity",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 13
+        },
+        {
+          "PropertyName": "EntityName",
+          "ConceptName": "EntityName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "EntityName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "DbSchemaName",
+          "ConceptName": "DbSchemaName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DbSchemaName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "DbTableName",
+          "ConceptName": "DbTableName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DbTableName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "EntityDescription",
+          "ConceptName": "EntityDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "EntityDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 4
+        },
+        {
+          "PropertyName": "IsCollectionItem",
+          "ConceptName": "IsCollectionItem",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsCollectionItem",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 5
+        },
+        {
+          "PropertyName": "ToStringExpression",
+          "ConceptName": "ToStringExpression",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ToStringExpression",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 6
+        },
+        {
+          "PropertyName": "IsCreatable",
+          "ConceptName": "IsCreatable",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsCreatable",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 7
+        },
+        {
+          "PropertyName": "IsUpdatable",
+          "ConceptName": "IsUpdatable",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsUpdatable",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 8
+        },
+        {
+          "PropertyName": "IsDeletable",
+          "ConceptName": "IsDeletable",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsDeletable",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 9
+        }
+      ]
+    },
+    {
+      "ConceptName": "EntityIncludePath",
+      "ConceptDescription": "A Linq expression, starting from the current entity, that defines an item to be hydrated when hydrating the current entity",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "EntityIncludePath",
+      "ToStringExpression": "{x.}IncludePath",
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Entity",
+          "ConceptName": "Entity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 10,
+          "ChildCollectionName": "Includes",
+          "ChildItemName": "Include",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "IncludePath",
+          "ConceptName": "IncludePath",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "IncludePath",
+          "IsScalarItemField": true,
+          "IsDomainObjectScalarItemField": true,
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        }
+      ]
+    },
+    {
+      "ConceptName": "Enumeration",
+      "ConceptDescription": "A constrained vocabulary in which each value conveys a particular meaning",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Enumeration",
+      "ToStringExpression": "{x.}EnumerationName",
+      "Includes": [
+        "{x.}DataType"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Model",
+          "ConceptName": "Model",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 5,
+          "ChildCollectionName": "Enumerations",
+          "ChildItemName": "Enumeration",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 5
+        },
+        {
+          "PropertyName": "EnumerationName",
+          "ConceptName": "EnumerationName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "EnumerationName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "EnumerationDescription",
+          "ConceptName": "EnumerationDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "EnumerationDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "DataType",
+          "ConceptName": "DataType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 30,
+          "ChildCollectionName": "Enumerations",
+          "ChildItemName": "Enumeration",
+          "RelationshipType": "Reference",
+          "PropertySeq": 3
+        }
+      ]
+    },
+    {
+      "ConceptName": "EnumerationMember",
+      "ConceptDescription": "An item within a constrained vocabulary",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "EnumerationMember",
+      "ToStringExpression": "{x.}EnumeratedValue",
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Enumeration",
+          "ConceptName": "Enumeration",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 4,
+          "ChildCollectionName": "EnumeratedValues",
+          "ChildItemName": "EnumerationMember",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "EnumeratedValue",
+          "ConceptName": "EnumeratedValue",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "EnumeratedValue",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "EnumeratedValueDescription",
+          "ConceptName": "EnumeratedValueDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "EnumeratedValueDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        }
+      ]
+    },
+    {
+      "ConceptName": "Field",
+      "ConceptDescription": "A scalar-valued property that appears within a class (i.e. within an Entity)",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Field",
+      "ToStringExpression": "{x.}FieldName",
+      "Qualifiers": [
+        "Child",
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Entity",
+          "ConceptName": "Entity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 11,
+          "ChildCollectionName": "Fields",
+          "ChildItemName": "Field",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 17
+        },
+        {
+          "PropertyName": "FieldName",
+          "ConceptName": "FieldName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "FieldName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "DbColumnName",
+          "ConceptName": "DbColumnName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DbColumnName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "IsNullable",
+          "ConceptName": "IsNullable",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsNullable",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 4
+        },
+        {
+          "PropertyName": "IsIdentity",
+          "ConceptName": "IsIdentity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsIdentity",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 5
+        },
+        {
+          "PropertyName": "IsUpdatable",
+          "ConceptName": "IsUpdatable",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsUpdatable",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 6
+        },
+        {
+          "PropertyName": "FieldDescription",
+          "ConceptName": "FieldDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "FieldDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 7
+        },
+        {
+          "PropertyName": "FieldLabel",
+          "ConceptName": "FieldLabel",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "FieldLabel",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 8
+        },
+        {
+          "PropertyName": "ExampleValueAsString",
+          "ConceptName": "ExampleValueAsString",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ExampleValueAsString",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 9
+        },
+        {
+          "PropertyName": "FieldUsage",
+          "ConceptName": "FieldUsage",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "FieldUsage",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 10
+        },
+        {
+          "PropertyName": "IsScalarItemField",
+          "ConceptName": "IsScalarItemField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsScalarItemField",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 11
+        },
+        {
+          "PropertyName": "IsDomainObjectScalarItemField",
+          "ConceptName": "IsDomainObjectScalarItemField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsDomainObjectScalarItemField",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 12
+        },
+        {
+          "PropertyName": "IsSeqNoField",
+          "ConceptName": "IsSeqNoField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsSeqNoField",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 13
+        },
+        {
+          "PropertyName": "IsDiscriminatorField",
+          "ConceptName": "IsDiscriminatorField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsDiscriminatorField",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 14
+        },
+        {
+          "PropertyName": "PropertySeq",
+          "ConceptName": "PropertySeq",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "PropertySeq",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 15
+        },
+        {
+          "PropertyName": "IsXmlAttribute",
+          "ConceptName": "IsXmlAttribute",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsXmlAttribute",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 16
+        },
+        {
+          "PropertyName": "Domain",
+          "ConceptName": "Domain",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "ParentQualifier": "",
+          "ChildQualifier": "Derived",
+          "ChildPropertySeq": 17,
+          "ChildCollectionName": "DerivedFields",
+          "ChildItemName": "DerivedField",
+          "SelectorType": "Searchable",
+          "RelationshipType": "Reference",
+          "PropertySeq": 3
+        }
+      ]
+    },
+    {
+      "ConceptName": "Index",
+      "ConceptDescription": "An index that makes it easier to find a given record or subset of records within the overall set of records that share the same class (i.e. within a given Entity)",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Index",
+      "ToStringExpression": "{x.}IndexName",
+      "Qualifiers": [
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Entity",
+          "ConceptName": "Entity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 12,
+          "ChildCollectionName": "Indexes",
+          "ChildItemName": "Index",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 8
+        },
+        {
+          "PropertyName": "IndexName",
+          "ConceptName": "IndexName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "IndexName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "DbIndexName",
+          "ConceptName": "DbIndexName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DbIndexName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "IndexType",
+          "ConceptName": "IndexType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IndexType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 3
+        }
+      ]
+    },
+    {
+      "ConceptName": "IndexField",
+      "ConceptDescription": "A field that appears within an Index in order to help consumers to find particular records",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "IndexField",
+      "ToStringExpression": "{x.}FieldName",
+      "Includes": [
+        "{x.}Field"
+      ],
+      "Qualifiers": [
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Index",
+          "ConceptName": "Index",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 4,
+          "ChildCollectionName": "IndexFields",
+          "ChildItemName": "IndexField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "Field",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 18,
+          "ChildCollectionName": "IndexFields",
+          "ChildItemName": "IndexField",
+          "RelationshipType": "Reference",
+          "IsScalarItemRelationship": true,
+          "ScalarItemRelationshipFieldName": "FieldName",
+          "PropertySeq": 1
+        }
+      ]
+    },
+    {
+      "ConceptName": "LogicalBusinessIndexField",
+      "ConceptDescription": "A field that appears within the logical business variant of an Index in order to help consumers to find particular records",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "LogicalBusinessIndexField",
+      "ToStringExpression": "{x.}FieldName",
+      "Includes": [
+        "{x.}Field"
+      ],
+      "Qualifiers": [
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Index",
+          "ConceptName": "Index",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 6,
+          "ChildCollectionName": "LogicalBusinessFields",
+          "ChildItemName": "LogicalBusinessField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "Field",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 20,
+          "ChildCollectionName": "LogicalBusinessIndexFields",
+          "ChildItemName": "LogicalBusinessIndexField",
+          "RelationshipType": "Reference",
+          "IsScalarItemRelationship": true,
+          "ScalarItemRelationshipFieldName": "FieldName",
+          "PropertySeq": 1
+        }
+      ]
+    },
+    {
+      "ConceptName": "LogicalBusinessRelationshipField",
+      "ConceptDescription": "A field that appears within the logical business variant of a Relationship in order to support navigation between Entities",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "LogicalBusinessRelationshipField",
+      "ToStringExpression": "{x.}ChildFieldName",
+      "Includes": [
+        "{x.}ChildField",
+        "{x.}ParentLogicalBusinessIndexField"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Relationship",
+          "ConceptName": "Relationship",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 26,
+          "ChildCollectionName": "LogicalBusinessRelationshipFields",
+          "ChildItemName": "LogicalBusinessRelationshipField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "ChildField",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "ParentQualifier": "Child",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 24,
+          "ChildCollectionName": "LogicalBusinessRelationshipFields",
+          "ChildItemName": "LogicalBusinessRelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "ParentLogicalBusinessIndexField",
+          "ConceptName": "LogicalBusinessIndexField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Parent",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 3,
+          "ChildCollectionName": "LogicalBusinessRelationshipFields",
+          "ChildItemName": "LogicalBusinessRelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 2
+        }
+      ]
+    },
+    {
+      "ConceptName": "LogicalIndexField",
+      "ConceptDescription": "A field that appears within the logical variant of an Index in order to help consumers to find particular records",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "LogicalIndexField",
+      "ToStringExpression": "{x.}FieldName",
+      "Includes": [
+        "{x.}Field"
+      ],
+      "Qualifiers": [
+        "Parent"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Index",
+          "ConceptName": "Index",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 5,
+          "ChildCollectionName": "LogicalIndexFields",
+          "ChildItemName": "LogicalIndexField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "Field",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "IsPropagating": true,
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 19,
+          "ChildCollectionName": "LogicalIndexFields",
+          "ChildItemName": "LogicalIndexField",
+          "RelationshipType": "Reference",
+          "IsScalarItemRelationship": true,
+          "ScalarItemRelationshipFieldName": "FieldName",
+          "PropertySeq": 1
+        }
+      ]
+    },
+    {
+      "ConceptName": "LogicalRelationshipField",
+      "ConceptDescription": "A field that appears within the logical variant of a Relationship in order to support navigation between Entities",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "LogicalRelationshipField",
+      "ToStringExpression": "{x.}ChildFieldName",
+      "Includes": [
+        "{x.}ChildField",
+        "{x.}ParentLogicalIndexField"
+      ],
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Relationship",
+          "ConceptName": "Relationship",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 24,
+          "ChildCollectionName": "LogicalRelationshipFields",
+          "ChildItemName": "LogicalRelationshipField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "ChildField",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "ParentQualifier": "Child",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 23,
+          "ChildCollectionName": "LogicalRelationshipFields",
+          "ChildItemName": "LogicalRelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "ParentLogicalIndexField",
+          "ConceptName": "LogicalIndexField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Parent",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 3,
+          "ChildCollectionName": "LogicalRelationshipFields",
+          "ChildItemName": "LogicalRelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 2
+        }
+      ]
+    },
+    {
+      "ConceptName": "Model",
+      "ConceptDescription": "An abstract description of the concepts that are relevant to a subject area, comprising Entities, Fields, Relationships and other components",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Model",
+      "ToStringExpression": "{x.}ModelName",
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "ModelName",
+          "ConceptName": "ModelName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "ModelName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "ModelPurpose",
+          "ConceptName": "ModelPurpose",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ModelPurpose",
+          "RelationshipType": "Reference",
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "DefaultStringLength",
+          "ConceptName": "DefaultStringLength",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DefaultStringLength",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 3
+        }
+      ]
+    },
+    {
+      "ConceptName": "Relationship",
+      "ConceptDescription": "A relationship that exists between two classes of record (i.e. between two Entities)",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "Relationship",
+      "ToStringExpression": "{x.}RelationshipName",
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Model",
+          "ConceptName": "Model",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 8,
+          "ChildCollectionName": "Relationships",
+          "ChildItemName": "Relationship",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 28
+        },
+        {
+          "PropertyName": "RelationshipName",
+          "ConceptName": "RelationshipName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Identifying",
+          "DbColumnName": "RelationshipName",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "DbForeignKeyName",
+          "ConceptName": "DbForeignKeyName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "DbForeignKeyName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 2
+        },
+        {
+          "PropertyName": "ParentPropertyName",
+          "ConceptName": "ParentPropertyName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ParentPropertyName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "ParentPropertyDescription",
+          "ConceptName": "ParentPropertyDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ParentPropertyDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 4
+        },
+        {
+          "PropertyName": "ParentPropertySeq",
+          "ConceptName": "ParentPropertySeq",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ParentPropertySeq",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 5
+        },
+        {
+          "PropertyName": "ParentVerbPhrase",
+          "ConceptName": "ParentVerbPhrase",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ParentVerbPhrase",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 6
+        },
+        {
+          "PropertyName": "ParentQualifier",
+          "ConceptName": "ParentQualifier",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ParentQualifier",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 7
+        },
+        {
+          "PropertyName": "ChildCollectionName",
+          "ConceptName": "ChildCollectionName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ChildCollectionName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 10
+        },
+        {
+          "PropertyName": "ChildItemName",
+          "ConceptName": "ChildItemName",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ChildItemName",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 11
+        },
+        {
+          "PropertyName": "ChildPropertySeq",
+          "ConceptName": "ChildPropertySeq",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ChildPropertySeq",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 12
+        },
+        {
+          "PropertyName": "ChildPropertyDescription",
+          "ConceptName": "ChildPropertyDescription",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ChildPropertyDescription",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 13
+        },
+        {
+          "PropertyName": "ChildVerbPhrase",
+          "ConceptName": "ChildVerbPhrase",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ChildVerbPhrase",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 14
+        },
+        {
+          "PropertyName": "ChildQualifier",
+          "ConceptName": "ChildQualifier",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ChildQualifier",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 15
+        },
+        {
+          "PropertyName": "ConceptualRelationshipType",
+          "ConceptName": "ConceptualRelationshipType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "ConceptualRelationshipType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 17
+        },
+        {
+          "PropertyName": "IsPropagating",
+          "ConceptName": "IsPropagating",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "IsPropagating",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 18
+        },
+        {
+          "PropertyName": "MinOccurrences",
+          "ConceptName": "MinOccurrences",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MinOccurrences",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 19
+        },
+        {
+          "PropertyName": "MaxOccurrences",
+          "ConceptName": "MaxOccurrences",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "MaxOccurrences",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 20
+        },
+        {
+          "PropertyName": "SelectorType",
+          "ConceptName": "SelectorType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "SelectorType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 21
+        },
+        {
+          "PropertyName": "RelationshipType",
+          "ConceptName": "RelationshipType",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "RelationshipType",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 23
+        },
+        {
+          "PropertyName": "OutputExplicitXmlCollectionElement",
+          "ConceptName": "OutputExplicitXmlCollectionElement",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Scalar",
+          "ConceptRefType": "Descriptive",
+          "DbColumnName": "OutputExplicitXmlCollectionElement",
+          "RelationshipType": "Reference",
+          "IsNullable": true,
+          "PropertySeq": 25
+        },
+        {
+          "PropertyName": "ParentEntity",
+          "ConceptName": "Entity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Parent",
+          "ChildQualifier": "Child",
+          "ChildPropertySeq": 15,
+          "ChildCollectionName": "ChildRelationships",
+          "ChildItemName": "Relationship",
+          "RelationshipType": "Reference",
+          "PropertySeq": 8
+        },
+        {
+          "PropertyName": "ParentIndex",
+          "ConceptName": "Index",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Parent",
+          "ChildQualifier": "Child",
+          "ChildPropertySeq": 9,
+          "ChildCollectionName": "ChildRelationships",
+          "ChildItemName": "Relationship",
+          "SelectorType": "Searchable",
+          "RelationshipType": "Reference",
+          "PropertySeq": 9
+        },
+        {
+          "PropertyName": "ChildEntity",
+          "ConceptName": "Entity",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Child",
+          "ChildQualifier": "Parent",
+          "ChildPropertySeq": 14,
+          "ChildCollectionName": "ParentRelationships",
+          "ChildItemName": "Relationship",
+          "RelationshipType": "Reference",
+          "PropertySeq": 16
+        }
+      ]
+    },
+    {
+      "ConceptName": "RelationshipField",
+      "ConceptDescription": "A field that appears within a Relationship in order to support navigation between Entities",
+      "ConceptType": "Object",
+      "DbSchemaName": "dbo",
+      "DbTableName": "RelationshipField",
+      "ToStringExpression": "{x.}ChildFieldName",
+      "PropertyFamilies": [
+        "Default"
+      ],
+      "SubTypes": [],
+      "Properties": [
+        {
+          "PropertyName": "Relationship",
+          "ConceptName": "Relationship",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "UniqueContainer",
+          "ParentQualifier": "",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 22,
+          "ChildCollectionName": "RelationshipFields",
+          "ChildItemName": "RelationshipField",
+          "RelationshipType": "ParentChild",
+          "PropertySeq": 3
+        },
+        {
+          "PropertyName": "ChildField",
+          "ConceptName": "Field",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Identifying",
+          "ParentQualifier": "Child",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 22,
+          "ChildCollectionName": "RelationshipFields",
+          "ChildItemName": "RelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 1
+        },
+        {
+          "PropertyName": "ParentIndexField",
+          "ConceptName": "IndexField",
+          "PropertyFamilyName": "Default",
+          "ConceptType": "Object",
+          "ConceptRefType": "Descriptive",
+          "IsPropagating": true,
+          "ParentQualifier": "Parent",
+          "ChildQualifier": "",
+          "ChildPropertySeq": 3,
+          "ChildCollectionName": "RelationshipFields",
+          "ChildItemName": "RelationshipField",
+          "RelationshipType": "Reference",
+          "PropertySeq": 2
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalRelationshipFields.CreateModel
+
+@{
+    ViewData["Title"] = "Create LogicalRelationshipField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">LogicalRelationshipFields</a> &gt;
+    New LogicalRelationshipField
+</p>
+<h1>Create</h1>
+
+<h3>New LogicalRelationshipField</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.RelationshipKeyString" class="control-label"></label>
+                <select asp-for="LogicalRelationshipField.RelationshipKeyString" class="form-control" asp-items="Model.RelationshipSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="LogicalRelationshipField.RelationshipKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.ChildFieldKeyString" class="control-label"></label>
+                <select asp-for="LogicalRelationshipField.ChildFieldKeyString" class="form-control" asp-items="Model.ChildFieldSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="LogicalRelationshipField.ChildFieldKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.ParentLogicalIndexFieldKeyString" class="control-label"></label>
+                <select asp-for="LogicalRelationshipField.ParentLogicalIndexFieldKeyString" class="form-control" asp-items="Model.ParentLogicalIndexFieldSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="LogicalRelationshipField.ParentLogicalIndexFieldKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,191 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Relationships.CreateModel
+
+@{
+    ViewData["Title"] = "Create Relationship";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Relationships</a> &gt;
+    New Relationship
+</p>
+<h1>Create</h1>
+
+<h3>New Relationship</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <h4>Object Properties</h4>
+            <div class="form-group">
+                <label asp-for="Relationship.RelationshipName" class="control-label"></label>
+                <input asp-for="Relationship.RelationshipName" class="form-control" />
+                <span asp-validation-for="Relationship.RelationshipName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.DbForeignKeyName" class="control-label"></label>
+                <input asp-for="Relationship.DbForeignKeyName" class="form-control" />
+                <span asp-validation-for="Relationship.DbForeignKeyName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildCollectionName" class="control-label"></label>
+                <input asp-for="Relationship.ChildCollectionName" class="form-control" />
+                <span asp-validation-for="Relationship.ChildCollectionName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildItemName" class="control-label"></label>
+                <input asp-for="Relationship.ChildItemName" class="form-control" />
+                <span asp-validation-for="Relationship.ChildItemName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildPropertySeq" class="control-label"></label>
+                <input asp-for="Relationship.ChildPropertySeq" class="form-control" />
+                <span asp-validation-for="Relationship.ChildPropertySeq" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildPropertyDescription" class="control-label"></label>
+                <input asp-for="Relationship.ChildPropertyDescription" class="form-control" />
+                <span asp-validation-for="Relationship.ChildPropertyDescription" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildVerbPhrase" class="control-label"></label>
+                <input asp-for="Relationship.ChildVerbPhrase" class="form-control" />
+                <span asp-validation-for="Relationship.ChildVerbPhrase" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildQualifier" class="control-label"></label>
+                <input asp-for="Relationship.ChildQualifier" class="form-control" />
+                <span asp-validation-for="Relationship.ChildQualifier" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildEntityKeyString" class="control-label"></label>
+                <select asp-for="Relationship.ChildEntityKeyString" class="form-control" asp-items="Model.ChildEntitySL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ChildEntityKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentVerbPhrase" class="control-label"></label>
+                <input asp-for="Relationship.ParentVerbPhrase" class="form-control" />
+                <span asp-validation-for="Relationship.ParentVerbPhrase" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentQualifier" class="control-label"></label>
+                <input asp-for="Relationship.ParentQualifier" class="form-control" />
+                <span asp-validation-for="Relationship.ParentQualifier" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentEntityKeyString" class="control-label"></label>
+                <select asp-for="Relationship.ParentEntityKeyString" class="form-control" asp-items="Model.ParentEntitySL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ParentEntityKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentIndexKeyString" class="control-label"></label>
+                <select asp-for="Relationship.ParentIndexKeyString" class="form-control" asp-items="Model.ParentIndexSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ParentIndexKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildFieldFamilyKeyString" class="control-label"></label>
+                <select asp-for="Relationship.ChildFieldFamilyKeyString" class="form-control" asp-items="Model.ChildFieldFamilySL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ChildFieldFamilyKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentFieldFamilyKeyString" class="control-label"></label>
+                <select asp-for="Relationship.ParentFieldFamilyKeyString" class="form-control" asp-items="Model.ParentFieldFamilySL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ParentFieldFamilyKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.GrandparentQualifier" class="control-label"></label>
+                <input asp-for="Relationship.GrandparentQualifier" class="form-control" />
+                <span asp-validation-for="Relationship.GrandparentQualifier" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.MinOccurrences" class="control-label"></label>
+                <input asp-for="Relationship.MinOccurrences" class="form-control" />
+                <span asp-validation-for="Relationship.MinOccurrences" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.MaxOccurrences" class="control-label"></label>
+                <input asp-for="Relationship.MaxOccurrences" class="form-control" />
+                <span asp-validation-for="Relationship.MaxOccurrences" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.SelectorType" class="control-label"></label>
+                <select asp-for="Relationship.SelectorType" class="form-control" asp-items="Model.SelectorTypeSL" >
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.SelectorType" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.RelationshipType" class="control-label"></label>
+                <select asp-for="Relationship.RelationshipType" class="form-control" asp-items="Model.RelationshipTypeSL" >
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.RelationshipType" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.OutputExplicitXmlCollectionElement" class="control-label"></label>
+                <select asp-for="Relationship.OutputExplicitXmlCollectionElement" class="form-control" asp-items="Model.OutputExplicitXmlCollectionElementSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.OutputExplicitXmlCollectionElement" class="text-danger"></span>
+            </div>
+            <h4>Common Properties</h4>
+            <div class="form-group">
+                <label asp-for="Relationship.ModelKeyString" class="control-label"></label>
+                <select asp-for="Relationship.ModelKeyString" class="form-control" asp-items="Model.ModelSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ModelKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentPropertyName" class="control-label"></label>
+                <input asp-for="Relationship.ParentPropertyName" class="form-control" />
+                <span asp-validation-for="Relationship.ParentPropertyName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentPropertyDescription" class="control-label"></label>
+                <input asp-for="Relationship.ParentPropertyDescription" class="form-control" />
+                <span asp-validation-for="Relationship.ParentPropertyDescription" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentPropertySeq" class="control-label"></label>
+                <input asp-for="Relationship.ParentPropertySeq" class="form-control" />
+                <span asp-validation-for="Relationship.ParentPropertySeq" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ConceptualRelationshipType" class="control-label"></label>
+                <select asp-for="Relationship.ConceptualRelationshipType" class="form-control" asp-items="Model.ConceptualRelationshipTypeSL" >
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.ConceptualRelationshipType" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.IsPropagating" class="control-label"></label>
+                <select asp-for="Relationship.IsPropagating" class="form-control" asp-items="Model.IsPropagatingSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Relationship.IsPropagating" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

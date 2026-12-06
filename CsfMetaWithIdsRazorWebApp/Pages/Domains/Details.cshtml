@@ -1,0 +1,193 @@
+@page "/Domains/{domainId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Domains.DetailsModel
+
+@{
+    ViewData["Title"] = "Domain Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Domains</a> &gt;
+    @Model.Domain.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.Domain.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-domainId="@Model.Domain.DomainId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Domain.DomainId" />
+            <h4>Scalar Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.DomainId" class="control-label"></label>
+                <input asp-for="Domain.DomainId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DomainName" class="control-label"></label>
+                <input asp-for="Domain.DomainName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DomainType" class="control-label"></label>
+                <input asp-for="Domain.DomainType" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DomainDescription" class="control-label"></label>
+                <input asp-for="Domain.DomainDescription" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DataTypeValueString" class="control-label"></label>
+                <input asp-for="Domain.DataTypeValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.BasedOnDomainValueString" class="control-label"></label>
+                <input asp-for="Domain.BasedOnDomainValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.ExampleValueAsString" class="control-label"></label>
+                <input asp-for="Domain.ExampleValueAsString" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Enumeration Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.EnumerationValueString" class="control-label"></label>
+                <input asp-for="Domain.EnumerationValueString" class="form-control" disabled="disabled" />
+            </div>
+            <h4>String Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.MinLength" class="control-label"></label>
+                <input asp-for="Domain.MinLength" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.MaxLength" class="control-label"></label>
+                <input asp-for="Domain.MaxLength" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Number Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.MinValue" class="control-label"></label>
+                <input asp-for="Domain.MinValue" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.MaxValue" class="control-label"></label>
+                <input asp-for="Domain.MaxValue" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Decimal Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.TotalDigits" class="control-label"></label>
+                <input asp-for="Domain.TotalDigits" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DecimalPlaces" class="control-label"></label>
+                <input asp-for="Domain.DecimalPlaces" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Date Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.DatePrecision" class="control-label"></label>
+                <input asp-for="Domain.DatePrecision" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Common Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.ModelValueString" class="control-label"></label>
+                <input asp-for="Domain.ModelValueString" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.DomainName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.DomainName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.DomainType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.DomainType)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.DomainDescription)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.DomainDescription)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.ExampleValueAsString)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.ExampleValueAsString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.MinLength)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.MinLength)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.MaxLength)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.MaxLength)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.MinValue)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.MinValue)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.MaxValue)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.MaxValue)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.TotalDigits)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.TotalDigits)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.DecimalPlaces)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.DecimalPlaces)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.DatePrecision)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Domain.DatePrecision)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.ModelValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Domain.ModelValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.DataTypeValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Domain.DataTypeValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.EnumerationValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Domain.EnumerationValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Domain.BasedOnDomainValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Domain.BasedOnDomainValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-domainId="@Model.Domain.DomainId">Edit</a> |
+    <a asp-page="./Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+</div>

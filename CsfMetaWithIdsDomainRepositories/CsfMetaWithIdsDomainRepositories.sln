@@ -1,0 +1,55 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CsfMetaWithIdsDomainRepositoriesMANUAL", "CsfMetaWithIdsDomainRepositoriesMANUAL.csproj", "{63BC4B9A-4FAE-421A-87D8-098277B262D6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CsfMetaWithIdsDomain", "..\CsfMetaWithIdsDomain\CsfMetaWithIdsDomain.csproj", "{69C1BCEC-09CC-4F05-A80F-1236B0BCE3E1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CsfMetaWithIdsCommon", "..\CsfMetaWithIdsCommon\CsfMetaWithIdsCommon.csproj", "{38009F6F-55DA-4BC9-8B66-D43A9DFC150A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CsfMetaWithIds", "..\CsfMetaWithIds\CsfMetaWithIds.csproj", "{46D8B4F5-82E6-46EF-B9FE-09B2A9443B51}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CsfMetaWithIdsRepositories", "..\CsfMetaWithIdsRepositories\CsfMetaWithIdsRepositories.csproj", "{CDB3224A-96B2-4A2C-A450-A37C4E74C076}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CsfMetaWithIdsRazorWebApp", "..\CsfMetaWithIdsRazorWebApp\CsfMetaWithIdsRazorWebApp.csproj", "{C7F17931-06FE-4283-A920-E0D0F30E9D09}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{63BC4B9A-4FAE-421A-87D8-098277B262D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{63BC4B9A-4FAE-421A-87D8-098277B262D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{63BC4B9A-4FAE-421A-87D8-098277B262D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{63BC4B9A-4FAE-421A-87D8-098277B262D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69C1BCEC-09CC-4F05-A80F-1236B0BCE3E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69C1BCEC-09CC-4F05-A80F-1236B0BCE3E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69C1BCEC-09CC-4F05-A80F-1236B0BCE3E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69C1BCEC-09CC-4F05-A80F-1236B0BCE3E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{38009F6F-55DA-4BC9-8B66-D43A9DFC150A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{38009F6F-55DA-4BC9-8B66-D43A9DFC150A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{38009F6F-55DA-4BC9-8B66-D43A9DFC150A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{38009F6F-55DA-4BC9-8B66-D43A9DFC150A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46D8B4F5-82E6-46EF-B9FE-09B2A9443B51}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46D8B4F5-82E6-46EF-B9FE-09B2A9443B51}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46D8B4F5-82E6-46EF-B9FE-09B2A9443B51}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46D8B4F5-82E6-46EF-B9FE-09B2A9443B51}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CDB3224A-96B2-4A2C-A450-A37C4E74C076}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CDB3224A-96B2-4A2C-A450-A37C4E74C076}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CDB3224A-96B2-4A2C-A450-A37C4E74C076}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CDB3224A-96B2-4A2C-A450-A37C4E74C076}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7F17931-06FE-4283-A920-E0D0F30E9D09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7F17931-06FE-4283-A920-E0D0F30E9D09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7F17931-06FE-4283-A920-E0D0F30E9D09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7F17931-06FE-4283-A920-E0D0F30E9D09}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC256672-F1BA-475A-BEB9-3874752600A5}
+	EndGlobalSection
+EndGlobal

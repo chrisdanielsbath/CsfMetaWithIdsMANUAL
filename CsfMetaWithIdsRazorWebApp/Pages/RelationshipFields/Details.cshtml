@@ -1,0 +1,68 @@
+@page "/RelationshipFields/{relationshipFieldId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.RelationshipFields.DetailsModel
+
+@{
+    ViewData["Title"] = "RelationshipField Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">RelationshipFields</a> &gt;
+    @Model.RelationshipField.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.RelationshipField.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-relationshipFieldId="@Model.RelationshipField.RelationshipFieldId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="RelationshipField.RelationshipFieldId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="RelationshipField.RelationshipFieldId" class="control-label"></label>
+                <input asp-for="RelationshipField.RelationshipFieldId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="RelationshipField.RelationshipValueString" class="control-label"></label>
+                <input asp-for="RelationshipField.RelationshipValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="RelationshipField.ChildFieldValueString" class="control-label"></label>
+                <input asp-for="RelationshipField.ChildFieldValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="RelationshipField.ParentIndexFieldValueString" class="control-label"></label>
+                <input asp-for="RelationshipField.ParentIndexFieldValueString" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.RelationshipField.RelationshipValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.RelationshipField.RelationshipValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.RelationshipField.ChildFieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.RelationshipField.ChildFieldValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.RelationshipField.ParentIndexFieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.RelationshipField.ParentIndexFieldValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-relationshipFieldId="@Model.RelationshipField.RelationshipFieldId">Edit</a> |
+    <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+</div>

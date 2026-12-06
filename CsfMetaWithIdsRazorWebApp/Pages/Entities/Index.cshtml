@@ -1,0 +1,82 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Entities.IndexModel
+
+@{
+    ViewData["Title"] = "Entities";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    Entities
+</p>
+<h1>Entities</h1>
+<p>
+    <a asp-page="Create" asp-route-modelId="@Model.ModelId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].EntityName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].DbSchemaName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].DbTableName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].EntityDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].IsCollectionItem)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].ToStringExpression)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].IsCreatable)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Entities[0].IsDeletable)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Entities)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.EntityName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DbSchemaName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DbTableName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EntityDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsCollectionItem)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ToStringExpression)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsCreatable)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsDeletable)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-entityId="@item.EntityId">Details</a> |
+                <a asp-page="./Edit" asp-route-entityId="@item.EntityId">Edit</a> |
+                <a asp-page="./Delete" asp-route-entityId="@item.EntityId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

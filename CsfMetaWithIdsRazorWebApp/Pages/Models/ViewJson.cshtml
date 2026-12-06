@@ -1,0 +1,35 @@
+@page "/Models/{modelId:int}/ViewJson"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Models.ViewJsonModel
+
+@{
+    ViewData["Title"] = "View Model Json";
+}
+
+<p>
+    <a asp-page="Index">Models</a> &gt;
+    @Model.Model.ToString()
+</p>
+<h1>View</h1>
+<h3>@Model.Model.ToString()</h3>
+<hr />
+<p>
+    <a asp-page="./EditJson" asp-route-modelId="@Model.ModelId">Edit Json</a> |
+    <a asp-page="./Details" asp-route-modelId="@Model.ModelId">Details</a> |
+    <a asp-page="../DataTypes/Index" asp-route-modelId="@Model.ModelId">DataTypes</a> |
+    <a asp-page="../Enumerations/Index" asp-route-modelId="@Model.ModelId">Enumerations</a> |
+    <a asp-page="../Domains/Index" asp-route-modelId="@Model.ModelId">Domains</a> |
+    <a asp-page="../Entities/Index" asp-route-modelId="@Model.ModelId">Entities</a> |
+    <a asp-page="../Relationships/Index" asp-route-modelId="@Model.ModelId">Relationships</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <input type="hidden" asp-for="@Model.ModelId" />
+            <p><pre>@Html.DisplayFor(model => model.ModelJson)</pre></p>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="./EditJson" asp-route-modelId="@Model.ModelId">Edit Json</a> |
+    <a asp-page="./Index">Back to List</a>
+</div>

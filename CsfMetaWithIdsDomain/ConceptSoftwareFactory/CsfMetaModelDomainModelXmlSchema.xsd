@@ -1,0 +1,1951 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:annotation>
+    <xs:documentation>XML Schema Definition for the CsfMetaModel (Domain) data model.</xs:documentation>
+  </xs:annotation>
+  <xs:simpleType name="BasicDataType_Enum">
+    <xs:annotation>
+      <xs:documentation>The logical data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="String">
+        <xs:annotation>
+          <xs:documentation>Accepts textual values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Integer">
+        <xs:annotation>
+          <xs:documentation>Accepts integer values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Decimal">
+        <xs:annotation>
+          <xs:documentation>Accepts decimal values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Date">
+        <xs:annotation>
+          <xs:documentation>Accepts datetime values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Boolean">
+        <xs:annotation>
+          <xs:documentation>Accepts Boolean values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Binary">
+        <xs:annotation>
+          <xs:documentation>Accepts binary values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Xml">
+        <xs:annotation>
+          <xs:documentation>Accepts XML values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ConceptualRelationshipType_Enum">
+    <xs:annotation>
+      <xs:documentation>The type of relationship to be used within conceptual models</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="UniqueContainer">
+        <xs:annotation>
+          <xs:documentation>The secondary entity forms part of the unique identifier for the primary entity, and acts as the unique container when the model is expressed in a hierarchical structure</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Identifying">
+        <xs:annotation>
+          <xs:documentation>The secondary entity forms part of the unique identifier for the primary entity, but does not act as the unique container</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Descriptive">
+        <xs:annotation>
+          <xs:documentation>The secondary entity provides non-identifying, descriptive detail about the primary entity</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DomainType_Enum">
+    <xs:annotation>
+      <xs:documentation>The type of domain.  This can be a) a Basic domain, b) a domain corresponding to an Enumeration or, c) a domain that is based on another domain, placing Restrictions upon the allowable values</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Basic">
+        <xs:annotation>
+          <xs:documentation>The domain is a Basic domain, corresponding to a regular data type</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Enumeration">
+        <xs:annotation>
+          <xs:documentation>The domain only accepts values from a constrained vocabulary (aka an Enumeration)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Restriction">
+        <xs:annotation>
+          <xs:documentation>The domain only accepts values that meet specific criteria, e.g. in terms of size and range</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ErsDataType_Enum">
+    <xs:annotation>
+      <xs:documentation>The data type that is used within ER/Studio</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="BIGINT">
+        <xs:annotation>
+          <xs:documentation>64 bit integer</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="BINARY">
+        <xs:annotation>
+          <xs:documentation>Binary value</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="BIT">
+        <xs:annotation>
+          <xs:documentation>Single bit, 0 or 1</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="CHAR">
+        <xs:annotation>
+          <xs:documentation>Fixed length string of 1 or more characters</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="COUNTER">
+        <xs:annotation>
+          <xs:documentation>Integer</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DATE">
+        <xs:annotation>
+          <xs:documentation>Date</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DATETIME">
+        <xs:annotation>
+          <xs:documentation>Date and Time</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DATETIMEOFFSET">
+        <xs:annotation>
+          <xs:documentation>Date, Time and Timezone</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DATETIMN">
+        <xs:annotation>
+          <xs:documentation>Date and Time (nullable)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DECIMAL">
+        <xs:annotation>
+          <xs:documentation>Decimal</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DECIMALN">
+        <xs:annotation>
+          <xs:documentation>Decimal (nullable)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DOUBLE_PRECISION">
+        <xs:annotation>
+          <xs:documentation>Double precision floating point number</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="FLOAT">
+        <xs:annotation>
+          <xs:documentation>Single precision floating point number</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="FLOATN">
+        <xs:annotation>
+          <xs:documentation>Single precision floating point number (nullable)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="GEOGRAPHY">
+        <xs:annotation>
+          <xs:documentation>Location on the Earth</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="GEOMETRY">
+        <xs:annotation>
+          <xs:documentation>Location within a flat Euclidean co-ordinate system</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="HIERARCHYID">
+        <xs:annotation>
+          <xs:documentation>Identifier of a node within a hierarchy</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="IMAGE_slash_LONG_BINARY">
+        <xs:annotation>
+          <xs:documentation>Binary Large Object</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="INTEGER">
+        <xs:annotation>
+          <xs:documentation>Integer</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="INTERVAL">
+        <xs:annotation>
+          <xs:documentation>A duration</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="INTN">
+        <xs:annotation>
+          <xs:documentation>Integer (nullable)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="LONG_VARCHAR">
+        <xs:annotation>
+          <xs:documentation>Long variable-length string of character data</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="MLSLABEL_slash_VARCHAR">
+        <xs:annotation>
+          <xs:documentation>Operating System Label</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="MONEY">
+        <xs:annotation>
+          <xs:documentation>Money</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="MONEYN">
+        <xs:annotation>
+          <xs:documentation>Money (nullable)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NCHAR">
+        <xs:annotation>
+          <xs:documentation>Fixed length string of 1 or more Unicode characters</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NTEXT_slash_LONG_NVARCHAR">
+        <xs:annotation>
+          <xs:documentation>Text (Unicode)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NUMERIC">
+        <xs:annotation>
+          <xs:documentation>Numeric</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NUMERICN">
+        <xs:annotation>
+          <xs:documentation>Numeric (nullable)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NVARCHAR">
+        <xs:annotation>
+          <xs:documentation>Variable length string of Unicode characters</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="PICTURE">
+        <xs:annotation>
+          <xs:documentation>Picture</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="REAL_slash_SMALLFLOAT">
+        <xs:annotation>
+          <xs:documentation>Floating point number</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="ROWID_slash_VARCHAR">
+        <xs:annotation>
+          <xs:documentation>ROWID</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="ROWVERSION">
+        <xs:annotation>
+          <xs:documentation>ROWVERSION</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="SERIAL_slash_INTEGER">
+        <xs:annotation>
+          <xs:documentation>Serial/Integer</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="SMALLDATETIME">
+        <xs:annotation>
+          <xs:documentation>Date and Time</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="SMALLINT">
+        <xs:annotation>
+          <xs:documentation>16 bit integer</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="SMALLMONEY">
+        <xs:annotation>
+          <xs:documentation>Money</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TEXT">
+        <xs:annotation>
+          <xs:documentation>Text</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TIME_slash_DATETIME">
+        <xs:annotation>
+          <xs:documentation>Date and Time</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TIMESTAMP_slash_DATE">
+        <xs:annotation>
+          <xs:documentation>Timestamp</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="TINYINT">
+        <xs:annotation>
+          <xs:documentation>8 bit integer</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="UNIQUEID">
+        <xs:annotation>
+          <xs:documentation>Unique Identifier</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="VARBINARY_slash_BLOB">
+        <xs:annotation>
+          <xs:documentation>Binary Large Object</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="VARCHAR">
+        <xs:annotation>
+          <xs:documentation>Variable length string of characters</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="VARIANT">
+        <xs:annotation>
+          <xs:documentation>Variant</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="XML">
+        <xs:annotation>
+          <xs:documentation>XML</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="FieldUsage_Enum">
+    <xs:annotation>
+      <xs:documentation>Reflects the way in which the field should be implemented within each model</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Common">
+        <xs:annotation>
+          <xs:documentation>The field should appear in both Domain models and Persistence models, as a physical field</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Implied">
+        <xs:annotation>
+          <xs:documentation>The field should appear in both Domain models and Persistence models, as an implied field</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="PersistenceOnly">
+        <xs:annotation>
+          <xs:documentation>The field should appear in Persistence models only, as a physical field </xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="ImpliedInPersistenceOnly">
+        <xs:annotation>
+          <xs:documentation>The field should appear in Persistence models only, as an implied field</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="ImpliedInPersistence">
+        <xs:annotation>
+          <xs:documentation>The field should appear as a physical field with Domain models, but should appear as an implied field within Persistence models</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="IndexType_Enum">
+    <xs:annotation>
+      <xs:documentation>The type of index</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="InversionEntry">
+        <xs:annotation>
+          <xs:documentation>The index is used to boost query performance</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="PrimaryKey">
+        <xs:annotation>
+          <xs:documentation>The index is used to uniquely identify each record, and is used as the primary key.  A separate logical key index exists</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="PrimaryKeyLogicalKey">
+        <xs:annotation>
+          <xs:documentation>The index is used to uniquely identify each record, and is used as both the primary key and the logical key</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="AlternateKey">
+        <xs:annotation>
+          <xs:documentation>The index can be used to uniquely identify each record, but is not used as the primary key or logical key</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="AlternateKeyLogicalKey">
+        <xs:annotation>
+          <xs:documentation>The index can be used to uniquely identify each record, and is used as the logical key</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="JsonDataType_Enum">
+    <xs:annotation>
+      <xs:documentation>The data type used within JSON documents</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="String">
+        <xs:annotation>
+          <xs:documentation>Accepts textual values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Number">
+        <xs:annotation>
+          <xs:documentation>Accepts numeric values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Object">
+        <xs:annotation>
+          <xs:documentation>Accepts objects</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Array">
+        <xs:annotation>
+          <xs:documentation>Accepts arrays</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Boolean">
+        <xs:annotation>
+          <xs:documentation>Accepts Boolean values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Null">
+        <xs:annotation>
+          <xs:documentation>Accepts the value null</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ModelPurpose_Enum">
+    <xs:annotation>
+      <xs:documentation>The purpose for which the model has been created.  This can be either a) to act as a Blueprint, b) to describe structures used for Persistence, c) to describe a Domain, or d) to describe a Presentation layer</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Blueprint">
+        <xs:annotation>
+          <xs:documentation>The model is designed to serve as a blueprint, from which persistence and domain models can be derived</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Persistence">
+        <xs:annotation>
+          <xs:documentation>The model describes the structure of the data which will be persisted, and therefore includes persistence-only concerns such as internal identifiers</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Domain">
+        <xs:annotation>
+          <xs:documentation>The model describes the structure of the data that will be meaningful to business users, and therefore excludes persistence-only concerns such as internal identifiers</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Presentation">
+        <xs:annotation>
+          <xs:documentation>The model describes the structure in which data will be presented, and therefore seeks to include only the information that is visible to the end-user (as far as possible)</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OpenApiDataType_Enum">
+    <xs:annotation>
+      <xs:documentation>The data type used within Open API specifications</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="String">
+        <xs:annotation>
+          <xs:documentation>Accepts textual values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Number">
+        <xs:annotation>
+          <xs:documentation>Accepts numeric values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Integer">
+        <xs:annotation>
+          <xs:documentation>Accepts integer values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Boolean">
+        <xs:annotation>
+          <xs:documentation>Accepts Boolean values</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Array">
+        <xs:annotation>
+          <xs:documentation>Accepts arrays</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Object">
+        <xs:annotation>
+          <xs:documentation>Accepts objects</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="RelationshipType_Enum">
+    <xs:annotation>
+      <xs:documentation>The detailed manner in which the relationship is expressed within hierarchical structures such as XML documents or JSON documents</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Reference">
+        <xs:annotation>
+          <xs:documentation>The primary entity contains a reference to the secondary entity</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="ParentChild">
+        <xs:annotation>
+          <xs:documentation>Multiple instances of the secondary entity are nested within the primary entity</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="NestedObject">
+        <xs:annotation>
+          <xs:documentation>Nesting is used to fully describe the single instance of the secondary entity which is referenced by the primary entity</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="DescriptiveReference">
+        <xs:annotation>
+          <xs:documentation>Nesting is used to partially describe the single instance of the secondary entity which is referenced by the primary entity.  The nested item is a &quot;reference&quot; which holds more than just an identifier - it also contains some additional information about the referenced object, with the aim of reducing the need for the secondary entity to be fetched separately.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Subtype">
+        <xs:annotation>
+          <xs:documentation>The secondary entity extends the primary entity, providing additional information that is relevant to a particular of that entity.</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="UniqueChild">
+        <xs:annotation>
+          <xs:documentation>A single instance of the secondary entity is nested within the primary entity</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="PassThrough">
+        <xs:annotation>
+          <xs:documentation>The relationship forms part of the path between two entities, but it is not exposed within hierarchical renderings: it is &quot;collapsed&quot; or &quot;passed-through&quot;) .</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SelectorType_Enum">
+    <xs:annotation>
+      <xs:documentation>The type of control that should be used when collecting data for this field</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="Dropdown">
+        <xs:annotation>
+          <xs:documentation>A dropdown list should be rendered</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+      <xs:enumeration value="Searchable">
+        <xs:annotation>
+          <xs:documentation>A searchable text box should be rendered</xs:documentation>
+        </xs:annotation>
+      </xs:enumeration>
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="bool">
+    <xs:annotation>
+      <xs:documentation>Boolean</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:boolean" />
+  </xs:simpleType>
+  <xs:simpleType name="decimal">
+    <xs:annotation>
+      <xs:documentation>Decimal number</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:decimal" />
+  </xs:simpleType>
+  <xs:simpleType name="int">
+    <xs:annotation>
+      <xs:documentation>32 bit integer</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:int" />
+  </xs:simpleType>
+  <xs:simpleType name="string">
+    <xs:annotation>
+      <xs:documentation>String</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="xs:string" />
+  </xs:simpleType>
+  <xs:simpleType name="BasicDataType">
+    <xs:annotation>
+      <xs:documentation>The logical data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="BasicDataType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ConceptualRelationshipType">
+    <xs:annotation>
+      <xs:documentation>The type of relationship to be used within conceptual models</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="ConceptualRelationshipType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DomainType">
+    <xs:annotation>
+      <xs:documentation>The type of domain.  This can be a) a Basic domain, b) a domain corresponding to an Enumeration or, c) a domain that is based on another domain, placing Restrictions upon the allowable values</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="DomainType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ErsDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding ER/Studio data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="ErsDataType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="FieldUsage">
+    <xs:annotation>
+      <xs:documentation>Reflects the way in which the field should be implemented within each model</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldUsage_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="IndexType">
+    <xs:annotation>
+      <xs:documentation>The type of index</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="IndexType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="JsonDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding JSON data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="JsonDataType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ModelPurpose">
+    <xs:annotation>
+      <xs:documentation>The purpose for which the model has been created.  This can be either a) to act as a Blueprint, b) to describe structures used for Persistence, c) to describe a Domain, or d) to describe a Presentation layer</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="ModelPurpose_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OpenApiDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding OpenAPI data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="OpenApiDataType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="RelationshipType">
+    <xs:annotation>
+      <xs:documentation>The detailed manner in which the relationship is expressed within hierarchical structures such as XML documents or JSON documents</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="RelationshipType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SelectorType">
+    <xs:annotation>
+      <xs:documentation>The type of control that should be used when collecting data for this field</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="SelectorType_Enum">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="BasedOnDomainName">
+    <xs:annotation>
+      <xs:documentation>The name of the Domain on which the present Domain is based</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="DomainName" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildCollectionName">
+    <xs:annotation>
+      <xs:documentation>The name that is used to describe the collection of child entities</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildEntityName">
+    <xs:annotation>
+      <xs:documentation>The name of the child Entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="EntityName" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildFieldName">
+    <xs:annotation>
+      <xs:documentation>The name of the child Field</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldName" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildItemName">
+    <xs:annotation>
+      <xs:documentation>The name of a single item within the collection of child entities</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildPropertyDescription">
+    <xs:annotation>
+      <xs:documentation>The description of the property (of the parent entity) which is used to access the child entity or the collection of child entities</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ChildPropertySeq">
+    <xs:annotation>
+      <xs:documentation>The sequence number of the property (of the parent entity) which returns the child entity or the collection of child entities</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildQualifier">
+    <xs:annotation>
+      <xs:documentation>The qualifier that should appear in statements of the form 'A [parent entity] [verb phrase] [a | a number of] [QUALIFIER] [child entity | child entities]'</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="ChildVerbPhrase">
+    <xs:annotation>
+      <xs:documentation>The verb phrase that should appear in statements of the form 'A [parent entity] [VERB PHRASE] [a child entity | a number of child entities]'</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="DataTypeName">
+    <xs:annotation>
+      <xs:documentation>The name of the Data Type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DatePrecision">
+    <xs:annotation>
+      <xs:documentation>The maximum number of decimal places permitted when representing fractions of a second</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="DbColumnName">
+    <xs:annotation>
+      <xs:documentation>The name of the database column</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="DbForeignKeyName">
+    <xs:annotation>
+      <xs:documentation>The name of the database foreign key constraint that represents the relationship</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="DbIndexName">
+    <xs:annotation>
+      <xs:documentation>The name of the database index</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="DbSchemaName">
+    <xs:annotation>
+      <xs:documentation>The name of the database schema</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="DbTableName">
+    <xs:annotation>
+      <xs:documentation>The name of the database table</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="DecimalPlaces">
+    <xs:annotation>
+      <xs:documentation>The maximum number of decimal places permitted</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="DefaultStringLength">
+    <xs:annotation>
+      <xs:documentation>The default length of a string</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="DomainDescription">
+    <xs:annotation>
+      <xs:documentation>The default description to be assigned to fields within this domain</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DomainName">
+    <xs:annotation>
+      <xs:documentation>The name of the Domain</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="DotNetDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding .NET data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EntityDescription">
+    <xs:annotation>
+      <xs:documentation>The definition that describes one instance of the entity, typically starting with one of the words 'A', 'An' or 'Reflects'</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EntityName">
+    <xs:annotation>
+      <xs:documentation>The name of the Entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EnumeratedValue">
+    <xs:annotation>
+      <xs:documentation>The selected value from the Enumeration, conveying a particular meaning</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EnumeratedValueDescription">
+    <xs:annotation>
+      <xs:documentation>The description of the Enumerated Value</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EnumerationDescription">
+    <xs:annotation>
+      <xs:documentation>The description of the Enumeration</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="EnumerationName">
+    <xs:annotation>
+      <xs:documentation>The name of the Enumeration, identifying a set of enumerated values</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ExampleValueAsString">
+    <xs:annotation>
+      <xs:documentation>The string representation of an appropriate example value</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="FieldDescription">
+    <xs:annotation>
+      <xs:documentation>The description of the Field, typically beginning with the word 'The'</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="FieldFamilyId">
+    <xs:annotation>
+      <xs:documentation>The ID the Field Family</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="FieldFamilyName">
+    <xs:annotation>
+      <xs:documentation>The name of the Field Family</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="FieldLabel">
+    <xs:annotation>
+      <xs:documentation>The label to be displayed next to this field when it appears within user interfaces</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="FieldName">
+    <xs:annotation>
+      <xs:documentation>The name of the Field</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="HasDatePrecision">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the data type is one which supports a date precision</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="HasDecimalPlaces">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the data type is one which can have a limit on the number of decimal places</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="HasIdentity">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the data type is one which can be used as an identity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="HasLength">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the data type is one which can have a length limit</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="HasTotalDigits">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the data type is one which can have a limit on the number of digits</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IncludePath">
+    <xs:annotation>
+      <xs:documentation>The Linq expression, starting from the current entity, that defines an item to be hydrated when hydrating the current entity, starting with the string {x.} as a placeholder for the current entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="IndexName">
+    <xs:annotation>
+      <xs:documentation>The name of the index</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="IsCollectionItem">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the entity represents a object within a collection of objects</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsCreatable">
+    <xs:annotation>
+      <xs:documentation>Reflects whether instances of the entity can be created by end users</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsDeletable">
+    <xs:annotation>
+      <xs:documentation>Reflects whether instances of the entity can be deleted by end users</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsDiscriminatorField">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field acts as the discriminator, differentiating between different subtypes</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsDomainObjectScalarItemField">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field holds the scalar value that can be used to represent a domain object</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsIdentity">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field contains an auto-generated integer identity value</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsNullable">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field accepts null values</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsPropagating">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the identifying properties of the parent object should be propagated down the object hierarchy</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsScalarItemField">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field holds the scalar value within an entity that exists to represent a scalar value</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsSeqNoField">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field holds the sequence number that determines element ordering</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsUpdatable">
+    <xs:annotation>
+      <xs:documentation>Reflects whether instances of the item can be updated by end users</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="IsXmlAttribute">
+    <xs:annotation>
+      <xs:documentation>Reflects whether the field should be rendered as an XML Attribute within XML renderings of the entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="JavaDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding Java data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="JsonFormat">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding JSON format</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="MaxLength">
+    <xs:annotation>
+      <xs:documentation>The maximum permissible length of a string value, in characters</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="MaxOccurrences">
+    <xs:annotation>
+      <xs:documentation>The maximum permissible number of occurrences of the child Entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="MaxValue">
+    <xs:annotation>
+      <xs:documentation>The maximum permissible numeric value</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="decimal" />
+  </xs:simpleType>
+  <xs:simpleType name="MinLength">
+    <xs:annotation>
+      <xs:documentation>The minimum permissible length of a string value, in characters</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="MinOccurrences">
+    <xs:annotation>
+      <xs:documentation>The minimum permissible number of occurrences of the child Entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="MinValue">
+    <xs:annotation>
+      <xs:documentation>The minimum permissible numeric value</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="decimal" />
+  </xs:simpleType>
+  <xs:simpleType name="ModelName">
+    <xs:annotation>
+      <xs:documentation>The name of the model</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="MongoDbDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding Mongo DB data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="MySqlDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding MySql data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OpenApiFormat">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding OpenAPI format</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OracleDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding Oracle data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="OutputExplicitXmlCollectionElement">
+    <xs:annotation>
+      <xs:documentation>Reflects whether an explicit complex xml element should be used to represent the collection as a whole, within XML renditions</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="bool" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentEntityName">
+    <xs:annotation>
+      <xs:documentation>The name of the parent entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="EntityName" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentFieldFamilyId">
+    <xs:annotation>
+      <xs:documentation>The ID of the Field Family of which fields that reference the Parent Entity are a member</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldFamilyId" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentFieldFamilyName">
+    <xs:annotation>
+      <xs:documentation>The name of the Field Family of which fields that reference the Parent Entity are a member</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldFamilyName">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ParentFieldName">
+    <xs:annotation>
+      <xs:documentation>The name of the parent (Index) Field</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldName" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentIndexName">
+    <xs:annotation>
+      <xs:documentation>The name of the parent index</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="IndexName" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentPropertyDescription">
+    <xs:annotation>
+      <xs:documentation>The description of the property (of the child entity) which returns the parent entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="400" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ParentPropertyName">
+    <xs:annotation>
+      <xs:documentation>The name of the property (of the child entity) which returns the parent entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentPropertySeq">
+    <xs:annotation>
+      <xs:documentation>The sequence number of the property (of the child entity) which returns the parent entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentQualifier">
+    <xs:annotation>
+      <xs:documentation>The qualifier that should appear in statements of the form 'A [child entity] [verb phrase] a [parent entity] (as a [QUALIFIER] [parent entity])'</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="ParentVerbPhrase">
+    <xs:annotation>
+      <xs:documentation>The verb phrase that should appear in statements of the form 'A [child entity] [VERB PHRASE] a [parent entity]'</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="PropertySeq">
+    <xs:annotation>
+      <xs:documentation>The sequence number that is used to determine the order in which properties should be listed</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="RelationshipName">
+    <xs:annotation>
+      <xs:documentation>The name of the Relationship</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SqlServerDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding SQL Server data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="SubTypeName">
+    <xs:annotation>
+      <xs:documentation>The name of the Sub Type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="ToStringExpression">
+    <xs:annotation>
+      <xs:documentation>The .NET expression that should be used to derive a string represenatation of the entity, optionally involving the string {x.} as a placeholder for the entity itself</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string" />
+  </xs:simpleType>
+  <xs:simpleType name="TotalDigits">
+    <xs:annotation>
+      <xs:documentation>The maximum number of digits permitted</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="int" />
+  </xs:simpleType>
+  <xs:simpleType name="XmlDataType">
+    <xs:annotation>
+      <xs:documentation>The name of the corresponding XML data type</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="string">
+      <xs:maxLength value="200" />
+    </xs:restriction>
+  </xs:simpleType>
+  <xs:simpleType name="BusinessIndexField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within the business variant of an Index in order to help consumers to find particular records</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldName" />
+  </xs:simpleType>
+  <xs:simpleType name="EntityIncludePath">
+    <xs:annotation>
+      <xs:documentation>A Linq expression, starting from the current entity, that defines an item to be hydrated when hydrating the current entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="IncludePath" />
+  </xs:simpleType>
+  <xs:simpleType name="FieldFamily">
+    <xs:annotation>
+      <xs:documentation>A family of fields within an entity</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldFamilyName" />
+  </xs:simpleType>
+  <xs:simpleType name="IndexField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within an Index in order to help consumers to find particular records</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldName" />
+  </xs:simpleType>
+  <xs:simpleType name="LogicalBusinessIndexField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within the logical business variant of an Index in order to help consumers to find particular records</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldName" />
+  </xs:simpleType>
+  <xs:simpleType name="LogicalIndexField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within the logical variant of an Index in order to help consumers to find particular records</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldName" />
+  </xs:simpleType>
+  <xs:simpleType name="SubTypeFieldFamily">
+    <xs:annotation>
+      <xs:documentation>An association between a Sub Type and a Field Family</xs:documentation>
+    </xs:annotation>
+    <xs:restriction base="FieldFamilyName" />
+  </xs:simpleType>
+  <xs:complexType name="BusinessRelationshipField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within the business variant of a Relationship in order to support navigation between Entities</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="ChildFieldName" minOccurs="1" maxOccurs="1" type="ChildFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the child Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentFieldName" minOccurs="1" maxOccurs="1" type="ParentFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the parent (Index) Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="DataType">
+    <xs:annotation>
+      <xs:documentation>A basic data type that determines the type of values a scalar variable may take</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="DataTypeName" minOccurs="1" maxOccurs="1" type="DataTypeName">
+        <xs:annotation>
+          <xs:documentation>The name of the Data Type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="SqlServerDataType" minOccurs="0" maxOccurs="1" type="SqlServerDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding SQL Server data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="OracleDataType" minOccurs="0" maxOccurs="1" type="OracleDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding Oracle data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MySqlDataType" minOccurs="0" maxOccurs="1" type="MySqlDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding MySql data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MongoDbDataType" minOccurs="0" maxOccurs="1" type="MongoDbDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding Mongo DB data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DotNetDataType" minOccurs="0" maxOccurs="1" type="DotNetDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding .NET data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="JavaDataType" minOccurs="0" maxOccurs="1" type="JavaDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding Java data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="XmlDataType" minOccurs="0" maxOccurs="1" type="XmlDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding XML data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ExampleValueAsString" minOccurs="0" maxOccurs="1" type="ExampleValueAsString">
+        <xs:annotation>
+          <xs:documentation>The string representation of an appropriate example value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="JsonDataType" minOccurs="0" maxOccurs="1" type="JsonDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding JSON data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="JsonFormat" minOccurs="0" maxOccurs="1" type="JsonFormat">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding JSON format</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="OpenApiDataType" minOccurs="0" maxOccurs="1" type="OpenApiDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding OpenAPI data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="OpenApiFormat" minOccurs="0" maxOccurs="1" type="OpenApiFormat">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding OpenAPI format</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ErsDataType" minOccurs="0" maxOccurs="1" type="ErsDataType">
+        <xs:annotation>
+          <xs:documentation>The name of the corresponding ER/Studio data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="BasicDataType" minOccurs="0" maxOccurs="1" type="BasicDataType">
+        <xs:annotation>
+          <xs:documentation>The logical data type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MinLength" minOccurs="0" maxOccurs="1" type="MinLength">
+        <xs:annotation>
+          <xs:documentation>The minimum permissible length of a string value, in characters</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MaxLength" minOccurs="0" maxOccurs="1" type="MaxLength">
+        <xs:annotation>
+          <xs:documentation>The maximum permissible length of a string value, in characters</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MinValue" minOccurs="0" maxOccurs="1" type="MinValue">
+        <xs:annotation>
+          <xs:documentation>The minimum permissible numeric value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MaxValue" minOccurs="0" maxOccurs="1" type="MaxValue">
+        <xs:annotation>
+          <xs:documentation>The maximum permissible numeric value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="TotalDigits" minOccurs="0" maxOccurs="1" type="TotalDigits">
+        <xs:annotation>
+          <xs:documentation>The maximum number of digits permitted</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DecimalPlaces" minOccurs="0" maxOccurs="1" type="DecimalPlaces">
+        <xs:annotation>
+          <xs:documentation>The maximum number of decimal places permitted</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DatePrecision" minOccurs="0" maxOccurs="1" type="DatePrecision">
+        <xs:annotation>
+          <xs:documentation>The maximum number of decimal places permitted when representing fractions of a second</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="HasLength" minOccurs="0" maxOccurs="1" type="HasLength">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the data type is one which can have a length limit</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="HasTotalDigits" minOccurs="0" maxOccurs="1" type="HasTotalDigits">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the data type is one which can have a limit on the number of digits</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="HasDecimalPlaces" minOccurs="0" maxOccurs="1" type="HasDecimalPlaces">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the data type is one which can have a limit on the number of decimal places</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="HasIdentity" minOccurs="0" maxOccurs="1" type="HasIdentity">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the data type is one which can be used as an identity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="HasDatePrecision" minOccurs="0" maxOccurs="1" type="HasDatePrecision">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the data type is one which supports a date precision</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="Domain">
+    <xs:annotation>
+      <xs:documentation>A specialised data type that determines the type of values a scalar variable may take</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="DomainName" minOccurs="1" maxOccurs="1" type="DomainName">
+        <xs:annotation>
+          <xs:documentation>The name of the Domain</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DomainType" minOccurs="0" maxOccurs="1" type="DomainType">
+        <xs:annotation>
+          <xs:documentation>The type of domain.  This can be a) a Basic domain, b) a domain corresponding to an Enumeration or, c) a domain that is based on another domain, placing Restrictions upon the allowable values</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DomainDescription" minOccurs="0" maxOccurs="1" type="DomainDescription">
+        <xs:annotation>
+          <xs:documentation>The default description to be assigned to fields within this domain</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DataTypeName" minOccurs="0" maxOccurs="1" type="DataTypeName">
+        <xs:annotation>
+          <xs:documentation>The name of the Data Type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="EnumerationName" minOccurs="0" maxOccurs="1" type="EnumerationName">
+        <xs:annotation>
+          <xs:documentation>The name of the Enumeration, identifying a set of enumerated values</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="BasedOnDomainName" minOccurs="0" maxOccurs="1" type="BasedOnDomainName">
+        <xs:annotation>
+          <xs:documentation>The name of the Domain on which the present Domain is based</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ExampleValueAsString" minOccurs="0" maxOccurs="1" type="ExampleValueAsString">
+        <xs:annotation>
+          <xs:documentation>The string representation of an appropriate example value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MinLength" minOccurs="0" maxOccurs="1" type="MinLength">
+        <xs:annotation>
+          <xs:documentation>The minimum permissible length of a string value, in characters</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MaxLength" minOccurs="0" maxOccurs="1" type="MaxLength">
+        <xs:annotation>
+          <xs:documentation>The maximum permissible length of a string value, in characters</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MinValue" minOccurs="0" maxOccurs="1" type="MinValue">
+        <xs:annotation>
+          <xs:documentation>The minimum permissible numeric value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MaxValue" minOccurs="0" maxOccurs="1" type="MaxValue">
+        <xs:annotation>
+          <xs:documentation>The maximum permissible numeric value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="TotalDigits" minOccurs="0" maxOccurs="1" type="TotalDigits">
+        <xs:annotation>
+          <xs:documentation>The maximum number of digits permitted</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DecimalPlaces" minOccurs="0" maxOccurs="1" type="DecimalPlaces">
+        <xs:annotation>
+          <xs:documentation>The maximum number of decimal places permitted</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DatePrecision" minOccurs="0" maxOccurs="1" type="DatePrecision">
+        <xs:annotation>
+          <xs:documentation>The maximum number of decimal places permitted when representing fractions of a second</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="Entity">
+    <xs:annotation>
+      <xs:documentation>A class with a set of properties that makes it suitable to represent a particular class of real-world object</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="EntityName" minOccurs="1" maxOccurs="1" type="EntityName">
+        <xs:annotation>
+          <xs:documentation>The name of the Entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DbSchemaName" minOccurs="0" maxOccurs="1" type="DbSchemaName">
+        <xs:annotation>
+          <xs:documentation>The name of the database schema</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DbTableName" minOccurs="0" maxOccurs="1" type="DbTableName">
+        <xs:annotation>
+          <xs:documentation>The name of the database table</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="EntityDescription" minOccurs="0" maxOccurs="1" type="EntityDescription">
+        <xs:annotation>
+          <xs:documentation>The definition that describes one instance of the entity, typically starting with one of the words 'A', 'An' or 'Reflects'</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsCollectionItem" minOccurs="0" maxOccurs="1" type="IsCollectionItem">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the entity represents a object within a collection of objects</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ToStringExpression" minOccurs="0" maxOccurs="1" type="ToStringExpression">
+        <xs:annotation>
+          <xs:documentation>The .NET expression that should be used to derive a string represenatation of the entity, optionally involving the string {x.} as a placeholder for the entity itself</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsCreatable" minOccurs="0" maxOccurs="1" type="IsCreatable">
+        <xs:annotation>
+          <xs:documentation>Reflects whether instances of the entity can be created by end users</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsUpdatable" minOccurs="0" maxOccurs="1" type="IsUpdatable">
+        <xs:annotation>
+          <xs:documentation>Reflects whether instances of the item can be updated by end users</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsDeletable" minOccurs="0" maxOccurs="1" type="IsDeletable">
+        <xs:annotation>
+          <xs:documentation>Reflects whether instances of the entity can be deleted by end users</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="Include" minOccurs="0" maxOccurs="unbounded" type="IncludePath" />
+      <xs:element name="FieldFamily" minOccurs="0" maxOccurs="unbounded" type="FieldFamilyName" />
+      <xs:element name="SubType" minOccurs="0" maxOccurs="unbounded" type="SubType" />
+      <xs:element name="Field" minOccurs="0" maxOccurs="unbounded" type="Field" />
+      <xs:element name="Index" minOccurs="0" maxOccurs="unbounded" type="Index" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Enumeration">
+    <xs:annotation>
+      <xs:documentation>A constrained vocabulary in which each value conveys a particular meaning</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="EnumerationName" minOccurs="1" maxOccurs="1" type="EnumerationName">
+        <xs:annotation>
+          <xs:documentation>The name of the Enumeration, identifying a set of enumerated values</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="EnumerationDescription" minOccurs="0" maxOccurs="1" type="EnumerationDescription">
+        <xs:annotation>
+          <xs:documentation>The description of the Enumeration</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DataTypeName" minOccurs="1" maxOccurs="1" type="DataTypeName">
+        <xs:annotation>
+          <xs:documentation>The name of the Data Type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="EnumerationMember" minOccurs="0" maxOccurs="unbounded" type="EnumerationMember" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="EnumerationMember">
+    <xs:annotation>
+      <xs:documentation>An item within a constrained vocabulary</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="EnumeratedValue" minOccurs="1" maxOccurs="1" type="EnumeratedValue">
+        <xs:annotation>
+          <xs:documentation>The selected value from the Enumeration, conveying a particular meaning</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="EnumeratedValueDescription" minOccurs="0" maxOccurs="1" type="EnumeratedValueDescription">
+        <xs:annotation>
+          <xs:documentation>The description of the Enumerated Value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="Field">
+    <xs:annotation>
+      <xs:documentation>A scalar-valued property that appears within a class (i.e. within an Entity)</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="FieldName" minOccurs="1" maxOccurs="1" type="FieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DbColumnName" minOccurs="0" maxOccurs="1" type="DbColumnName">
+        <xs:annotation>
+          <xs:documentation>The name of the database column</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DomainName" minOccurs="1" maxOccurs="1" type="DomainName">
+        <xs:annotation>
+          <xs:documentation>The name of the Domain</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsNullable" minOccurs="0" maxOccurs="1" type="IsNullable">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field accepts null values</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsIdentity" minOccurs="0" maxOccurs="1" type="IsIdentity">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field contains an auto-generated integer identity value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsUpdatable" minOccurs="0" maxOccurs="1" type="IsUpdatable">
+        <xs:annotation>
+          <xs:documentation>Reflects whether instances of the item can be updated by end users</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="FieldDescription" minOccurs="0" maxOccurs="1" type="FieldDescription">
+        <xs:annotation>
+          <xs:documentation>The description of the Field, typically beginning with the word 'The'</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="FieldLabel" minOccurs="0" maxOccurs="1" type="FieldLabel">
+        <xs:annotation>
+          <xs:documentation>The label to be displayed next to this field when it appears within user interfaces</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ExampleValueAsString" minOccurs="0" maxOccurs="1" type="ExampleValueAsString">
+        <xs:annotation>
+          <xs:documentation>The string representation of an appropriate example value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="FieldUsage" minOccurs="0" maxOccurs="1" type="FieldUsage">
+        <xs:annotation>
+          <xs:documentation>Reflects the way in which the field should be implemented within each model</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsScalarItemField" minOccurs="0" maxOccurs="1" type="IsScalarItemField">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field holds the scalar value within an entity that exists to represent a scalar value</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsDomainObjectScalarItemField" minOccurs="0" maxOccurs="1" type="IsDomainObjectScalarItemField">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field holds the scalar value that can be used to represent a domain object</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsSeqNoField" minOccurs="0" maxOccurs="1" type="IsSeqNoField">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field holds the sequence number that determines element ordering</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsDiscriminatorField" minOccurs="0" maxOccurs="1" type="IsDiscriminatorField">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field acts as the discriminator, differentiating between different subtypes</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="FieldFamilyName" minOccurs="0" maxOccurs="1" type="FieldFamilyName">
+        <xs:annotation>
+          <xs:documentation>The name of the Field Family</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="PropertySeq" minOccurs="0" maxOccurs="1" type="PropertySeq">
+        <xs:annotation>
+          <xs:documentation>The sequence number that is used to determine the order in which properties should be listed</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsXmlAttribute" minOccurs="0" maxOccurs="1" type="IsXmlAttribute">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the field should be rendered as an XML Attribute within XML renderings of the entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="Index">
+    <xs:annotation>
+      <xs:documentation>An index that makes it easier to find a given record or subset of records within the overall set of records that share the same class (i.e. within a given Entity)</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="IndexName" minOccurs="1" maxOccurs="1" type="IndexName">
+        <xs:annotation>
+          <xs:documentation>The name of the index</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DbIndexName" minOccurs="0" maxOccurs="1" type="DbIndexName">
+        <xs:annotation>
+          <xs:documentation>The name of the database index</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IndexType" minOccurs="0" maxOccurs="1" type="IndexType">
+        <xs:annotation>
+          <xs:documentation>The type of index</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IndexField" minOccurs="0" maxOccurs="unbounded" type="FieldName" />
+      <xs:element name="LogicalIndexField" minOccurs="0" maxOccurs="unbounded" type="FieldName" />
+      <xs:element name="LogicalBusinessField" minOccurs="0" maxOccurs="unbounded" type="FieldName" />
+      <xs:element name="BusinessField" minOccurs="0" maxOccurs="unbounded" type="FieldName" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="LogicalBusinessRelationshipField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within the logical business variant of a Relationship in order to support navigation between Entities</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="ChildFieldName" minOccurs="1" maxOccurs="1" type="ChildFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the child Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentFieldName" minOccurs="1" maxOccurs="1" type="ParentFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the parent (Index) Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="LogicalRelationshipField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within the logical variant of a Relationship in order to support navigation between Entities</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="ChildFieldName" minOccurs="1" maxOccurs="1" type="ChildFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the child Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentFieldName" minOccurs="1" maxOccurs="1" type="ParentFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the parent (Index) Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="Model">
+    <xs:annotation>
+      <xs:documentation>An abstract description of the concepts that are relevant to a subject area, comprising Entities, Fields, Relationships and other components</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="ModelName" minOccurs="1" maxOccurs="1" type="ModelName">
+        <xs:annotation>
+          <xs:documentation>The name of the model</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ModelPurpose" minOccurs="1" maxOccurs="1" type="ModelPurpose">
+        <xs:annotation>
+          <xs:documentation>The purpose for which the model has been created.  This can be either a) to act as a Blueprint, b) to describe structures used for Persistence, c) to describe a Domain, or d) to describe a Presentation layer</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DefaultStringLength" minOccurs="0" maxOccurs="1" type="DefaultStringLength">
+        <xs:annotation>
+          <xs:documentation>The default length of a string</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DataType" minOccurs="0" maxOccurs="unbounded" type="DataType" />
+      <xs:element name="Enumeration" minOccurs="0" maxOccurs="unbounded" type="Enumeration" />
+      <xs:element name="Domain" minOccurs="0" maxOccurs="unbounded" type="Domain" />
+      <xs:element name="Entity" minOccurs="0" maxOccurs="unbounded" type="Entity" />
+      <xs:element name="Relationship" minOccurs="0" maxOccurs="unbounded" type="Relationship" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="Relationship">
+    <xs:annotation>
+      <xs:documentation>A relationship that exists between two classes of record (i.e. between two Entities)</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="RelationshipName" minOccurs="1" maxOccurs="1" type="RelationshipName">
+        <xs:annotation>
+          <xs:documentation>The name of the Relationship</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="DbForeignKeyName" minOccurs="0" maxOccurs="1" type="DbForeignKeyName">
+        <xs:annotation>
+          <xs:documentation>The name of the database foreign key constraint that represents the relationship</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentPropertyName" minOccurs="0" maxOccurs="1" type="ParentPropertyName">
+        <xs:annotation>
+          <xs:documentation>The name of the property (of the child entity) which returns the parent entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentPropertyDescription" minOccurs="0" maxOccurs="1" type="ParentPropertyDescription">
+        <xs:annotation>
+          <xs:documentation>The description of the property (of the child entity) which returns the parent entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentFieldFamilyId" minOccurs="1" maxOccurs="1" type="ParentFieldFamilyId">
+        <xs:annotation>
+          <xs:documentation>The ID of the Field Family of which fields that reference the Parent Entity are a member</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentFieldFamilyName" minOccurs="1" maxOccurs="1" type="ParentFieldFamilyName">
+        <xs:annotation>
+          <xs:documentation>The name of the Field Family of which fields that reference the Parent Entity are a member</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentPropertySeq" minOccurs="0" maxOccurs="1" type="ParentPropertySeq">
+        <xs:annotation>
+          <xs:documentation>The sequence number of the property (of the child entity) which returns the parent entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentVerbPhrase" minOccurs="0" maxOccurs="1" type="ParentVerbPhrase">
+        <xs:annotation>
+          <xs:documentation>The verb phrase that should appear in statements of the form 'A [child entity] [VERB PHRASE] a [parent entity]'</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentQualifier" minOccurs="0" maxOccurs="1" type="ParentQualifier">
+        <xs:annotation>
+          <xs:documentation>The qualifier that should appear in statements of the form 'A [child entity] [verb phrase] a [parent entity] (as a [QUALIFIER] [parent entity])'</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentEntityName" minOccurs="1" maxOccurs="1" type="ParentEntityName">
+        <xs:annotation>
+          <xs:documentation>The name of the parent entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentIndexName" minOccurs="1" maxOccurs="1" type="ParentIndexName">
+        <xs:annotation>
+          <xs:documentation>The name of the parent index</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildCollectionName" minOccurs="0" maxOccurs="1" type="ChildCollectionName">
+        <xs:annotation>
+          <xs:documentation>The name that is used to describe the collection of child entities</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildItemName" minOccurs="0" maxOccurs="1" type="ChildItemName">
+        <xs:annotation>
+          <xs:documentation>The name of a single item within the collection of child entities</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildPropertySeq" minOccurs="0" maxOccurs="1" type="ChildPropertySeq">
+        <xs:annotation>
+          <xs:documentation>The sequence number of the property (of the parent entity) which returns the child entity or the collection of child entities</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildPropertyDescription" minOccurs="0" maxOccurs="1" type="ChildPropertyDescription">
+        <xs:annotation>
+          <xs:documentation>The description of the property (of the parent entity) which is used to access the child entity or the collection of child entities</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildVerbPhrase" minOccurs="0" maxOccurs="1" type="ChildVerbPhrase">
+        <xs:annotation>
+          <xs:documentation>The verb phrase that should appear in statements of the form 'A [parent entity] [VERB PHRASE] [a child entity | a number of child entities]'</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildQualifier" minOccurs="0" maxOccurs="1" type="ChildQualifier">
+        <xs:annotation>
+          <xs:documentation>The qualifier that should appear in statements of the form 'A [parent entity] [verb phrase] [a | a number of] [QUALIFIER] [child entity | child entities]'</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ChildEntityName" minOccurs="1" maxOccurs="1" type="ChildEntityName">
+        <xs:annotation>
+          <xs:documentation>The name of the child Entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ConceptualRelationshipType" minOccurs="0" maxOccurs="1" type="ConceptualRelationshipType">
+        <xs:annotation>
+          <xs:documentation>The type of relationship to be used within conceptual models</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="IsPropagating" minOccurs="0" maxOccurs="1" type="IsPropagating">
+        <xs:annotation>
+          <xs:documentation>Reflects whether the identifying properties of the parent object should be propagated down the object hierarchy</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MinOccurrences" minOccurs="0" maxOccurs="1" type="MinOccurrences">
+        <xs:annotation>
+          <xs:documentation>The minimum permissible number of occurrences of the child Entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="MaxOccurrences" minOccurs="0" maxOccurs="1" type="MaxOccurrences">
+        <xs:annotation>
+          <xs:documentation>The maximum permissible number of occurrences of the child Entity</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="SelectorType" minOccurs="0" maxOccurs="1" type="SelectorType">
+        <xs:annotation>
+          <xs:documentation>The type of control that should be used when collecting data for this field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="RelationshipField" minOccurs="0" maxOccurs="unbounded" type="RelationshipField" />
+      <xs:element name="RelationshipType" minOccurs="0" maxOccurs="1" type="RelationshipType">
+        <xs:annotation>
+          <xs:documentation>The detailed manner in which the relationship is expressed within hierarchical structures such as XML documents or JSON documents</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="LogicalRelationshipField" minOccurs="0" maxOccurs="unbounded" type="LogicalRelationshipField" />
+      <xs:element name="OutputExplicitXmlCollectionElement" minOccurs="0" maxOccurs="1" type="OutputExplicitXmlCollectionElement">
+        <xs:annotation>
+          <xs:documentation>Reflects whether an explicit complex xml element should be used to represent the collection as a whole, within XML renditions</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="LogicalBusinessRelationshipField" minOccurs="0" maxOccurs="unbounded" type="LogicalBusinessRelationshipField" />
+      <xs:element name="BusinessRelationshipField" minOccurs="0" maxOccurs="unbounded" type="BusinessRelationshipField" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="RelationshipField">
+    <xs:annotation>
+      <xs:documentation>A field that appears within a Relationship in order to support navigation between Entities</xs:documentation>
+    </xs:annotation>
+    <xs:all>
+      <xs:element name="ChildFieldName" minOccurs="1" maxOccurs="1" type="ChildFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the child Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="ParentFieldName" minOccurs="1" maxOccurs="1" type="ParentFieldName">
+        <xs:annotation>
+          <xs:documentation>The name of the parent (Index) Field</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+    </xs:all>
+  </xs:complexType>
+  <xs:complexType name="SubType">
+    <xs:annotation>
+      <xs:documentation>A specialised sub type of an entity</xs:documentation>
+    </xs:annotation>
+    <xs:sequence>
+      <xs:element name="SubTypeName" minOccurs="1" maxOccurs="1" type="SubTypeName">
+        <xs:annotation>
+          <xs:documentation>The name of the Sub Type</xs:documentation>
+        </xs:annotation>
+      </xs:element>
+      <xs:element name="SubTypeFieldFamily" minOccurs="0" maxOccurs="unbounded" type="FieldFamilyName" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Model" type="Model">
+    <xs:annotation>
+      <xs:documentation>An abstract description of the concepts that are relevant to a subject area, comprising Entities, Fields, Relationships and other components</xs:documentation>
+    </xs:annotation>
+  </xs:element>
+</xs:schema>

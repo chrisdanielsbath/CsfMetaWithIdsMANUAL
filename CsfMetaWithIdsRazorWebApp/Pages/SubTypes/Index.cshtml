@@ -1,0 +1,47 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.SubTypes.IndexModel
+
+@{
+    ViewData["Title"] = "SubTypes";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    SubTypes
+</p>
+<h1>SubTypes</h1>
+<p>
+    <a asp-page="Create" asp-route-entityId="@Model.EntityId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.SubTypes[0].SubTypeName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SubTypes[0].SubTypeSeqNo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.SubTypes)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.SubTypeName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SubTypeSeqNo)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-subTypeId="@item.SubTypeId">Details</a> |
+                <a asp-page="./Edit" asp-route-subTypeId="@item.SubTypeId">Edit</a> |
+                <a asp-page="./Delete" asp-route-subTypeId="@item.SubTypeId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

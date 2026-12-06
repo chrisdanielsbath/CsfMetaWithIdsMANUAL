@@ -1,0 +1,886 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "CsfMetaWithIdsWebApiMANUAL",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/DomainModels/{modelName}": {
+      "get": {
+        "tags": [
+          "DomainModels"
+        ],
+        "parameters": [
+          {
+            "name": "modelName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "DomainModels"
+        ],
+        "parameters": [
+          {
+            "name": "modelName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DomainModels"
+        ],
+        "parameters": [
+          {
+            "name": "modelName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/api/DomainModels": {
+      "post": {
+        "tags": [
+          "DomainModels"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelDto"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelDto"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ModelDto"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success"
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "Success",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BusinessIndexFieldDto": {
+        "type": "object",
+        "properties": {
+          "FieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "BusinessRelationshipFieldDto": {
+        "type": "object",
+        "properties": {
+          "ChildFieldName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentFieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DataTypeDto": {
+        "type": "object",
+        "properties": {
+          "DataTypeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "SqlServerDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "OracleDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "MySqlDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "MongoDbDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "DotNetDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "JavaDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "XmlDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "ExampleValueAsString": {
+            "type": "string",
+            "nullable": true
+          },
+          "JsonDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "JsonFormat": {
+            "type": "string",
+            "nullable": true
+          },
+          "OpenApiDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "OpenApiFormat": {
+            "type": "string",
+            "nullable": true
+          },
+          "ErsDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "BasicDataType": {
+            "type": "string",
+            "nullable": true
+          },
+          "MinLength": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "MaxLength": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "MinValue": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "MaxValue": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "TotalDigits": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DecimalPlaces": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DatePrecision": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "HasLength": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "HasTotalDigits": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "HasDecimalPlaces": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "HasIdentity": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "HasDatePrecision": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DomainDto": {
+        "type": "object",
+        "properties": {
+          "DomainName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DomainType": {
+            "type": "string",
+            "nullable": true
+          },
+          "DomainDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "DataTypeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "EnumerationName": {
+            "type": "string",
+            "nullable": true
+          },
+          "BasedOnDomainName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ExampleValueAsString": {
+            "type": "string",
+            "nullable": true
+          },
+          "MinLength": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "MaxLength": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "MinValue": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "MaxValue": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "TotalDigits": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DecimalPlaces": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DatePrecision": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EntityDto": {
+        "type": "object",
+        "properties": {
+          "EntityName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DbSchemaName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DbTableName": {
+            "type": "string",
+            "nullable": true
+          },
+          "EntityDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsCollectionItem": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "ToStringExpression": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsCreatable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsUpdatable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsDeletable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "Includes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntityIncludePathDto"
+            },
+            "nullable": true
+          },
+          "Fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldDto"
+            },
+            "nullable": true
+          },
+          "Indexes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/IndexDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EntityIncludePathDto": {
+        "type": "object",
+        "properties": {
+          "IncludePath": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EnumerationDto": {
+        "type": "object",
+        "properties": {
+          "EnumerationName": {
+            "type": "string",
+            "nullable": true
+          },
+          "EnumerationDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "DataTypeName": {
+            "type": "string",
+            "nullable": true
+          },
+          "EnumeratedValues": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EnumerationMemberDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "EnumerationMemberDto": {
+        "type": "object",
+        "properties": {
+          "EnumeratedValue": {
+            "type": "string",
+            "nullable": true
+          },
+          "EnumeratedValueDescription": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "FieldDto": {
+        "type": "object",
+        "properties": {
+          "FieldName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DbColumnName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DomainName": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsNullable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsIdentity": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsUpdatable": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "FieldDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "FieldLabel": {
+            "type": "string",
+            "nullable": true
+          },
+          "ExampleValueAsString": {
+            "type": "string",
+            "nullable": true
+          },
+          "FieldUsage": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsScalarItemField": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsDomainObjectScalarItemField": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsSeqNoField": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "IsDiscriminatorField": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "PropertySeq": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "IsXmlAttribute": {
+            "type": "boolean",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "IndexDto": {
+        "type": "object",
+        "properties": {
+          "IndexName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DbIndexName": {
+            "type": "string",
+            "nullable": true
+          },
+          "IndexType": {
+            "type": "string",
+            "nullable": true
+          },
+          "IndexFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/IndexFieldDto"
+            },
+            "nullable": true
+          },
+          "LogicalIndexFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalIndexFieldDto"
+            },
+            "nullable": true
+          },
+          "LogicalBusinessFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalBusinessIndexFieldDto"
+            },
+            "nullable": true
+          },
+          "BusinessFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BusinessIndexFieldDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "IndexFieldDto": {
+        "type": "object",
+        "properties": {
+          "FieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LogicalBusinessIndexFieldDto": {
+        "type": "object",
+        "properties": {
+          "FieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LogicalBusinessRelationshipFieldDto": {
+        "type": "object",
+        "properties": {
+          "ChildFieldName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentFieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LogicalIndexFieldDto": {
+        "type": "object",
+        "properties": {
+          "FieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "LogicalRelationshipFieldDto": {
+        "type": "object",
+        "properties": {
+          "ChildFieldName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentFieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ModelDto": {
+        "type": "object",
+        "properties": {
+          "ModelName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ModelPurpose": {
+            "type": "string",
+            "nullable": true
+          },
+          "DefaultStringLength": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "DataTypes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DataTypeDto"
+            },
+            "nullable": true
+          },
+          "Enumerations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EnumerationDto"
+            },
+            "nullable": true
+          },
+          "Domains": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DomainDto"
+            },
+            "nullable": true
+          },
+          "Entities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntityDto"
+            },
+            "nullable": true
+          },
+          "Relationships": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RelationshipDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RelationshipDto": {
+        "type": "object",
+        "properties": {
+          "RelationshipName": {
+            "type": "string",
+            "nullable": true
+          },
+          "DbForeignKeyName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentPropertyName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentPropertyDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentPropertySeq": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ParentVerbPhrase": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentQualifier": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentEntityName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentIndexName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ChildCollectionName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ChildItemName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ChildPropertySeq": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "ChildPropertyDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "ChildVerbPhrase": {
+            "type": "string",
+            "nullable": true
+          },
+          "ChildQualifier": {
+            "type": "string",
+            "nullable": true
+          },
+          "ChildEntityName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ConceptualRelationshipType": {
+            "type": "string",
+            "nullable": true
+          },
+          "IsPropagating": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "MinOccurrences": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "MaxOccurrences": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "SelectorType": {
+            "type": "string",
+            "nullable": true
+          },
+          "RelationshipType": {
+            "type": "string",
+            "nullable": true
+          },
+          "OutputExplicitXmlCollectionElement": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "RelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RelationshipFieldDto"
+            },
+            "nullable": true
+          },
+          "LogicalRelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalRelationshipFieldDto"
+            },
+            "nullable": true
+          },
+          "LogicalBusinessRelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalBusinessRelationshipFieldDto"
+            },
+            "nullable": true
+          },
+          "BusinessRelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BusinessRelationshipFieldDto"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "RelationshipFieldDto": {
+        "type": "object",
+        "properties": {
+          "ChildFieldName": {
+            "type": "string",
+            "nullable": true
+          },
+          "ParentFieldName": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "Date": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "TemperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "TemperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "Summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

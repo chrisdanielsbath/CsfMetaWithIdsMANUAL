@@ -1,0 +1,69 @@
+@page "/BusinessIndexFields/{businessIndexFieldId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.BusinessIndexFields.DetailsModel
+
+@{
+    ViewData["Title"] = "BusinessField Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">BusinessFields</a> &gt;
+    @Model.BusinessIndexField.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.BusinessIndexField.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-businessIndexFieldId="@Model.BusinessIndexField.BusinessIndexFieldId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="BusinessIndexField.BusinessIndexFieldId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.BusinessIndexFieldId" class="control-label"></label>
+                <input asp-for="BusinessIndexField.BusinessIndexFieldId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.IndexValueString" class="control-label"></label>
+                <input asp-for="BusinessIndexField.IndexValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.FieldValueString" class="control-label"></label>
+                <input asp-for="BusinessIndexField.FieldValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.SeqNo" class="control-label"></label>
+                <input asp-for="BusinessIndexField.SeqNo" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.BusinessIndexField.SeqNo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.BusinessIndexField.SeqNo)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.BusinessIndexField.IndexValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.BusinessIndexField.IndexValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.BusinessIndexField.FieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.BusinessIndexField.FieldValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-businessIndexFieldId="@Model.BusinessIndexField.BusinessIndexFieldId">Edit</a> |
+    <a asp-page="./Index" asp-route-indexId="@Model.IndexId">Back to List</a>
+</div>

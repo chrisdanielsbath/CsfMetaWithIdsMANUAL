@@ -1,0 +1,219 @@
+@page "/Fields/{fieldId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Fields.DetailsModel
+
+@{
+    ViewData["Title"] = "Field Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">Fields</a> &gt;
+    @Model.Field.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.Field.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-fieldId="@Model.Field.FieldId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Field.FieldId" />
+            <h4>Scalar Properties</h4>
+            <div class="form-group">
+                <label asp-for="Field.FieldId" class="control-label"></label>
+                <input asp-for="Field.FieldId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.FieldName" class="control-label"></label>
+                <input asp-for="Field.FieldName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.DbColumnName" class="control-label"></label>
+                <input asp-for="Field.DbColumnName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.DomainValueString" class="control-label"></label>
+                <input asp-for="Field.DomainValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsIdentity" class="control-label"></label>
+                <input asp-for="Field.IsIdentity" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.FieldDescription" class="control-label"></label>
+                <input asp-for="Field.FieldDescription" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.FieldLabel" class="control-label"></label>
+                <input asp-for="Field.FieldLabel" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.ExampleValueAsString" class="control-label"></label>
+                <input asp-for="Field.ExampleValueAsString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.FieldUsage" class="control-label"></label>
+                <input asp-for="Field.FieldUsage" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsScalarFieldToSerialiseInPersistenceModel" class="control-label"></label>
+                <input asp-for="Field.IsScalarFieldToSerialiseInPersistenceModel" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsScalarFieldToSerialiseInDomainModel" class="control-label"></label>
+                <input asp-for="Field.IsScalarFieldToSerialiseInDomainModel" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsSeqNoField" class="control-label"></label>
+                <input asp-for="Field.IsSeqNoField" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsDiscriminatorField" class="control-label"></label>
+                <input asp-for="Field.IsDiscriminatorField" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.FieldFamilyValueString" class="control-label"></label>
+                <input asp-for="Field.FieldFamilyValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsXmlAttribute" class="control-label"></label>
+                <input asp-for="Field.IsXmlAttribute" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Common Properties</h4>
+            <div class="form-group">
+                <label asp-for="Field.EntityValueString" class="control-label"></label>
+                <input asp-for="Field.EntityValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsNullable" class="control-label"></label>
+                <input asp-for="Field.IsNullable" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.IsUpdatable" class="control-label"></label>
+                <input asp-for="Field.IsUpdatable" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Field.PropertySeq" class="control-label"></label>
+                <input asp-for="Field.PropertySeq" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.FieldName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.FieldName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.DbColumnName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.DbColumnName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsNullable)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsNullable)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsIdentity)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsIdentity)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsUpdatable)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsUpdatable)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.FieldDescription)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.FieldDescription)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.FieldLabel)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.FieldLabel)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.ExampleValueAsString)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.ExampleValueAsString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.FieldUsage)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.FieldUsage)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsScalarFieldToSerialiseInPersistenceModel)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsScalarFieldToSerialiseInPersistenceModel)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsScalarFieldToSerialiseInDomainModel)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsScalarFieldToSerialiseInDomainModel)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsSeqNoField)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsSeqNoField)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsDiscriminatorField)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsDiscriminatorField)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.PropertySeq)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.PropertySeq)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.IsXmlAttribute)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Field.IsXmlAttribute)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.EntityValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Field.EntityValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.DomainValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Field.DomainValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Field.FieldFamilyValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Field.FieldFamilyValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-fieldId="@Model.Field.FieldId">Edit</a> |
+    <a asp-page="./Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+</div>

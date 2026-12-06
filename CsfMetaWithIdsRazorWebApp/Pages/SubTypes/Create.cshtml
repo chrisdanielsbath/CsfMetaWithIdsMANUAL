@@ -1,0 +1,51 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.SubTypes.CreateModel
+
+@{
+    ViewData["Title"] = "Create SubType";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">SubTypes</a> &gt;
+    New SubType
+</p>
+<h1>Create</h1>
+
+<h3>New SubType</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="SubType.EntityKeyString" class="control-label"></label>
+                <select asp-for="SubType.EntityKeyString" class="form-control" asp-items="Model.EntitySL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="SubType.EntityKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SubType.SubTypeName" class="control-label"></label>
+                <input asp-for="SubType.SubTypeName" class="form-control" />
+                <span asp-validation-for="SubType.SubTypeName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="SubType.SubTypeSeqNo" class="control-label"></label>
+                <input asp-for="SubType.SubTypeSeqNo" class="form-control" />
+                <span asp-validation-for="SubType.SubTypeSeqNo" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

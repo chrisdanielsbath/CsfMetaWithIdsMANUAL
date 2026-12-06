@@ -1,0 +1,58 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Enumerations.IndexModel
+
+@{
+    ViewData["Title"] = "Enumerations";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    Enumerations
+</p>
+<h1>Enumerations</h1>
+<p>
+    <a asp-page="Create" asp-route-modelId="@Model.ModelId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Enumerations[0].ModelValueString)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Enumerations[0].EnumerationName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Enumerations[0].EnumerationDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Enumerations[0].DataTypeValueString)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Enumerations)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ModelValueString)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EnumerationName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.EnumerationDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DataTypeValueString)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-enumerationId="@item.EnumerationId">Details</a> |
+                <a asp-page="./Edit" asp-route-enumerationId="@item.EnumerationId">Edit</a> |
+                <a asp-page="./Delete" asp-route-enumerationId="@item.EnumerationId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

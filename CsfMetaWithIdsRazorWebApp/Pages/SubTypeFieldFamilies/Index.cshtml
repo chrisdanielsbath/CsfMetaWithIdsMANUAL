@@ -1,0 +1,54 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.SubTypeFieldFamilies.IndexModel
+
+@{
+    ViewData["Title"] = "SubTypeFieldFamilies";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../SubTypes/Details" asp-route-subTypeId="@Model.Breadcrumb_SubType_SubTypeId">@Model.Breadcrumb_SubType_ValueString</a> &gt;
+    SubTypeFieldFamilies
+</p>
+<h1>SubTypeFieldFamilies</h1>
+<p>
+    <a asp-page="Create" asp-route-subTypeId="@Model.SubTypeId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.SubTypeFieldFamilies[0].SubTypeValueString)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SubTypeFieldFamilies[0].FieldFamilyValueString)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.SubTypeFieldFamilies[0].SubTypeFieldFamilySeqNo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.SubTypeFieldFamilies)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.SubTypeValueString)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FieldFamilyValueString)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SubTypeFieldFamilySeqNo)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-subTypeFieldFamilyId="@item.SubTypeFieldFamilyId">Details</a> |
+                <a asp-page="./Edit" asp-route-subTypeFieldFamilyId="@item.SubTypeFieldFamilyId">Edit</a> |
+                <a asp-page="./Delete" asp-route-subTypeFieldFamilyId="@item.SubTypeFieldFamilyId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

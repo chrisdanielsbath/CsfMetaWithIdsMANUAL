@@ -1,0 +1,227 @@
+{
+  "Models": [
+    {
+      "ModelId": 2345,
+      "ModelName": "MyModel",
+      "ModelPurpose": "Blueprint",
+      "DefaultStringLength": 200,
+      "DataTypes": [
+        {
+          "DataTypeId": 123,
+          "DataTypeName": "MyDataType",
+          "SqlServerDataType": "binary",
+          "OracleDataType": "raw",
+          "MySqlDataType": "binary",
+          "MongoDbDataType": "binData",
+          "DotNetDataType": "byte[]",
+          "JavaDataType": "byte[]",
+          "XmlDataType": "xs:base64Binary",
+          "ExampleValueAsString": "a1b2c3d4",
+          "JsonDataType": "String",
+          "JsonFormat": "date-time",
+          "OpenApiDataType": "String",
+          "OpenApiFormat": "date-time",
+          "ErsDataType": "BINARY",
+          "BasicDataType": "Binary",
+          "MinLength": 1,
+          "MaxLength": 4000,
+          "MinValue": 1,
+          "MaxValue": 4000,
+          "TotalDigits": 5,
+          "DecimalPlaces": 2,
+          "DatePrecision": 7,
+          "HasLength": true,
+          "HasTotalDigits": true,
+          "HasDecimalPlaces": true,
+          "HasIdentity": true,
+          "HasDatePrecision": true
+        }
+      ],
+      "Enumerations": [
+        {
+          "EnumerationId": 789,
+          "EnumerationName": "MyEnumeration",
+          "EnumerationDescription": "My Enumeration Description",
+          "DataTypeId": 123,
+          "EnumeratedValues": [
+            {
+              "EnumerationMemberId": 1,
+              "EnumeratedValue": "MyValue",
+              "EnumeratedValueDescription": "My Enumerated Value Description"
+            }
+          ]
+        }
+      ],
+      "Domains": [
+        {
+          "DomainId": 234,
+          "DomainName": "MyDomain",
+          "DomainType": "Restriction",
+          "DomainDescription": "MyDomainDescription",
+          "DataTypeId": 123,
+          "EnumerationId": 789,
+          "BasedOnDomainId": 12,
+          "ExampleValueAsString": "a1b2c3d4",
+          "MinLength": 1,
+          "MaxLength": 4000,
+          "MinValue": 1,
+          "MaxValue": 4000,
+          "TotalDigits": 5,
+          "DecimalPlaces": 2,
+          "DatePrecision": 7
+        }
+      ],
+      "Entities": [
+        {
+          "EntityId": 345,
+          "EntityName": "MyEntity",
+          "DbSchemaName": "dbo",
+          "DbTableName": "MyTable",
+          "EntityDescription": "A real-world thing",
+          "IsCollectionItem": true,
+          "ToStringExpression": "{x.}FirstField",
+          "IsCreatable": true,
+          "IsUpdatable": true,
+          "IsDeletable": true,
+          "Includes": [
+            "{x.}ParentEntity"
+          ],
+          "FieldFamilies": [
+            {
+              "FieldFamilyId": 901,
+              "FieldFamilyName": "MyFieldFamily",
+              "FieldFamilySeqNo": 1
+            }
+          ],
+          "SubTypes": [
+            {
+              "SubTypeId": 123,
+              "SubTypeName": "MySubType",
+              "SubTypeSeqNo": 1,
+              "SubTypeFieldFamilies": [
+                901
+              ]
+            }
+          ],
+          "Fields": [
+            {
+              "FieldId": 890,
+              "FieldName": "MyField",
+              "DbColumnName": "MyColumnName",
+              "DomainId": 234,
+              "IsNullable": true,
+              "IsIdentity": true,
+              "IsUpdatable": true,
+              "FieldDescription": "The description of this field",
+              "FieldLabel": "My Field Label",
+              "ExampleValueAsString": "a1b2c3d4",
+              "FieldUsage": "Common",
+              "IsScalarFieldToSerialiseInPersistenceModel": true,
+              "IsScalarFieldToSerialiseInDomainModel": true,
+              "IsSeqNoField": true,
+              "IsDiscriminatorField": true,
+              "FieldFamilyId": 901,
+              "PropertySeq": 1,
+              "IsXmlAttribute": true
+            }
+          ],
+          "Indexes": [
+            {
+              "IndexId": 1234,
+              "IndexName": "MyIndex",
+              "DbIndexName": "PK_Address",
+              "IndexType": "PrimaryKeyLogicalKey",
+              "IndexFields": [
+                {
+                  "IndexFieldId": 901,
+                  "FieldId": 890,
+                  "SeqNo": 1
+                }
+              ],
+              "LogicalIndexFields": [
+                {
+                  "LogicalIndexFieldId": 1,
+                  "FieldId": 890,
+                  "SeqNo": 1
+                }
+              ],
+              "LogicalBusinessFields": [
+                {
+                  "LogicalBusinessIndexFieldId": 1,
+                  "FieldId": 890,
+                  "SeqNo": 1
+                }
+              ],
+              "BusinessFields": [
+                {
+                  "BusinessIndexFieldId": 1,
+                  "FieldId": 890,
+                  "SeqNo": 1
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "Relationships": [
+        {
+          "RelationshipId": 4567,
+          "RelationshipName": "MyRelationship",
+          "DbForeignKeyName": "FK_Child_Parent",
+          "ChildCollectionName": "Children",
+          "ChildItemName": "Child",
+          "ChildPropertySeq": 2,
+          "ChildPropertyDescription": "The children",
+          "ChildVerbPhrase": "is referenced by",
+          "ChildQualifier": "string",
+          "ChildEntityId": 1,
+          "ParentPropertyName": "Parent",
+          "ParentPropertyDescription": "The parent",
+          "ParentPropertySeq": 2,
+          "ParentVerbPhrase": "references",
+          "ParentQualifier": "string",
+          "ParentEntityId": 1,
+          "ParentIndexId": 1,
+          "ChildFieldFamilyId": 901,
+          "ParentFieldFamilyId": 901,
+          "GrandparentQualifier": "string",
+          "ConceptualRelationshipType": "UniqueContainer",
+          "IsPropagating": true,
+          "MinOccurrences": 5,
+          "MaxOccurrences": 5,
+          "SelectorType": "Dropdown",
+          "RelationshipType": "ParentChild",
+          "OutputExplicitXmlCollectionElement": true,
+          "RelationshipFields": [
+            {
+              "RelationshipFieldId": 3456,
+              "ChildFieldId": 1,
+              "ParentIndexFieldId": 1
+            }
+          ],
+          "LogicalRelationshipFields": [
+            {
+              "LogicalRelationshipFieldId": 1,
+              "ChildFieldId": 1,
+              "ParentLogicalIndexFieldId": 1
+            }
+          ],
+          "LogicalBusinessRelationshipFields": [
+            {
+              "LogicalBusinessRelationshipFieldId": 1,
+              "ChildFieldId": 1,
+              "ParentLogicalBusinessIndexFieldId": 1
+            }
+          ],
+          "BusinessRelationshipFields": [
+            {
+              "BusinessRelationshipFieldId": 1,
+              "ChildFieldId": 1,
+              "ParentBusinessIndexFieldId": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

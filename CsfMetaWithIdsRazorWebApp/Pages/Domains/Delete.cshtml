@@ -1,0 +1,126 @@
+@page "/Domains/{domainId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Domains.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete Domain";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Domains</a> &gt;
+    @Model.Domain.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.Domain.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Scalar Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.DomainName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.DomainName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.DomainType)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.DomainType)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.DomainDescription)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.DomainDescription)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.DataTypeValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Domain.DataTypeValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.BasedOnDomainValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Domain.BasedOnDomainValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.ExampleValueAsString)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.ExampleValueAsString)
+        </dd>
+        <h4>Enumeration Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.EnumerationValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Domain.EnumerationValueString)
+        </dd>
+        <h4>String Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.MinLength)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.MinLength)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.MaxLength)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.MaxLength)
+        </dd>
+        <h4>Number Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.MinValue)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.MinValue)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.MaxValue)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.MaxValue)
+        </dd>
+        <h4>Decimal Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.TotalDigits)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.TotalDigits)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.DecimalPlaces)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.DecimalPlaces)
+        </dd>
+        <h4>Date Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.DatePrecision)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Domain.DatePrecision)
+        </dd>
+        <h4>Common Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Domain.ModelValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Domain.ModelValueString)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="Domain.DomainId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+        </div>
+    </form>
+</div>

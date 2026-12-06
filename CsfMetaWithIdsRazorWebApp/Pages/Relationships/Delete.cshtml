@@ -1,0 +1,193 @@
+@page "/Relationships/{relationshipId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Relationships.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete Relationship";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Relationships</a> &gt;
+    @Model.Relationship.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.Relationship.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Object Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.RelationshipName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.RelationshipName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.DbForeignKeyName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.DbForeignKeyName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildCollectionName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ChildCollectionName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildItemName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ChildItemName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildPropertySeq)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ChildPropertySeq)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildPropertyDescription)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ChildPropertyDescription)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildVerbPhrase)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ChildVerbPhrase)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildQualifier)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ChildQualifier)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildEntityValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Relationship.ChildEntityValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentVerbPhrase)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ParentVerbPhrase)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentQualifier)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ParentQualifier)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentEntityValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Relationship.ParentEntityValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentIndexValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Relationship.ParentIndexValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ChildFieldFamilyValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Relationship.ChildFieldFamilyValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentFieldFamilyValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Relationship.ParentFieldFamilyValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.GrandparentQualifier)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.GrandparentQualifier)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.MinOccurrences)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.MinOccurrences)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.MaxOccurrences)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.MaxOccurrences)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.SelectorType)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.SelectorType)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.RelationshipType)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.RelationshipType)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.OutputExplicitXmlCollectionElement)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.OutputExplicitXmlCollectionElement)
+        </dd>
+        <h4>Common Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ModelValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Relationship.ModelValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentPropertyName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ParentPropertyName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentPropertyDescription)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ParentPropertyDescription)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ParentPropertySeq)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ParentPropertySeq)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.ConceptualRelationshipType)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.ConceptualRelationshipType)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Relationship.IsPropagating)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Relationship.IsPropagating)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="Relationship.RelationshipId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+        </div>
+    </form>
+</div>

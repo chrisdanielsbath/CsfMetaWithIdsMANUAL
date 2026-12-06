@@ -1,0 +1,48 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.BusinessIndexFields.IndexModel
+
+@{
+    ViewData["Title"] = "BusinessFields";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    BusinessFields
+</p>
+<h1>BusinessFields</h1>
+<p>
+    <a asp-page="Create" asp-route-indexId="@Model.IndexId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.BusinessIndexFields[0].IndexValueString)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BusinessIndexFields[0].SeqNo)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.BusinessIndexFields)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.IndexValueString)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SeqNo)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-businessIndexFieldId="@item.BusinessIndexFieldId">Details</a> |
+                <a asp-page="./Edit" asp-route-businessIndexFieldId="@item.BusinessIndexFieldId">Edit</a> |
+                <a asp-page="./Delete" asp-route-businessIndexFieldId="@item.BusinessIndexFieldId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

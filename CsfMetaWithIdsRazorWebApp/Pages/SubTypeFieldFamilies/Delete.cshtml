@@ -1,0 +1,50 @@
+@page "/SubTypeFieldFamilies/{subTypeFieldFamilyId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.SubTypeFieldFamilies.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete SubTypeFieldFamily";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../SubTypes/Details" asp-route-subTypeId="@Model.Breadcrumb_SubType_SubTypeId">@Model.Breadcrumb_SubType_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-subTypeId="@Model.SubTypeId">SubTypeFieldFamilies</a> &gt;
+    @Model.SubTypeFieldFamily.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.SubTypeFieldFamily.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.SubTypeFieldFamily.SubTypeValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.SubTypeFieldFamily.SubTypeValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.SubTypeFieldFamily.FieldFamilyValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.SubTypeFieldFamily.FieldFamilyValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.SubTypeFieldFamily.SubTypeFieldFamilySeqNo)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.SubTypeFieldFamily.SubTypeFieldFamilySeqNo)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="SubTypeFieldFamily.SubTypeFieldFamilyId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-subTypeId="@Model.SubTypeId">Back to List</a>
+        </div>
+    </form>
+</div>

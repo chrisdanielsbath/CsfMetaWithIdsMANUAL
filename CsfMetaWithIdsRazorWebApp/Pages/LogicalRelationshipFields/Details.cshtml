@@ -1,0 +1,68 @@
+@page "/LogicalRelationshipFields/{logicalRelationshipFieldId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalRelationshipFields.DetailsModel
+
+@{
+    ViewData["Title"] = "LogicalRelationshipField Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">LogicalRelationshipFields</a> &gt;
+    @Model.LogicalRelationshipField.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.LogicalRelationshipField.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-logicalRelationshipFieldId="@Model.LogicalRelationshipField.LogicalRelationshipFieldId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="LogicalRelationshipField.LogicalRelationshipFieldId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.LogicalRelationshipFieldId" class="control-label"></label>
+                <input asp-for="LogicalRelationshipField.LogicalRelationshipFieldId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.RelationshipValueString" class="control-label"></label>
+                <input asp-for="LogicalRelationshipField.RelationshipValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.ChildFieldValueString" class="control-label"></label>
+                <input asp-for="LogicalRelationshipField.ChildFieldValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalRelationshipField.ParentLogicalIndexFieldValueString" class="control-label"></label>
+                <input asp-for="LogicalRelationshipField.ParentLogicalIndexFieldValueString" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.LogicalRelationshipField.RelationshipValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.LogicalRelationshipField.RelationshipValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.LogicalRelationshipField.ChildFieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.LogicalRelationshipField.ChildFieldValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.LogicalRelationshipField.ParentLogicalIndexFieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.LogicalRelationshipField.ParentLogicalIndexFieldValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-logicalRelationshipFieldId="@Model.LogicalRelationshipField.LogicalRelationshipFieldId">Edit</a> |
+    <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+</div>

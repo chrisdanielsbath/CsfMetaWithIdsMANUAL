@@ -1,0 +1,50 @@
+@page "/LogicalIndexFields/{logicalIndexFieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalIndexFields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete LogicalIndexField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">LogicalIndexFields</a> &gt;
+    @Model.LogicalIndexField.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.LogicalIndexField.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalIndexField.IndexValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalIndexField.IndexValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalIndexField.FieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalIndexField.FieldValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalIndexField.SeqNo)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.LogicalIndexField.SeqNo)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="LogicalIndexField.LogicalIndexFieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-indexId="@Model.IndexId">Back to List</a>
+        </div>
+    </form>
+</div>

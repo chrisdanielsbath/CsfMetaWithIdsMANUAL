@@ -1,0 +1,69 @@
+@page "/SubTypeFieldFamilies/{subTypeFieldFamilyId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.SubTypeFieldFamilies.DetailsModel
+
+@{
+    ViewData["Title"] = "SubTypeFieldFamily Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../SubTypes/Details" asp-route-subTypeId="@Model.Breadcrumb_SubType_SubTypeId">@Model.Breadcrumb_SubType_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-subTypeId="@Model.SubTypeId">SubTypeFieldFamilies</a> &gt;
+    @Model.SubTypeFieldFamily.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.SubTypeFieldFamily.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-subTypeFieldFamilyId="@Model.SubTypeFieldFamily.SubTypeFieldFamilyId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="SubTypeFieldFamily.SubTypeFieldFamilyId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="SubTypeFieldFamily.SubTypeFieldFamilyId" class="control-label"></label>
+                <input asp-for="SubTypeFieldFamily.SubTypeFieldFamilyId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="SubTypeFieldFamily.SubTypeValueString" class="control-label"></label>
+                <input asp-for="SubTypeFieldFamily.SubTypeValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="SubTypeFieldFamily.FieldFamilyValueString" class="control-label"></label>
+                <input asp-for="SubTypeFieldFamily.FieldFamilyValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="SubTypeFieldFamily.SubTypeFieldFamilySeqNo" class="control-label"></label>
+                <input asp-for="SubTypeFieldFamily.SubTypeFieldFamilySeqNo" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.SubTypeFieldFamily.SubTypeFieldFamilySeqNo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.SubTypeFieldFamily.SubTypeFieldFamilySeqNo)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.SubTypeFieldFamily.SubTypeValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.SubTypeFieldFamily.SubTypeValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.SubTypeFieldFamily.FieldFamilyValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.SubTypeFieldFamily.FieldFamilyValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-subTypeFieldFamilyId="@Model.SubTypeFieldFamily.SubTypeFieldFamilyId">Edit</a> |
+    <a asp-page="./Index" asp-route-subTypeId="@Model.SubTypeId">Back to List</a>
+</div>

@@ -1,0 +1,41 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalRelationshipFields.IndexModel
+
+@{
+    ViewData["Title"] = "LogicalRelationshipFields";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    LogicalRelationshipFields
+</p>
+<h1>LogicalRelationshipFields</h1>
+<p>
+    <a asp-page="Create" asp-route-relationshipId="@Model.RelationshipId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.LogicalRelationshipFields[0].ParentLogicalIndexFieldValueString)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.LogicalRelationshipFields)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ParentLogicalIndexFieldValueString)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-logicalRelationshipFieldId="@item.LogicalRelationshipFieldId">Details</a> |
+                <a asp-page="./Edit" asp-route-logicalRelationshipFieldId="@item.LogicalRelationshipFieldId">Edit</a> |
+                <a asp-page="./Delete" asp-route-logicalRelationshipFieldId="@item.LogicalRelationshipFieldId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

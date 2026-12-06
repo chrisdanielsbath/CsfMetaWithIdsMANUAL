@@ -1,0 +1,107 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Fields.IndexModel
+
+@{
+    ViewData["Title"] = "Fields";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    Fields
+</p>
+<h1>Fields</h1>
+<p>
+    <a asp-page="Create" asp-route-entityId="@Model.EntityId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].FieldName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].DbColumnName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].IsIdentity)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].FieldDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].FieldLabel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].ExampleValueAsString)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].FieldUsage)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].IsScalarFieldToSerialiseInPersistenceModel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].IsScalarFieldToSerialiseInDomainModel)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].IsSeqNoField)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].IsDiscriminatorField)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Fields[0].IsXmlAttribute)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Fields)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.FieldName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DbColumnName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsIdentity)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FieldDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FieldLabel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ExampleValueAsString)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FieldUsage)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsScalarFieldToSerialiseInPersistenceModel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsScalarFieldToSerialiseInDomainModel)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsSeqNoField)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsDiscriminatorField)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsXmlAttribute)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-fieldId="@item.FieldId">Details</a> |
+                <a asp-page="./Edit" asp-route-fieldId="@item.FieldId">Edit</a> |
+                <a asp-page="./Delete" asp-route-fieldId="@item.FieldId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

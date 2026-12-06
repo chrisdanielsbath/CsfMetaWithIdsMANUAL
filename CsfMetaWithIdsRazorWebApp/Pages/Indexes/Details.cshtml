@@ -1,0 +1,82 @@
+@page "/Indexes/{indexId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Indexes.DetailsModel
+
+@{
+    ViewData["Title"] = "Index Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">Indexes</a> &gt;
+    @Model.Index.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.Index.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-indexId="@Model.Index.IndexId">Edit</a> |
+    <a asp-page="../IndexFields/Index" asp-route-indexId="@Model.Index.IndexId">IndexFields</a> |
+    <a asp-page="../LogicalIndexFields/Index" asp-route-indexId="@Model.Index.IndexId">LogicalIndexFields</a> |
+    <a asp-page="../LogicalBusinessIndexFields/Index" asp-route-indexId="@Model.Index.IndexId">LogicalBusinessFields</a> |
+    <a asp-page="../BusinessIndexFields/Index" asp-route-indexId="@Model.Index.IndexId">BusinessFields</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Index.IndexId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="Index.IndexId" class="control-label"></label>
+                <input asp-for="Index.IndexId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.EntityValueString" class="control-label"></label>
+                <input asp-for="Index.EntityValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.IndexName" class="control-label"></label>
+                <input asp-for="Index.IndexName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.DbIndexName" class="control-label"></label>
+                <input asp-for="Index.DbIndexName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.IndexType" class="control-label"></label>
+                <input asp-for="Index.IndexType" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Index.IndexName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Index.IndexName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Index.DbIndexName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Index.DbIndexName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Index.IndexType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Index.IndexType)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Index.EntityValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Index.EntityValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-indexId="@Model.Index.IndexId">Edit</a> |
+    <a asp-page="./Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+</div>

@@ -1,0 +1,41 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.BusinessRelationshipFields.IndexModel
+
+@{
+    ViewData["Title"] = "BusinessRelationshipFields";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    BusinessRelationshipFields
+</p>
+<h1>BusinessRelationshipFields</h1>
+<p>
+    <a asp-page="Create" asp-route-relationshipId="@Model.RelationshipId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.BusinessRelationshipFields[0].ParentBusinessIndexFieldValueString)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.BusinessRelationshipFields)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.ParentBusinessIndexFieldValueString)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-businessRelationshipFieldId="@item.BusinessRelationshipFieldId">Details</a> |
+                <a asp-page="./Edit" asp-route-businessRelationshipFieldId="@item.BusinessRelationshipFieldId">Edit</a> |
+                <a asp-page="./Delete" asp-route-businessRelationshipFieldId="@item.BusinessRelationshipFieldId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

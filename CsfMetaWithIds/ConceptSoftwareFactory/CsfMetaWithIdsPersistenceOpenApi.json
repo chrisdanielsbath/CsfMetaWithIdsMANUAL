@@ -1,0 +1,4915 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "CsfMetaWithIds (Persistence)",
+    "description": "RESTful API for the CsfMetaWithIds (Persistence) data model.",
+    "version": "1.0"
+  },
+  "paths": {
+    "/BusinessIndexFields/{businessIndexFieldId}": {
+      "get": {
+        "summary": "Get BusinessIndexField by BusinessIndexFieldId",
+        "description": "Returns a single BusinessIndexField",
+        "operationId": "GetBusinessIndexFieldByBusinessIndexFieldId",
+        "parameters": [
+          {
+            "name": "businessIndexFieldId",
+            "in": "path",
+            "description": "The ID of the BusinessIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BusinessIndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update BusinessIndexField",
+        "description": "Updates the specified BusinessIndexField",
+        "operationId": "UpdateBusinessIndexFieldByBusinessIndexFieldId",
+        "parameters": [
+          {
+            "name": "businessIndexFieldId",
+            "in": "path",
+            "description": "The ID of the BusinessIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "BusinessIndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessIndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessIndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessIndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BusinessIndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete BusinessIndexField",
+        "description": "Deletes the BusinessIndexField that has the specified BusinessIndexFieldId",
+        "operationId": "DeleteBusinessIndexFieldByBusinessIndexFieldId",
+        "parameters": [
+          {
+            "name": "businessIndexFieldId",
+            "in": "path",
+            "description": "The ID of the BusinessIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/BusinessIndexFields": {
+      "post": {
+        "summary": "Add a new BusinessIndexField",
+        "description": "Adds a new BusinessIndexField",
+        "requestBody": {
+          "description": "BusinessIndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessIndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessIndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessIndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BusinessIndexField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/BusinessRelationshipFields/{businessRelationshipFieldId}": {
+      "get": {
+        "summary": "Get BusinessRelationshipField by BusinessRelationshipFieldId",
+        "description": "Returns a single BusinessRelationshipField",
+        "operationId": "GetBusinessRelationshipFieldByBusinessRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "businessRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the BusinessRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BusinessRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update BusinessRelationshipField",
+        "description": "Updates the specified BusinessRelationshipField",
+        "operationId": "UpdateBusinessRelationshipFieldByBusinessRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "businessRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the BusinessRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "BusinessRelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessRelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessRelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessRelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BusinessRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete BusinessRelationshipField",
+        "description": "Deletes the BusinessRelationshipField that has the specified BusinessRelationshipFieldId",
+        "operationId": "DeleteBusinessRelationshipFieldByBusinessRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "businessRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the BusinessRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/BusinessRelationshipFields": {
+      "post": {
+        "summary": "Add a new BusinessRelationshipField",
+        "description": "Adds a new BusinessRelationshipField",
+        "requestBody": {
+          "description": "BusinessRelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessRelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessRelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/BusinessRelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BusinessRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/DataTypes/{dataTypeId}": {
+      "get": {
+        "summary": "Get DataType by DataTypeId",
+        "description": "Returns a single DataType",
+        "operationId": "GetDataTypeByDataTypeId",
+        "parameters": [
+          {
+            "name": "dataTypeId",
+            "in": "path",
+            "description": "The ID of the Data Type",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DataType"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Domains/{domainId}": {
+      "get": {
+        "summary": "Get Domain by DomainId",
+        "description": "Returns a single Domain",
+        "operationId": "GetDomainByDomainId",
+        "parameters": [
+          {
+            "name": "domainId",
+            "in": "path",
+            "description": "The ID of the Domain",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Domain"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Domain",
+        "description": "Updates the specified Domain",
+        "operationId": "UpdateDomainByDomainId",
+        "parameters": [
+          {
+            "name": "domainId",
+            "in": "path",
+            "description": "The ID of the Domain",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Domain object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Domain"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Domain"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Domain"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Domain"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Domain",
+        "description": "Deletes the Domain that has the specified DomainId",
+        "operationId": "DeleteDomainByDomainId",
+        "parameters": [
+          {
+            "name": "domainId",
+            "in": "path",
+            "description": "The ID of the Domain",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Domains": {
+      "post": {
+        "summary": "Add a new Domain",
+        "description": "Adds a new Domain",
+        "requestBody": {
+          "description": "Domain object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Domain"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Domain"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Domain"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Domain"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Entities/{entityId}": {
+      "get": {
+        "summary": "Get Entity by EntityId",
+        "description": "Returns a single Entity",
+        "operationId": "GetEntityByEntityId",
+        "parameters": [
+          {
+            "name": "entityId",
+            "in": "path",
+            "description": "The ID of the Entity",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Entity"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Entity",
+        "description": "Updates the specified Entity",
+        "operationId": "UpdateEntityByEntityId",
+        "parameters": [
+          {
+            "name": "entityId",
+            "in": "path",
+            "description": "The ID of the Entity",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Entity object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Entity"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Entity"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Entity"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Entity"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Entity",
+        "description": "Deletes the Entity that has the specified EntityId",
+        "operationId": "DeleteEntityByEntityId",
+        "parameters": [
+          {
+            "name": "entityId",
+            "in": "path",
+            "description": "The ID of the Entity",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Entities": {
+      "post": {
+        "summary": "Add a new Entity",
+        "description": "Adds a new Entity",
+        "requestBody": {
+          "description": "Entity object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Entity"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Entity"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Entity"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Entity"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/EntityIncludePaths/{entityIncludePathId}": {
+      "get": {
+        "summary": "Get EntityIncludePath by EntityIncludePathId",
+        "description": "Returns a single EntityIncludePath",
+        "operationId": "GetEntityIncludePathByEntityIncludePathId",
+        "parameters": [
+          {
+            "name": "entityIncludePathId",
+            "in": "path",
+            "description": "The ID of the Include Path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityIncludePath"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update EntityIncludePath",
+        "description": "Updates the specified EntityIncludePath",
+        "operationId": "UpdateEntityIncludePathByEntityIncludePathId",
+        "parameters": [
+          {
+            "name": "entityIncludePathId",
+            "in": "path",
+            "description": "The ID of the Include Path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "EntityIncludePath object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntityIncludePath"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntityIncludePath"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntityIncludePath"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityIncludePath"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete EntityIncludePath",
+        "description": "Deletes the EntityIncludePath that has the specified EntityIncludePathId",
+        "operationId": "DeleteEntityIncludePathByEntityIncludePathId",
+        "parameters": [
+          {
+            "name": "entityIncludePathId",
+            "in": "path",
+            "description": "The ID of the Include Path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/EntityIncludePaths": {
+      "post": {
+        "summary": "Add a new EntityIncludePath",
+        "description": "Adds a new EntityIncludePath",
+        "requestBody": {
+          "description": "EntityIncludePath object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntityIncludePath"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntityIncludePath"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EntityIncludePath"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EntityIncludePath"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Enumerations/{enumerationId}": {
+      "get": {
+        "summary": "Get Enumeration by EnumerationId",
+        "description": "Returns a single Enumeration",
+        "operationId": "GetEnumerationByEnumerationId",
+        "parameters": [
+          {
+            "name": "enumerationId",
+            "in": "path",
+            "description": "The ID of the Enumeration",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Enumeration"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Enumeration",
+        "description": "Updates the specified Enumeration",
+        "operationId": "UpdateEnumerationByEnumerationId",
+        "parameters": [
+          {
+            "name": "enumerationId",
+            "in": "path",
+            "description": "The ID of the Enumeration",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Enumeration object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Enumeration"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Enumeration"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Enumeration"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Enumeration"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Enumeration",
+        "description": "Deletes the Enumeration that has the specified EnumerationId",
+        "operationId": "DeleteEnumerationByEnumerationId",
+        "parameters": [
+          {
+            "name": "enumerationId",
+            "in": "path",
+            "description": "The ID of the Enumeration",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Enumerations": {
+      "post": {
+        "summary": "Add a new Enumeration",
+        "description": "Adds a new Enumeration",
+        "requestBody": {
+          "description": "Enumeration object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Enumeration"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Enumeration"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Enumeration"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Enumeration"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/EnumerationMembers/{enumerationMemberId}": {
+      "get": {
+        "summary": "Get EnumerationMember by EnumerationMemberId",
+        "description": "Returns a single EnumerationMember",
+        "operationId": "GetEnumerationMemberByEnumerationMemberId",
+        "parameters": [
+          {
+            "name": "enumerationMemberId",
+            "in": "path",
+            "description": "The ID of the EnumerationMember",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnumerationMember"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update EnumerationMember",
+        "description": "Updates the specified EnumerationMember",
+        "operationId": "UpdateEnumerationMemberByEnumerationMemberId",
+        "parameters": [
+          {
+            "name": "enumerationMemberId",
+            "in": "path",
+            "description": "The ID of the EnumerationMember",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "EnumerationMember object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnumerationMember"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnumerationMember"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnumerationMember"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnumerationMember"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete EnumerationMember",
+        "description": "Deletes the EnumerationMember that has the specified EnumerationMemberId",
+        "operationId": "DeleteEnumerationMemberByEnumerationMemberId",
+        "parameters": [
+          {
+            "name": "enumerationMemberId",
+            "in": "path",
+            "description": "The ID of the EnumerationMember",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/EnumerationMembers": {
+      "post": {
+        "summary": "Add a new EnumerationMember",
+        "description": "Adds a new EnumerationMember",
+        "requestBody": {
+          "description": "EnumerationMember object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnumerationMember"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnumerationMember"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/EnumerationMember"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EnumerationMember"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Fields/{fieldId}": {
+      "get": {
+        "summary": "Get Field by FieldId",
+        "description": "Returns a single Field",
+        "operationId": "GetFieldByFieldId",
+        "parameters": [
+          {
+            "name": "fieldId",
+            "in": "path",
+            "description": "The ID of the Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Field"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Field",
+        "description": "Updates the specified Field",
+        "operationId": "UpdateFieldByFieldId",
+        "parameters": [
+          {
+            "name": "fieldId",
+            "in": "path",
+            "description": "The ID of the Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Field object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Field"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Field"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Field"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Field"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Field",
+        "description": "Deletes the Field that has the specified FieldId",
+        "operationId": "DeleteFieldByFieldId",
+        "parameters": [
+          {
+            "name": "fieldId",
+            "in": "path",
+            "description": "The ID of the Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Fields": {
+      "post": {
+        "summary": "Add a new Field",
+        "description": "Adds a new Field",
+        "requestBody": {
+          "description": "Field object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Field"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Field"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Field"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Field"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/FieldFamilies/{fieldFamilyId}": {
+      "get": {
+        "summary": "Get FieldFamily by FieldFamilyId",
+        "description": "Returns a single FieldFamily",
+        "operationId": "GetFieldFamilyByFieldFamilyId",
+        "parameters": [
+          {
+            "name": "fieldFamilyId",
+            "in": "path",
+            "description": "The ID the Field Family",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FieldFamily"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update FieldFamily",
+        "description": "Updates the specified FieldFamily",
+        "operationId": "UpdateFieldFamilyByFieldFamilyId",
+        "parameters": [
+          {
+            "name": "fieldFamilyId",
+            "in": "path",
+            "description": "The ID the Field Family",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "FieldFamily object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldFamily"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldFamily"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldFamily"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FieldFamily"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete FieldFamily",
+        "description": "Deletes the FieldFamily that has the specified FieldFamilyId",
+        "operationId": "DeleteFieldFamilyByFieldFamilyId",
+        "parameters": [
+          {
+            "name": "fieldFamilyId",
+            "in": "path",
+            "description": "The ID the Field Family",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/FieldFamilies": {
+      "post": {
+        "summary": "Add a new FieldFamily",
+        "description": "Adds a new FieldFamily",
+        "requestBody": {
+          "description": "FieldFamily object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldFamily"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldFamily"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldFamily"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FieldFamily"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Indexes/{indexId}": {
+      "get": {
+        "summary": "Get Index by IndexId",
+        "description": "Returns a single Index",
+        "operationId": "GetIndexByIndexId",
+        "parameters": [
+          {
+            "name": "indexId",
+            "in": "path",
+            "description": "The ID of the Index",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Index"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Index",
+        "description": "Updates the specified Index",
+        "operationId": "UpdateIndexByIndexId",
+        "parameters": [
+          {
+            "name": "indexId",
+            "in": "path",
+            "description": "The ID of the Index",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Index object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Index"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Index"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Index"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Index"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Index",
+        "description": "Deletes the Index that has the specified IndexId",
+        "operationId": "DeleteIndexByIndexId",
+        "parameters": [
+          {
+            "name": "indexId",
+            "in": "path",
+            "description": "The ID of the Index",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Indexes": {
+      "post": {
+        "summary": "Add a new Index",
+        "description": "Adds a new Index",
+        "requestBody": {
+          "description": "Index object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Index"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Index"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Index"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Index"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/IndexFields/{indexFieldId}": {
+      "get": {
+        "summary": "Get IndexField by IndexFieldId",
+        "description": "Returns a single IndexField",
+        "operationId": "GetIndexFieldByIndexFieldId",
+        "parameters": [
+          {
+            "name": "indexFieldId",
+            "in": "path",
+            "description": "The ID of the Index Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update IndexField",
+        "description": "Updates the specified IndexField",
+        "operationId": "UpdateIndexFieldByIndexFieldId",
+        "parameters": [
+          {
+            "name": "indexFieldId",
+            "in": "path",
+            "description": "The ID of the Index Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "IndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete IndexField",
+        "description": "Deletes the IndexField that has the specified IndexFieldId",
+        "operationId": "DeleteIndexFieldByIndexFieldId",
+        "parameters": [
+          {
+            "name": "indexFieldId",
+            "in": "path",
+            "description": "The ID of the Index Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/IndexFields": {
+      "post": {
+        "summary": "Add a new IndexField",
+        "description": "Adds a new IndexField",
+        "requestBody": {
+          "description": "IndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/IndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/IndexField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/LogicalBusinessIndexFields/{logicalBusinessIndexFieldId}": {
+      "get": {
+        "summary": "Get LogicalBusinessIndexField by LogicalBusinessIndexFieldId",
+        "description": "Returns a single LogicalBusinessIndexField",
+        "operationId": "GetLogicalBusinessIndexFieldByLogicalBusinessIndexFieldId",
+        "parameters": [
+          {
+            "name": "logicalBusinessIndexFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalBusinessIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalBusinessIndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update LogicalBusinessIndexField",
+        "description": "Updates the specified LogicalBusinessIndexField",
+        "operationId": "UpdateLogicalBusinessIndexFieldByLogicalBusinessIndexFieldId",
+        "parameters": [
+          {
+            "name": "logicalBusinessIndexFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalBusinessIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "LogicalBusinessIndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessIndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessIndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessIndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalBusinessIndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete LogicalBusinessIndexField",
+        "description": "Deletes the LogicalBusinessIndexField that has the specified LogicalBusinessIndexFieldId",
+        "operationId": "DeleteLogicalBusinessIndexFieldByLogicalBusinessIndexFieldId",
+        "parameters": [
+          {
+            "name": "logicalBusinessIndexFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalBusinessIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/LogicalBusinessIndexFields": {
+      "post": {
+        "summary": "Add a new LogicalBusinessIndexField",
+        "description": "Adds a new LogicalBusinessIndexField",
+        "requestBody": {
+          "description": "LogicalBusinessIndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessIndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessIndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessIndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalBusinessIndexField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/LogicalBusinessRelationshipFields/{logicalBusinessRelationshipFieldId}": {
+      "get": {
+        "summary": "Get LogicalBusinessRelationshipField by LogicalBusinessRelationshipFieldId",
+        "description": "Returns a single LogicalBusinessRelationshipField",
+        "operationId": "GetLogicalBusinessRelationshipFieldByLogicalBusinessRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "logicalBusinessRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalBusinessRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update LogicalBusinessRelationshipField",
+        "description": "Updates the specified LogicalBusinessRelationshipField",
+        "operationId": "UpdateLogicalBusinessRelationshipFieldByLogicalBusinessRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "logicalBusinessRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalBusinessRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "LogicalBusinessRelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete LogicalBusinessRelationshipField",
+        "description": "Deletes the LogicalBusinessRelationshipField that has the specified LogicalBusinessRelationshipFieldId",
+        "operationId": "DeleteLogicalBusinessRelationshipFieldByLogicalBusinessRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "logicalBusinessRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalBusinessRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/LogicalBusinessRelationshipFields": {
+      "post": {
+        "summary": "Add a new LogicalBusinessRelationshipField",
+        "description": "Adds a new LogicalBusinessRelationshipField",
+        "requestBody": {
+          "description": "LogicalBusinessRelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/LogicalIndexFields/{logicalIndexFieldId}": {
+      "get": {
+        "summary": "Get LogicalIndexField by LogicalIndexFieldId",
+        "description": "Returns a single LogicalIndexField",
+        "operationId": "GetLogicalIndexFieldByLogicalIndexFieldId",
+        "parameters": [
+          {
+            "name": "logicalIndexFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalIndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update LogicalIndexField",
+        "description": "Updates the specified LogicalIndexField",
+        "operationId": "UpdateLogicalIndexFieldByLogicalIndexFieldId",
+        "parameters": [
+          {
+            "name": "logicalIndexFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "LogicalIndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalIndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalIndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalIndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalIndexField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete LogicalIndexField",
+        "description": "Deletes the LogicalIndexField that has the specified LogicalIndexFieldId",
+        "operationId": "DeleteLogicalIndexFieldByLogicalIndexFieldId",
+        "parameters": [
+          {
+            "name": "logicalIndexFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalIndexField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/LogicalIndexFields": {
+      "post": {
+        "summary": "Add a new LogicalIndexField",
+        "description": "Adds a new LogicalIndexField",
+        "requestBody": {
+          "description": "LogicalIndexField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalIndexField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalIndexField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalIndexField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalIndexField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/LogicalRelationshipFields/{logicalRelationshipFieldId}": {
+      "get": {
+        "summary": "Get LogicalRelationshipField by LogicalRelationshipFieldId",
+        "description": "Returns a single LogicalRelationshipField",
+        "operationId": "GetLogicalRelationshipFieldByLogicalRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "logicalRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update LogicalRelationshipField",
+        "description": "Updates the specified LogicalRelationshipField",
+        "operationId": "UpdateLogicalRelationshipFieldByLogicalRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "logicalRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "LogicalRelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalRelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalRelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalRelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete LogicalRelationshipField",
+        "description": "Deletes the LogicalRelationshipField that has the specified LogicalRelationshipFieldId",
+        "operationId": "DeleteLogicalRelationshipFieldByLogicalRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "logicalRelationshipFieldId",
+            "in": "path",
+            "description": "The ID of the LogicalRelationshipField",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/LogicalRelationshipFields": {
+      "post": {
+        "summary": "Add a new LogicalRelationshipField",
+        "description": "Adds a new LogicalRelationshipField",
+        "requestBody": {
+          "description": "LogicalRelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalRelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalRelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/LogicalRelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LogicalRelationshipField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Models/{modelId}": {
+      "get": {
+        "summary": "Get Model by ModelId",
+        "description": "Returns a single Model",
+        "operationId": "GetModelByModelId",
+        "parameters": [
+          {
+            "name": "modelId",
+            "in": "path",
+            "description": "The ID of the Model",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Model"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Model",
+        "description": "Updates the specified Model",
+        "operationId": "UpdateModelByModelId",
+        "parameters": [
+          {
+            "name": "modelId",
+            "in": "path",
+            "description": "The ID of the Model",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Model object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Model"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Model"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Model"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Model"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Model",
+        "description": "Deletes the Model that has the specified ModelId",
+        "operationId": "DeleteModelByModelId",
+        "parameters": [
+          {
+            "name": "modelId",
+            "in": "path",
+            "description": "The ID of the Model",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Models": {
+      "post": {
+        "summary": "Add a new Model",
+        "description": "Adds a new Model",
+        "requestBody": {
+          "description": "Model object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Model"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Model"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Model"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Model"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/Relationships/{relationshipId}": {
+      "get": {
+        "summary": "Get Relationship by RelationshipId",
+        "description": "Returns a single Relationship",
+        "operationId": "GetRelationshipByRelationshipId",
+        "parameters": [
+          {
+            "name": "relationshipId",
+            "in": "path",
+            "description": "The ID of the Relationship",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationship"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update Relationship",
+        "description": "Updates the specified Relationship",
+        "operationId": "UpdateRelationshipByRelationshipId",
+        "parameters": [
+          {
+            "name": "relationshipId",
+            "in": "path",
+            "description": "The ID of the Relationship",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "Relationship object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Relationship"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Relationship"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Relationship"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationship"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete Relationship",
+        "description": "Deletes the Relationship that has the specified RelationshipId",
+        "operationId": "DeleteRelationshipByRelationshipId",
+        "parameters": [
+          {
+            "name": "relationshipId",
+            "in": "path",
+            "description": "The ID of the Relationship",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/Relationships": {
+      "post": {
+        "summary": "Add a new Relationship",
+        "description": "Adds a new Relationship",
+        "requestBody": {
+          "description": "Relationship object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Relationship"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Relationship"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Relationship"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Relationship"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/RelationshipFields/{relationshipFieldId}": {
+      "get": {
+        "summary": "Get RelationshipField by RelationshipFieldId",
+        "description": "Returns a single RelationshipField",
+        "operationId": "GetRelationshipFieldByRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "relationshipFieldId",
+            "in": "path",
+            "description": "The ID of the Relationship Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update RelationshipField",
+        "description": "Updates the specified RelationshipField",
+        "operationId": "UpdateRelationshipFieldByRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "relationshipFieldId",
+            "in": "path",
+            "description": "The ID of the Relationship Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "RelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RelationshipField"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete RelationshipField",
+        "description": "Deletes the RelationshipField that has the specified RelationshipFieldId",
+        "operationId": "DeleteRelationshipFieldByRelationshipFieldId",
+        "parameters": [
+          {
+            "name": "relationshipFieldId",
+            "in": "path",
+            "description": "The ID of the Relationship Field",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/RelationshipFields": {
+      "post": {
+        "summary": "Add a new RelationshipField",
+        "description": "Adds a new RelationshipField",
+        "requestBody": {
+          "description": "RelationshipField object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RelationshipField"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RelationshipField"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/RelationshipField"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RelationshipField"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/SubTypes/{subTypeId}": {
+      "get": {
+        "summary": "Get SubType by SubTypeId",
+        "description": "Returns a single SubType",
+        "operationId": "GetSubTypeBySubTypeId",
+        "parameters": [
+          {
+            "name": "subTypeId",
+            "in": "path",
+            "description": "The ID the Sub Type",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubType"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update SubType",
+        "description": "Updates the specified SubType",
+        "operationId": "UpdateSubTypeBySubTypeId",
+        "parameters": [
+          {
+            "name": "subTypeId",
+            "in": "path",
+            "description": "The ID the Sub Type",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "SubType object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubType"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubType"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubType"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubType"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete SubType",
+        "description": "Deletes the SubType that has the specified SubTypeId",
+        "operationId": "DeleteSubTypeBySubTypeId",
+        "parameters": [
+          {
+            "name": "subTypeId",
+            "in": "path",
+            "description": "The ID the Sub Type",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/SubTypes": {
+      "post": {
+        "summary": "Add a new SubType",
+        "description": "Adds a new SubType",
+        "requestBody": {
+          "description": "SubType object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubType"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubType"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubType"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubType"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/SubTypeFieldFamilies/{subTypeFieldFamilyId}": {
+      "get": {
+        "summary": "Get SubTypeFieldFamily by SubTypeFieldFamilyId",
+        "description": "Returns a single SubTypeFieldFamily",
+        "operationId": "GetSubTypeFieldFamilyBySubTypeFieldFamilyId",
+        "parameters": [
+          {
+            "name": "subTypeFieldFamilyId",
+            "in": "path",
+            "description": "The ID the Sub Type/Field Family combination",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubTypeFieldFamily"
+                }
+              }
+            }
+          }
+        }
+      },
+      "put": {
+        "summary": "Update SubTypeFieldFamily",
+        "description": "Updates the specified SubTypeFieldFamily",
+        "operationId": "UpdateSubTypeFieldFamilyBySubTypeFieldFamilyId",
+        "parameters": [
+          {
+            "name": "subTypeFieldFamilyId",
+            "in": "path",
+            "description": "The ID the Sub Type/Field Family combination",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "requestBody": {
+          "description": "SubTypeFieldFamily object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubTypeFieldFamily"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubTypeFieldFamily"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubTypeFieldFamily"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "404": {
+            "description": "Not found"
+          },
+          "200": {
+            "description": "Ok",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubTypeFieldFamily"
+                }
+              }
+            }
+          }
+        }
+      },
+      "delete": {
+        "summary": "Delete SubTypeFieldFamily",
+        "description": "Deletes the SubTypeFieldFamily that has the specified SubTypeFieldFamilyId",
+        "operationId": "DeleteSubTypeFieldFamilyBySubTypeFieldFamilyId",
+        "parameters": [
+          {
+            "name": "subTypeFieldFamilyId",
+            "in": "path",
+            "description": "The ID the Sub Type/Field Family combination",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "404": {
+            "description": "Not found"
+          },
+          "204": {
+            "description": "No Content (i.e. Delete was successful)"
+          }
+        }
+      }
+    },
+    "/SubTypeFieldFamilies": {
+      "post": {
+        "summary": "Add a new SubTypeFieldFamily",
+        "description": "Adds a new SubTypeFieldFamily",
+        "requestBody": {
+          "description": "SubTypeFieldFamily object to be added",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubTypeFieldFamily"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubTypeFieldFamily"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/SubTypeFieldFamily"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "400": {
+            "description": "Bad request"
+          },
+          "201": {
+            "description": "Created",
+            "headers": {
+              "Location": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SubTypeFieldFamily"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "BusinessIndexField": {
+        "required": [
+          "BusinessIndexFieldId",
+          "FieldId",
+          "SeqNo"
+        ],
+        "type": "object",
+        "description": "A field that appears within the business variant of an Index in order to help consumers to find particular records",
+        "properties": {
+          "BusinessIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the BusinessIndexField",
+            "format": "int32",
+            "nullable": false
+          },
+          "FieldId": {
+            "type": "integer",
+            "description": "The ID of the Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "SeqNo": {
+            "type": "integer",
+            "description": "The sequence number that determines the sort order of the current item within lists or collections",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "BusinessRelationshipField": {
+        "required": [
+          "BusinessRelationshipFieldId",
+          "ChildFieldId",
+          "ParentBusinessIndexFieldId"
+        ],
+        "type": "object",
+        "description": "A field that appears within the business variant of a Relationship in order to support navigation between Entities",
+        "properties": {
+          "BusinessRelationshipFieldId": {
+            "type": "integer",
+            "description": "The ID of the BusinessRelationshipField",
+            "format": "int32",
+            "nullable": false
+          },
+          "ChildFieldId": {
+            "type": "integer",
+            "description": "The ID of the child Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentBusinessIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the Parent BusinessIndexField",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "DataType": {
+        "required": [
+          "DataTypeId",
+          "DataTypeName"
+        ],
+        "type": "object",
+        "description": "A basic data type that determines the type of values a scalar variable may take",
+        "properties": {
+          "DataTypeId": {
+            "type": "integer",
+            "description": "The ID of the Data Type",
+            "format": "int32",
+            "nullable": false
+          },
+          "DataTypeName": {
+            "type": "string",
+            "description": "The name of the Data Type",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "SqlServerDataType": {
+            "type": "string",
+            "description": "The name of the corresponding SQL Server data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "OracleDataType": {
+            "type": "string",
+            "description": "The name of the corresponding Oracle data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "MySqlDataType": {
+            "type": "string",
+            "description": "The name of the corresponding MySql data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "MongoDbDataType": {
+            "type": "string",
+            "description": "The name of the corresponding Mongo DB data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "DotNetDataType": {
+            "type": "string",
+            "description": "The name of the corresponding .NET data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "JavaDataType": {
+            "type": "string",
+            "description": "The name of the corresponding Java data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "XmlDataType": {
+            "type": "string",
+            "description": "The name of the corresponding XML data type",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ExampleValueAsString": {
+            "type": "string",
+            "description": "The string representation of an appropriate example value",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "JsonDataType": {
+            "type": "string",
+            "description": "The name of the corresponding JSON data type",
+            "maxLength": 200,
+            "enum": [
+              "String",
+              "Number",
+              "Object",
+              "Array",
+              "Boolean",
+              "Null"
+            ],
+            "nullable": true
+          },
+          "JsonFormat": {
+            "type": "string",
+            "description": "The name of the corresponding JSON format",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "OpenApiDataType": {
+            "type": "string",
+            "description": "The name of the corresponding OpenAPI data type",
+            "maxLength": 200,
+            "enum": [
+              "String",
+              "Number",
+              "Integer",
+              "Boolean",
+              "Array",
+              "Object"
+            ],
+            "nullable": true
+          },
+          "OpenApiFormat": {
+            "type": "string",
+            "description": "The name of the corresponding OpenAPI format",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ErsDataType": {
+            "type": "string",
+            "description": "The name of the corresponding ER/Studio data type",
+            "maxLength": 200,
+            "enum": [
+              "BIGINT",
+              "BINARY",
+              "BIT",
+              "CHAR",
+              "COUNTER",
+              "DATE",
+              "DATETIME",
+              "DATETIMEOFFSET",
+              "DATETIMN",
+              "DECIMAL",
+              "DECIMALN",
+              "DOUBLE_PRECISION",
+              "FLOAT",
+              "FLOATN",
+              "GEOGRAPHY",
+              "GEOMETRY",
+              "HIERARCHYID",
+              "IMAGE_slash_LONG_BINARY",
+              "INTEGER",
+              "INTERVAL",
+              "INTN",
+              "LONG_VARCHAR",
+              "MLSLABEL_slash_VARCHAR",
+              "MONEY",
+              "MONEYN",
+              "NCHAR",
+              "NTEXT_slash_LONG_NVARCHAR",
+              "NUMERIC",
+              "NUMERICN",
+              "NVARCHAR",
+              "PICTURE",
+              "REAL_slash_SMALLFLOAT",
+              "ROWID_slash_VARCHAR",
+              "ROWVERSION",
+              "SERIAL_slash_INTEGER",
+              "SMALLDATETIME",
+              "SMALLINT",
+              "SMALLMONEY",
+              "TEXT",
+              "TIME_slash_DATETIME",
+              "TIMESTAMP_slash_DATE",
+              "TINYINT",
+              "UNIQUEID",
+              "VARBINARY_slash_BLOB",
+              "VARCHAR",
+              "VARIANT",
+              "XML"
+            ],
+            "nullable": true
+          },
+          "BasicDataType": {
+            "type": "string",
+            "description": "The logical data type",
+            "maxLength": 200,
+            "enum": [
+              "String",
+              "Integer",
+              "Decimal",
+              "Date",
+              "Boolean",
+              "Binary",
+              "Xml"
+            ],
+            "nullable": true
+          },
+          "MinLength": {
+            "type": "integer",
+            "description": "The minimum permissible length of a string value, in characters",
+            "format": "int32",
+            "nullable": true
+          },
+          "MaxLength": {
+            "type": "integer",
+            "description": "The maximum permissible length of a string value, in characters",
+            "format": "int32",
+            "nullable": true
+          },
+          "MinValue": {
+            "type": "number",
+            "description": "The minimum permissible numeric value",
+            "format": "double",
+            "multipleOf": 0.001,
+            "nullable": true
+          },
+          "MaxValue": {
+            "type": "number",
+            "description": "The maximum permissible numeric value",
+            "format": "double",
+            "multipleOf": 0.001,
+            "nullable": true
+          },
+          "TotalDigits": {
+            "type": "integer",
+            "description": "The maximum number of digits permitted",
+            "format": "int32",
+            "nullable": true
+          },
+          "DecimalPlaces": {
+            "type": "integer",
+            "description": "The maximum number of decimal places permitted",
+            "format": "int32",
+            "nullable": true
+          },
+          "DatePrecision": {
+            "type": "integer",
+            "description": "The maximum number of decimal places permitted when representing fractions of a second",
+            "format": "int32",
+            "nullable": true
+          },
+          "HasLength": {
+            "type": "boolean",
+            "description": "Reflects whether the data type is one which can have a length limit",
+            "nullable": true
+          },
+          "HasTotalDigits": {
+            "type": "boolean",
+            "description": "Reflects whether the data type is one which can have a limit on the number of digits",
+            "nullable": true
+          },
+          "HasDecimalPlaces": {
+            "type": "boolean",
+            "description": "Reflects whether the data type is one which can have a limit on the number of decimal places",
+            "nullable": true
+          },
+          "HasIdentity": {
+            "type": "boolean",
+            "description": "Reflects whether the data type is one which can be used as an identity",
+            "nullable": true
+          },
+          "HasDatePrecision": {
+            "type": "boolean",
+            "description": "Reflects whether the data type is one which supports a date precision",
+            "nullable": true
+          }
+        }
+      },
+      "Domain": {
+        "required": [
+          "DomainId",
+          "DomainName"
+        ],
+        "type": "object",
+        "description": "A specialised data type that determines the type of values a scalar variable may take",
+        "properties": {
+          "DomainId": {
+            "type": "integer",
+            "description": "The ID of the Domain",
+            "format": "int32",
+            "nullable": false
+          },
+          "DomainName": {
+            "type": "string",
+            "description": "The name of the Domain",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "DomainType": {
+            "type": "string",
+            "description": "The type of domain.  This can be a) a Basic domain, b) a domain corresponding to an Enumeration or, c) a domain that is based on another domain, placing Restrictions upon the allowable values",
+            "maxLength": 200,
+            "enum": [
+              "Basic",
+              "Enumeration",
+              "Restriction"
+            ],
+            "nullable": true
+          },
+          "DomainDescription": {
+            "type": "string",
+            "description": "The default description to be assigned to fields within this domain",
+            "maxLength": 400,
+            "nullable": true
+          },
+          "DataTypeId": {
+            "type": "integer",
+            "description": "The ID of the Data Type",
+            "format": "int32",
+            "nullable": true
+          },
+          "EnumerationId": {
+            "type": "integer",
+            "description": "The ID of the Enumeration",
+            "format": "int32",
+            "nullable": true
+          },
+          "BasedOnDomainId": {
+            "type": "integer",
+            "description": "The ID of the Domain on which the present Domain is based",
+            "format": "int32",
+            "nullable": true
+          },
+          "ExampleValueAsString": {
+            "type": "string",
+            "description": "The string representation of an appropriate example value",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "MinLength": {
+            "type": "integer",
+            "description": "The minimum permissible length of a string value, in characters",
+            "format": "int32",
+            "nullable": true
+          },
+          "MaxLength": {
+            "type": "integer",
+            "description": "The maximum permissible length of a string value, in characters",
+            "format": "int32",
+            "nullable": true
+          },
+          "MinValue": {
+            "type": "number",
+            "description": "The minimum permissible numeric value",
+            "format": "double",
+            "multipleOf": 0.001,
+            "nullable": true
+          },
+          "MaxValue": {
+            "type": "number",
+            "description": "The maximum permissible numeric value",
+            "format": "double",
+            "multipleOf": 0.001,
+            "nullable": true
+          },
+          "TotalDigits": {
+            "type": "integer",
+            "description": "The maximum number of digits permitted",
+            "format": "int32",
+            "nullable": true
+          },
+          "DecimalPlaces": {
+            "type": "integer",
+            "description": "The maximum number of decimal places permitted",
+            "format": "int32",
+            "nullable": true
+          },
+          "DatePrecision": {
+            "type": "integer",
+            "description": "The maximum number of decimal places permitted when representing fractions of a second",
+            "format": "int32",
+            "nullable": true
+          }
+        }
+      },
+      "Entity": {
+        "required": [
+          "EntityId",
+          "EntityName"
+        ],
+        "type": "object",
+        "description": "A class with a set of properties that makes it suitable to represent a particular class of real-world object",
+        "properties": {
+          "EntityId": {
+            "type": "integer",
+            "description": "The ID of the Entity",
+            "format": "int32",
+            "nullable": false
+          },
+          "EntityName": {
+            "type": "string",
+            "description": "The name of the Entity",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "DbSchemaName": {
+            "type": "string",
+            "description": "The name of the database schema",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "DbTableName": {
+            "type": "string",
+            "description": "The name of the database table",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "EntityDescription": {
+            "type": "string",
+            "description": "The definition that describes one instance of the entity, typically starting with one of the words 'A', 'An' or 'Reflects'",
+            "maxLength": 400,
+            "nullable": true
+          },
+          "IsCollectionItem": {
+            "type": "boolean",
+            "description": "Reflects whether the entity represents a object within a collection of objects",
+            "nullable": true
+          },
+          "ToStringExpression": {
+            "type": "string",
+            "description": "The .NET expression that should be used to derive a string represenatation of the entity, optionally involving the string {x.} as a placeholder for the entity itself",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "IsCreatable": {
+            "type": "boolean",
+            "description": "Reflects whether instances of the entity can be created by end users",
+            "nullable": true
+          },
+          "IsUpdatable": {
+            "type": "boolean",
+            "description": "Reflects whether instances of the item can be updated by end users",
+            "nullable": true
+          },
+          "IsDeletable": {
+            "type": "boolean",
+            "description": "Reflects whether instances of the entity can be deleted by end users",
+            "nullable": true
+          },
+          "Includes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EntityIncludePath"
+            }
+          },
+          "FieldFamilies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/FieldFamily"
+            }
+          },
+          "SubTypes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SubType"
+            }
+          },
+          "Fields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Field"
+            }
+          },
+          "Indexes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Index"
+            }
+          }
+        }
+      },
+      "EntityIncludePath": {
+        "type": "string",
+        "description": "A Linq expression, starting from the current entity, that defines an item to be hydrated when hydrating the current entity",
+        "maxLength": 200,
+        "nullable": false
+      },
+      "Enumeration": {
+        "required": [
+          "EnumerationId",
+          "EnumerationName",
+          "DataTypeId"
+        ],
+        "type": "object",
+        "description": "A constrained vocabulary in which each value conveys a particular meaning",
+        "properties": {
+          "EnumerationId": {
+            "type": "integer",
+            "description": "The ID of the Enumeration",
+            "format": "int32",
+            "nullable": false
+          },
+          "EnumerationName": {
+            "type": "string",
+            "description": "The name of the Enumeration, identifying a set of enumerated values",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "EnumerationDescription": {
+            "type": "string",
+            "description": "The description of the Enumeration",
+            "maxLength": 400,
+            "nullable": true
+          },
+          "DataTypeId": {
+            "type": "integer",
+            "description": "The ID of the Data Type",
+            "format": "int32",
+            "nullable": false
+          },
+          "EnumeratedValues": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/EnumerationMember"
+            }
+          }
+        }
+      },
+      "EnumerationMember": {
+        "required": [
+          "EnumerationMemberId",
+          "EnumeratedValue"
+        ],
+        "type": "object",
+        "description": "An item within a constrained vocabulary",
+        "properties": {
+          "EnumerationMemberId": {
+            "type": "integer",
+            "description": "The ID of the EnumerationMember",
+            "format": "int32",
+            "nullable": false
+          },
+          "EnumeratedValue": {
+            "type": "string",
+            "description": "The selected value from the Enumeration, conveying a particular meaning",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "EnumeratedValueDescription": {
+            "type": "string",
+            "description": "The description of the Enumerated Value",
+            "maxLength": 400,
+            "nullable": true
+          }
+        }
+      },
+      "Field": {
+        "required": [
+          "FieldId",
+          "FieldName",
+          "DomainId"
+        ],
+        "type": "object",
+        "description": "A scalar-valued property that appears within a class (i.e. within an Entity)",
+        "properties": {
+          "FieldId": {
+            "type": "integer",
+            "description": "The ID of the Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "FieldName": {
+            "type": "string",
+            "description": "The name of the Field",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "DbColumnName": {
+            "type": "string",
+            "description": "The name of the database column",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "DomainId": {
+            "type": "integer",
+            "description": "The ID of the Domain",
+            "format": "int32",
+            "nullable": false
+          },
+          "IsNullable": {
+            "type": "boolean",
+            "description": "Reflects whether the field accepts null values",
+            "nullable": true
+          },
+          "IsIdentity": {
+            "type": "boolean",
+            "description": "Reflects whether the field contains an auto-generated integer identity value",
+            "nullable": true
+          },
+          "IsUpdatable": {
+            "type": "boolean",
+            "description": "Reflects whether instances of the item can be updated by end users",
+            "nullable": true
+          },
+          "FieldDescription": {
+            "type": "string",
+            "description": "The description of the Field, typically beginning with the word 'The'",
+            "maxLength": 400,
+            "nullable": true
+          },
+          "FieldLabel": {
+            "type": "string",
+            "description": "The label to be displayed next to this field when it appears within user interfaces",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ExampleValueAsString": {
+            "type": "string",
+            "description": "The string representation of an appropriate example value",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "FieldUsage": {
+            "type": "string",
+            "description": "Reflects the way in which the field should be implemented within each model",
+            "maxLength": 200,
+            "enum": [
+              "Common",
+              "Implied",
+              "PersistenceOnly",
+              "ImpliedInPersistenceOnly",
+              "ImpliedInPersistence"
+            ],
+            "nullable": true
+          },
+          "IsScalarFieldToSerialiseInPersistenceModel": {
+            "type": "boolean",
+            "description": "Reflects whether the field holds the scalar value within an entity that exists to represent a scalar value",
+            "nullable": true
+          },
+          "IsScalarFieldToSerialiseInDomainModel": {
+            "type": "boolean",
+            "description": "Reflects whether the field holds the scalar value that can be used to represent a domain object",
+            "nullable": true
+          },
+          "IsSeqNoField": {
+            "type": "boolean",
+            "description": "Reflects whether the field holds the sequence number that determines element ordering",
+            "nullable": true
+          },
+          "IsDiscriminatorField": {
+            "type": "boolean",
+            "description": "Reflects whether the field acts as the discriminator, differentiating between different subtypes",
+            "nullable": true
+          },
+          "FieldFamilyId": {
+            "type": "integer",
+            "description": "The ID the Field Family",
+            "format": "int32",
+            "nullable": true
+          },
+          "PropertySeq": {
+            "type": "integer",
+            "description": "The sequence number that is used to determine the order in which properties should be listed",
+            "format": "int32",
+            "nullable": true
+          },
+          "IsXmlAttribute": {
+            "type": "boolean",
+            "description": "Reflects whether the field should be rendered as an XML Attribute within XML renderings of the entity",
+            "nullable": true
+          }
+        }
+      },
+      "FieldFamily": {
+        "required": [
+          "FieldFamilyId",
+          "FieldFamilyName",
+          "FieldFamilySeqNo"
+        ],
+        "type": "object",
+        "description": "A family of fields within an entity",
+        "properties": {
+          "FieldFamilyId": {
+            "type": "integer",
+            "description": "The ID the Field Family",
+            "format": "int32",
+            "nullable": false
+          },
+          "FieldFamilyName": {
+            "type": "string",
+            "description": "The name of the Field Family",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "FieldFamilySeqNo": {
+            "type": "integer",
+            "description": "The sequence number that determines the sort order of the current item within lists or collections",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "Index": {
+        "required": [
+          "IndexId",
+          "IndexName"
+        ],
+        "type": "object",
+        "description": "An index that makes it easier to find a given record or subset of records within the overall set of records that share the same class (i.e. within a given Entity)",
+        "properties": {
+          "IndexId": {
+            "type": "integer",
+            "description": "The ID of the Index",
+            "format": "int32",
+            "nullable": false
+          },
+          "IndexName": {
+            "type": "string",
+            "description": "The name of the index",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "DbIndexName": {
+            "type": "string",
+            "description": "The name of the database index",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "IndexType": {
+            "type": "string",
+            "description": "The type of index",
+            "maxLength": 200,
+            "enum": [
+              "InversionEntry",
+              "PrimaryKey",
+              "PrimaryKeyLogicalKey",
+              "AlternateKey",
+              "AlternateKeyLogicalKey"
+            ],
+            "nullable": true
+          },
+          "IndexFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/IndexField"
+            }
+          },
+          "LogicalIndexFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalIndexField"
+            }
+          },
+          "LogicalBusinessFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalBusinessIndexField"
+            }
+          },
+          "BusinessFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BusinessIndexField"
+            }
+          }
+        }
+      },
+      "IndexField": {
+        "required": [
+          "IndexFieldId",
+          "FieldId",
+          "SeqNo"
+        ],
+        "type": "object",
+        "description": "A field that appears within an Index in order to help consumers to find particular records",
+        "properties": {
+          "IndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the Index Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "FieldId": {
+            "type": "integer",
+            "description": "The ID of the Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "SeqNo": {
+            "type": "integer",
+            "description": "The sequence number that determines the sort order of the current item within lists or collections",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "LogicalBusinessIndexField": {
+        "required": [
+          "LogicalBusinessIndexFieldId",
+          "FieldId",
+          "SeqNo"
+        ],
+        "type": "object",
+        "description": "A field that appears within the logical business variant of an Index in order to help consumers to find particular records",
+        "properties": {
+          "LogicalBusinessIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the LogicalBusinessIndexField",
+            "format": "int32",
+            "nullable": false
+          },
+          "FieldId": {
+            "type": "integer",
+            "description": "The ID of the Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "SeqNo": {
+            "type": "integer",
+            "description": "The sequence number that determines the sort order of the current item within lists or collections",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "LogicalBusinessRelationshipField": {
+        "required": [
+          "LogicalBusinessRelationshipFieldId",
+          "ChildFieldId",
+          "ParentLogicalBusinessIndexFieldId"
+        ],
+        "type": "object",
+        "description": "A field that appears within the logical business variant of a Relationship in order to support navigation between Entities",
+        "properties": {
+          "LogicalBusinessRelationshipFieldId": {
+            "type": "integer",
+            "description": "The ID of the LogicalBusinessRelationshipField",
+            "format": "int32",
+            "nullable": false
+          },
+          "ChildFieldId": {
+            "type": "integer",
+            "description": "The ID of the child Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentLogicalBusinessIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the Parent LogicalBusinessIndexField",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "LogicalIndexField": {
+        "required": [
+          "LogicalIndexFieldId",
+          "FieldId",
+          "SeqNo"
+        ],
+        "type": "object",
+        "description": "A field that appears within the logical variant of an Index in order to help consumers to find particular records",
+        "properties": {
+          "LogicalIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the LogicalIndexField",
+            "format": "int32",
+            "nullable": false
+          },
+          "FieldId": {
+            "type": "integer",
+            "description": "The ID of the Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "SeqNo": {
+            "type": "integer",
+            "description": "The sequence number that determines the sort order of the current item within lists or collections",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "LogicalRelationshipField": {
+        "required": [
+          "LogicalRelationshipFieldId",
+          "ChildFieldId",
+          "ParentLogicalIndexFieldId"
+        ],
+        "type": "object",
+        "description": "A field that appears within the logical variant of a Relationship in order to support navigation between Entities",
+        "properties": {
+          "LogicalRelationshipFieldId": {
+            "type": "integer",
+            "description": "The ID of the LogicalRelationshipField",
+            "format": "int32",
+            "nullable": false
+          },
+          "ChildFieldId": {
+            "type": "integer",
+            "description": "The ID of the child Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentLogicalIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the Parent LogicalIndexField",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "Model": {
+        "required": [
+          "ModelId",
+          "ModelName",
+          "ModelPurpose"
+        ],
+        "type": "object",
+        "description": "An abstract description of the concepts that are relevant to a subject area, comprising Entities, Fields, Relationships and other components",
+        "properties": {
+          "ModelId": {
+            "type": "integer",
+            "description": "The ID of the Model",
+            "format": "int32",
+            "nullable": false
+          },
+          "ModelName": {
+            "type": "string",
+            "description": "The name of the model",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "ModelPurpose": {
+            "type": "string",
+            "description": "The purpose for which the model has been created.  This can be either a) to act as a Blueprint, b) to describe structures used for Persistence, c) to describe a Domain, or d) to describe a Presentation layer",
+            "maxLength": 200,
+            "enum": [
+              "Blueprint",
+              "Persistence",
+              "Domain",
+              "Presentation"
+            ],
+            "nullable": false
+          },
+          "DefaultStringLength": {
+            "type": "integer",
+            "description": "The default length of a string",
+            "format": "int32",
+            "nullable": true
+          },
+          "DataTypes": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/DataType"
+            }
+          },
+          "Enumerations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Enumeration"
+            }
+          },
+          "Domains": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Domain"
+            }
+          },
+          "Entities": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Entity"
+            }
+          },
+          "Relationships": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Relationship"
+            }
+          }
+        }
+      },
+      "Relationship": {
+        "required": [
+          "RelationshipId",
+          "RelationshipName",
+          "ChildEntityId",
+          "ParentEntityId",
+          "ParentIndexId",
+          "ChildFieldFamilyId",
+          "ParentFieldFamilyId"
+        ],
+        "type": "object",
+        "description": "A relationship that exists between two classes of record (i.e. between two Entities)",
+        "properties": {
+          "RelationshipId": {
+            "type": "integer",
+            "description": "The ID of the Relationship",
+            "format": "int32",
+            "nullable": false
+          },
+          "RelationshipName": {
+            "type": "string",
+            "description": "The name of the Relationship",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "DbForeignKeyName": {
+            "type": "string",
+            "description": "The name of the database foreign key constraint that represents the relationship",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ChildCollectionName": {
+            "type": "string",
+            "description": "The name that is used to describe the collection of child entities",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ChildItemName": {
+            "type": "string",
+            "description": "The name of a single item within the collection of child entities",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ChildPropertySeq": {
+            "type": "integer",
+            "description": "The sequence number of the property (of the parent entity) which returns the child entity or the collection of child entities",
+            "format": "int32",
+            "nullable": true
+          },
+          "ChildPropertyDescription": {
+            "type": "string",
+            "description": "The description of the property (of the parent entity) which is used to access the child entity or the collection of child entities",
+            "maxLength": 400,
+            "nullable": true
+          },
+          "ChildVerbPhrase": {
+            "type": "string",
+            "description": "The verb phrase that should appear in statements of the form 'A [parent entity] [VERB PHRASE] [a child entity | a number of child entities]'",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ChildQualifier": {
+            "type": "string",
+            "description": "The qualifier that should appear in statements of the form 'A [parent entity] [verb phrase] [a | a number of] [QUALIFIER] [child entity | child entities]'",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ChildEntityId": {
+            "type": "integer",
+            "description": "The ID of the child Entity",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentPropertyName": {
+            "type": "string",
+            "description": "The name of the property (of the child entity) which returns the parent entity",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ParentPropertyDescription": {
+            "type": "string",
+            "description": "The description of the property (of the child entity) which returns the parent entity",
+            "maxLength": 400,
+            "nullable": true
+          },
+          "ParentPropertySeq": {
+            "type": "integer",
+            "description": "The sequence number of the property (of the child entity) which returns the parent entity",
+            "format": "int32",
+            "nullable": true
+          },
+          "ParentVerbPhrase": {
+            "type": "string",
+            "description": "The verb phrase that should appear in statements of the form 'A [child entity] [VERB PHRASE] a [parent entity]'",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ParentQualifier": {
+            "type": "string",
+            "description": "The qualifier that should appear in statements of the form 'A [child entity] [verb phrase] a [parent entity] (as a [QUALIFIER] [parent entity])'",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ParentEntityId": {
+            "type": "integer",
+            "description": "The ID of the parent entity",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentIndexId": {
+            "type": "integer",
+            "description": "The ID of the parent index",
+            "format": "int32",
+            "nullable": false
+          },
+          "ChildFieldFamilyId": {
+            "type": "integer",
+            "description": "The ID of the Field Family of which fields that reference the Child Entity are a member",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentFieldFamilyId": {
+            "type": "integer",
+            "description": "The ID of the Field Family of which fields that reference the Parent Entity are a member",
+            "format": "int32",
+            "nullable": false
+          },
+          "GrandparentQualifier": {
+            "type": "string",
+            "description": "The qualifier that should appear in statements of the form 'A [parent entity] [verb phrase] a [grandparent entity] (as a [QUALIFIER] [grandparent entity])'",
+            "maxLength": 200,
+            "nullable": true
+          },
+          "ConceptualRelationshipType": {
+            "type": "string",
+            "description": "The type of relationship to be used within conceptual models",
+            "maxLength": 200,
+            "enum": [
+              "UniqueContainer",
+              "Identifying",
+              "Descriptive"
+            ],
+            "nullable": true
+          },
+          "IsPropagating": {
+            "type": "boolean",
+            "description": "Reflects whether the identifying properties of the parent object should be propagated down the object hierarchy",
+            "nullable": true
+          },
+          "MinOccurrences": {
+            "type": "integer",
+            "description": "The minimum permissible number of occurrences of the child Entity",
+            "format": "int32",
+            "nullable": true
+          },
+          "MaxOccurrences": {
+            "type": "integer",
+            "description": "The maximum permissible number of occurrences of the child Entity",
+            "format": "int32",
+            "nullable": true
+          },
+          "SelectorType": {
+            "type": "string",
+            "description": "The type of control that should be used when collecting data for this field",
+            "maxLength": 200,
+            "enum": [
+              "Dropdown",
+              "Searchable"
+            ],
+            "nullable": true
+          },
+          "RelationshipType": {
+            "type": "string",
+            "description": "The detailed manner in which the relationship is expressed within hierarchical structures such as XML documents or JSON documents",
+            "maxLength": 200,
+            "enum": [
+              "Reference",
+              "ParentChild",
+              "NestedObject",
+              "DescriptiveReference",
+              "Subtype",
+              "UniqueChild",
+              "PassThrough"
+            ],
+            "nullable": true
+          },
+          "OutputExplicitXmlCollectionElement": {
+            "type": "boolean",
+            "description": "Reflects whether an explicit complex xml element should be used to represent the collection as a whole, within XML renditions",
+            "nullable": true
+          },
+          "RelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RelationshipField"
+            }
+          },
+          "LogicalRelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalRelationshipField"
+            }
+          },
+          "LogicalBusinessRelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/LogicalBusinessRelationshipField"
+            }
+          },
+          "BusinessRelationshipFields": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BusinessRelationshipField"
+            }
+          }
+        }
+      },
+      "RelationshipField": {
+        "required": [
+          "RelationshipFieldId",
+          "ChildFieldId",
+          "ParentIndexFieldId"
+        ],
+        "type": "object",
+        "description": "A field that appears within a Relationship in order to support navigation between Entities",
+        "properties": {
+          "RelationshipFieldId": {
+            "type": "integer",
+            "description": "The ID of the Relationship Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "ChildFieldId": {
+            "type": "integer",
+            "description": "The ID of the child Field",
+            "format": "int32",
+            "nullable": false
+          },
+          "ParentIndexFieldId": {
+            "type": "integer",
+            "description": "The ID of the parent Index Field",
+            "format": "int32",
+            "nullable": false
+          }
+        }
+      },
+      "SubType": {
+        "required": [
+          "SubTypeId",
+          "SubTypeName",
+          "SubTypeSeqNo"
+        ],
+        "type": "object",
+        "description": "A specialised sub type of an entity",
+        "properties": {
+          "SubTypeId": {
+            "type": "integer",
+            "description": "The ID the Sub Type",
+            "format": "int32",
+            "nullable": false
+          },
+          "SubTypeName": {
+            "type": "string",
+            "description": "The name of the Sub Type",
+            "maxLength": 200,
+            "nullable": false
+          },
+          "SubTypeSeqNo": {
+            "type": "integer",
+            "description": "The sequence number that determines the sort order of the current item within lists or collections",
+            "format": "int32",
+            "nullable": false
+          },
+          "SubTypeFieldFamilies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/SubTypeFieldFamily"
+            }
+          }
+        }
+      },
+      "SubTypeFieldFamily": {
+        "type": "number",
+        "description": "An association between a Sub Type and a Field Family",
+        "multipleOf": 1.0,
+        "nullable": false
+      }
+    }
+  }
+}

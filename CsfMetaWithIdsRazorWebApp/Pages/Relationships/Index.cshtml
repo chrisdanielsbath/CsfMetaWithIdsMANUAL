@@ -1,0 +1,130 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Relationships.IndexModel
+
+@{
+    ViewData["Title"] = "Relationships";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    Relationships
+</p>
+<h1>Relationships</h1>
+<p>
+    <a asp-page="Create" asp-route-modelId="@Model.ModelId">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].RelationshipName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].DbForeignKeyName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ChildCollectionName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ChildItemName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ChildPropertySeq)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ChildPropertyDescription)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ChildVerbPhrase)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ChildQualifier)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ParentVerbPhrase)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].ParentQualifier)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].GrandparentQualifier)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].MinOccurrences)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].MaxOccurrences)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].SelectorType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].RelationshipType)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Relationships[0].OutputExplicitXmlCollectionElement)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Relationships)
+{
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.RelationshipName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.DbForeignKeyName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChildCollectionName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChildItemName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChildPropertySeq)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChildPropertyDescription)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChildVerbPhrase)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ChildQualifier)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ParentVerbPhrase)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.ParentQualifier)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.GrandparentQualifier)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MinOccurrences)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MaxOccurrences)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.SelectorType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.RelationshipType)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.OutputExplicitXmlCollectionElement)
+            </td>
+            <td>
+                <a asp-page="./Details" asp-route-relationshipId="@item.RelationshipId">Details</a> |
+                <a asp-page="./Edit" asp-route-relationshipId="@item.RelationshipId">Edit</a> |
+                <a asp-page="./Delete" asp-route-relationshipId="@item.RelationshipId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

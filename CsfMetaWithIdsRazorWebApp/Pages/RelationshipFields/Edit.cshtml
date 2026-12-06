@@ -1,0 +1,64 @@
+@page "/RelationshipFields/{relationshipFieldId:int}/Edit"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.RelationshipFields.EditModel
+
+@{
+    ViewData["Title"] = "Edit RelationshipField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">RelationshipFields</a> &gt;
+    @Model.RelationshipField.ValueString
+</p>
+<h1>Edit</h1>
+<h3>@Model.RelationshipField.ValueString</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="RelationshipField.RelationshipFieldId" />
+@if (true)
+{
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="RelationshipField.RelationshipFieldId" class="control-label"></label>
+                <input asp-for="RelationshipField.RelationshipFieldId" class="form-control" disabled="disabled" />
+                <span asp-validation-for="RelationshipField.RelationshipFieldId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RelationshipField.RelationshipKeyString" class="control-label"></label>
+                <select asp-for="RelationshipField.RelationshipKeyString" class="form-control" asp-items="Model.RelationshipSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="RelationshipField.RelationshipKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RelationshipField.ChildFieldKeyString" class="control-label"></label>
+                <select asp-for="RelationshipField.ChildFieldKeyString" class="form-control" asp-items="Model.ChildFieldSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="RelationshipField.ChildFieldKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="RelationshipField.ParentIndexFieldKeyString" class="control-label"></label>
+                <select asp-for="RelationshipField.ParentIndexFieldKeyString" class="form-control" asp-items="Model.ParentIndexFieldSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="RelationshipField.ParentIndexFieldKeyString" class="text-danger"></span>
+            </div>
+}
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Details" asp-route-relationshipFieldId="@Model.RelationshipField.RelationshipFieldId">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

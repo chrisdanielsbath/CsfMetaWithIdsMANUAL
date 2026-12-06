@@ -1,0 +1,312 @@
+@page "/Relationships/{relationshipId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Relationships.DetailsModel
+
+@{
+    ViewData["Title"] = "Relationship Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Relationships</a> &gt;
+    @Model.Relationship.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.Relationship.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-relationshipId="@Model.Relationship.RelationshipId">Edit</a> |
+    <a asp-page="../RelationshipFields/Index" asp-route-relationshipId="@Model.Relationship.RelationshipId">RelationshipFields</a> |
+    <a asp-page="../LogicalRelationshipFields/Index" asp-route-relationshipId="@Model.Relationship.RelationshipId">LogicalRelationshipFields</a> |
+    <a asp-page="../LogicalBusinessRelationshipFields/Index" asp-route-relationshipId="@Model.Relationship.RelationshipId">LogicalBusinessRelationshipFields</a> |
+    <a asp-page="../BusinessRelationshipFields/Index" asp-route-relationshipId="@Model.Relationship.RelationshipId">BusinessRelationshipFields</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Relationship.RelationshipId" />
+            <h4>Object Properties</h4>
+            <div class="form-group">
+                <label asp-for="Relationship.RelationshipId" class="control-label"></label>
+                <input asp-for="Relationship.RelationshipId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.RelationshipName" class="control-label"></label>
+                <input asp-for="Relationship.RelationshipName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.DbForeignKeyName" class="control-label"></label>
+                <input asp-for="Relationship.DbForeignKeyName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildCollectionName" class="control-label"></label>
+                <input asp-for="Relationship.ChildCollectionName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildItemName" class="control-label"></label>
+                <input asp-for="Relationship.ChildItemName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildPropertySeq" class="control-label"></label>
+                <input asp-for="Relationship.ChildPropertySeq" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildPropertyDescription" class="control-label"></label>
+                <input asp-for="Relationship.ChildPropertyDescription" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildVerbPhrase" class="control-label"></label>
+                <input asp-for="Relationship.ChildVerbPhrase" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildQualifier" class="control-label"></label>
+                <input asp-for="Relationship.ChildQualifier" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildEntityValueString" class="control-label"></label>
+                <input asp-for="Relationship.ChildEntityValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentVerbPhrase" class="control-label"></label>
+                <input asp-for="Relationship.ParentVerbPhrase" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentQualifier" class="control-label"></label>
+                <input asp-for="Relationship.ParentQualifier" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentEntityValueString" class="control-label"></label>
+                <input asp-for="Relationship.ParentEntityValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentIndexValueString" class="control-label"></label>
+                <input asp-for="Relationship.ParentIndexValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ChildFieldFamilyValueString" class="control-label"></label>
+                <input asp-for="Relationship.ChildFieldFamilyValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentFieldFamilyValueString" class="control-label"></label>
+                <input asp-for="Relationship.ParentFieldFamilyValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.GrandparentQualifier" class="control-label"></label>
+                <input asp-for="Relationship.GrandparentQualifier" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.MinOccurrences" class="control-label"></label>
+                <input asp-for="Relationship.MinOccurrences" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.MaxOccurrences" class="control-label"></label>
+                <input asp-for="Relationship.MaxOccurrences" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.SelectorType" class="control-label"></label>
+                <input asp-for="Relationship.SelectorType" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.RelationshipType" class="control-label"></label>
+                <input asp-for="Relationship.RelationshipType" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.OutputExplicitXmlCollectionElement" class="control-label"></label>
+                <input asp-for="Relationship.OutputExplicitXmlCollectionElement" class="form-control" disabled="disabled" />
+            </div>
+            <h4>Common Properties</h4>
+            <div class="form-group">
+                <label asp-for="Relationship.ModelValueString" class="control-label"></label>
+                <input asp-for="Relationship.ModelValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentPropertyName" class="control-label"></label>
+                <input asp-for="Relationship.ParentPropertyName" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentPropertyDescription" class="control-label"></label>
+                <input asp-for="Relationship.ParentPropertyDescription" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ParentPropertySeq" class="control-label"></label>
+                <input asp-for="Relationship.ParentPropertySeq" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.ConceptualRelationshipType" class="control-label"></label>
+                <input asp-for="Relationship.ConceptualRelationshipType" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Relationship.IsPropagating" class="control-label"></label>
+                <input asp-for="Relationship.IsPropagating" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.RelationshipName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.RelationshipName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.DbForeignKeyName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.DbForeignKeyName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildCollectionName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ChildCollectionName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildItemName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ChildItemName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildPropertySeq)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ChildPropertySeq)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildPropertyDescription)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ChildPropertyDescription)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildVerbPhrase)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ChildVerbPhrase)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildQualifier)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ChildQualifier)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentPropertyName)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ParentPropertyName)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentPropertyDescription)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ParentPropertyDescription)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentPropertySeq)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ParentPropertySeq)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentVerbPhrase)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ParentVerbPhrase)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentQualifier)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ParentQualifier)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.GrandparentQualifier)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.GrandparentQualifier)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ConceptualRelationshipType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.ConceptualRelationshipType)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.IsPropagating)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.IsPropagating)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.MinOccurrences)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.MinOccurrences)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.MaxOccurrences)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.MaxOccurrences)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.SelectorType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.SelectorType)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.RelationshipType)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.RelationshipType)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.OutputExplicitXmlCollectionElement)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.Relationship.OutputExplicitXmlCollectionElement)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ModelValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Relationship.ModelValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildEntityValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Relationship.ChildEntityValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentEntityValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Relationship.ParentEntityValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentIndexValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Relationship.ParentIndexValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ChildFieldFamilyValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Relationship.ChildFieldFamilyValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.Relationship.ParentFieldFamilyValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.Relationship.ParentFieldFamilyValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-relationshipId="@Model.Relationship.RelationshipId">Edit</a> |
+    <a asp-page="./Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+</div>

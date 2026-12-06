@@ -1,0 +1,49 @@
+@page "/SubTypes/{subTypeId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.SubTypes.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete SubType";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">SubTypes</a> &gt;
+    @Model.SubType.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.SubType.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.SubType.EntityValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.SubType.EntityValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.SubType.SubTypeName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.SubType.SubTypeName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.SubType.SubTypeSeqNo)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.SubType.SubTypeSeqNo)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="SubType.SubTypeId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+        </div>
+    </form>
+</div>

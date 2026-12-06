@@ -1,0 +1,49 @@
+@page "/BusinessRelationshipFields/{businessRelationshipFieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.BusinessRelationshipFields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete BusinessRelationshipField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">BusinessRelationshipFields</a> &gt;
+    @Model.BusinessRelationshipField.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.BusinessRelationshipField.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.BusinessRelationshipField.RelationshipValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.BusinessRelationshipField.RelationshipValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.BusinessRelationshipField.ChildFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.BusinessRelationshipField.ChildFieldValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.BusinessRelationshipField.ParentBusinessIndexFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.BusinessRelationshipField.ParentBusinessIndexFieldValueString)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="BusinessRelationshipField.BusinessRelationshipFieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+        </div>
+    </form>
+</div>

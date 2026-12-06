@@ -1,0 +1,69 @@
+@page "/IndexFields/{indexFieldId:int}"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.IndexFields.DetailsModel
+
+@{
+    ViewData["Title"] = "IndexField Details";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">IndexFields</a> &gt;
+    @Model.IndexField.ValueString
+</p>
+<h1>Details</h1>
+<h3>@Model.IndexField.ValueString</h3>
+<hr />
+<p>
+    <a asp-page="./Edit" asp-route-indexFieldId="@Model.IndexField.IndexFieldId">Edit</a>
+</p>
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="IndexField.IndexFieldId" />
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="IndexField.IndexFieldId" class="control-label"></label>
+                <input asp-for="IndexField.IndexFieldId" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="IndexField.IndexValueString" class="control-label"></label>
+                <input asp-for="IndexField.IndexValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="IndexField.FieldValueString" class="control-label"></label>
+                <input asp-for="IndexField.FieldValueString" class="form-control" disabled="disabled" />
+            </div>
+            <div class="form-group">
+                <label asp-for="IndexField.SeqNo" class="control-label"></label>
+                <input asp-for="IndexField.SeqNo" class="form-control" disabled="disabled" />
+            </div>
+        </form>
+    </div>
+    <!--dl class="row">
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.IndexField.SeqNo)
+        </dt>
+        <dd class="col-sm-10">
+            @Html.DisplayFor(model => model.IndexField.SeqNo)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.IndexField.IndexValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.IndexField.IndexValueString)
+        </dd>
+        <dt class="col-sm-10">
+            @Html.DisplayNameFor(model => model.IndexField.FieldValueString)
+        </dt>
+        <dd class="col-sm-10">
+           @Html.DisplayFor(model => model.IndexField.FieldValueString)
+        </dd>
+    </dl-->
+</div>
+<div>
+    <a asp-page="./Edit" asp-route-indexFieldId="@Model.IndexField.IndexFieldId">Edit</a> |
+    <a asp-page="./Index" asp-route-indexId="@Model.IndexId">Back to List</a>
+</div>

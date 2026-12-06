@@ -1,0 +1,63 @@
+@page "/BusinessIndexFields/{businessIndexFieldId:int}/Edit"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.BusinessIndexFields.EditModel
+
+@{
+    ViewData["Title"] = "Edit BusinessField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">BusinessFields</a> &gt;
+    @Model.BusinessIndexField.ValueString
+</p>
+<h1>Edit</h1>
+<h3>@Model.BusinessIndexField.ValueString</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="BusinessIndexField.BusinessIndexFieldId" />
+@if (true)
+{
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.BusinessIndexFieldId" class="control-label"></label>
+                <input asp-for="BusinessIndexField.BusinessIndexFieldId" class="form-control" disabled="disabled" />
+                <span asp-validation-for="BusinessIndexField.BusinessIndexFieldId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.IndexKeyString" class="control-label"></label>
+                <select asp-for="BusinessIndexField.IndexKeyString" class="form-control" asp-items="Model.IndexSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="BusinessIndexField.IndexKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.FieldKeyString" class="control-label"></label>
+                <select asp-for="BusinessIndexField.FieldKeyString" class="form-control" asp-items="Model.FieldSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="BusinessIndexField.FieldKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="BusinessIndexField.SeqNo" class="control-label"></label>
+                <input asp-for="BusinessIndexField.SeqNo" class="form-control" />
+                <span asp-validation-for="BusinessIndexField.SeqNo" class="text-danger"></span>
+            </div>
+}
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Details" asp-route-businessIndexFieldId="@Model.BusinessIndexField.BusinessIndexFieldId">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

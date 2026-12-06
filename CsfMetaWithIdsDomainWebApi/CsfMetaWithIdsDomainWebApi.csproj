@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>CsfMetaWithIds.CsfMetaWithIdsDb.WebApi</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Class1.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="16.2.0" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CsfMetaWithIdsCommon\CsfMetaWithIdsCommon.csproj" />
+    <ProjectReference Include="..\CsfMetaWithIdsDomainRepositories\CsfMetaWithIdsDomainRepositories.csproj" />
+    <ProjectReference Include="..\CsfMetaWithIdsDomain\CsfMetaWithIdsDomain.csproj" />
+    <ProjectReference Include="..\CsfMetaWithIdsRepositories\CsfMetaWithIdsRepositories.csproj" />
+    <ProjectReference Include="..\CsfMetaWithIds\CsfMetaWithIds.csproj" />
+  </ItemGroup>
+</Project>

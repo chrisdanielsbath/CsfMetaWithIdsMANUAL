@@ -1,0 +1,63 @@
+@page "/LogicalIndexFields/{logicalIndexFieldId:int}/Edit"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalIndexFields.EditModel
+
+@{
+    ViewData["Title"] = "Edit LogicalIndexField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="../Indexes/Details" asp-route-indexId="@Model.Breadcrumb_Index_IndexId">@Model.Breadcrumb_Index_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">LogicalIndexFields</a> &gt;
+    @Model.LogicalIndexField.ValueString
+</p>
+<h1>Edit</h1>
+<h3>@Model.LogicalIndexField.ValueString</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="LogicalIndexField.LogicalIndexFieldId" />
+@if (true)
+{
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="LogicalIndexField.LogicalIndexFieldId" class="control-label"></label>
+                <input asp-for="LogicalIndexField.LogicalIndexFieldId" class="form-control" disabled="disabled" />
+                <span asp-validation-for="LogicalIndexField.LogicalIndexFieldId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalIndexField.IndexKeyString" class="control-label"></label>
+                <select asp-for="LogicalIndexField.IndexKeyString" class="form-control" asp-items="Model.IndexSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="LogicalIndexField.IndexKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalIndexField.FieldKeyString" class="control-label"></label>
+                <select asp-for="LogicalIndexField.FieldKeyString" class="form-control" asp-items="Model.FieldSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="LogicalIndexField.FieldKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="LogicalIndexField.SeqNo" class="control-label"></label>
+                <input asp-for="LogicalIndexField.SeqNo" class="form-control" />
+                <span asp-validation-for="LogicalIndexField.SeqNo" class="text-danger"></span>
+            </div>
+}
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Details" asp-route-logicalIndexFieldId="@Model.LogicalIndexField.LogicalIndexFieldId">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-indexId="@Model.IndexId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

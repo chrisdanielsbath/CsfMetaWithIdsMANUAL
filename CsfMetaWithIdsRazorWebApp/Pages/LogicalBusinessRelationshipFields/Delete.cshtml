@@ -1,0 +1,49 @@
+@page "/LogicalBusinessRelationshipFields/{logicalBusinessRelationshipFieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalBusinessRelationshipFields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete LogicalBusinessRelationshipField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">LogicalBusinessRelationshipFields</a> &gt;
+    @Model.LogicalBusinessRelationshipField.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.LogicalBusinessRelationshipField.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalBusinessRelationshipField.RelationshipValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalBusinessRelationshipField.RelationshipValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalBusinessRelationshipField.ChildFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalBusinessRelationshipField.ChildFieldValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalBusinessRelationshipField.ParentLogicalBusinessIndexFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalBusinessRelationshipField.ParentLogicalBusinessIndexFieldValueString)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="LogicalBusinessRelationshipField.LogicalBusinessRelationshipFieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+        </div>
+    </form>
+</div>

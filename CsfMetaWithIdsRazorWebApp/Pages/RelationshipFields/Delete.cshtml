@@ -1,0 +1,49 @@
+@page "/RelationshipFields/{relationshipFieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.RelationshipFields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete RelationshipField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">RelationshipFields</a> &gt;
+    @Model.RelationshipField.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.RelationshipField.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.RelationshipField.RelationshipValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.RelationshipField.RelationshipValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.RelationshipField.ChildFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.RelationshipField.ChildFieldValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.RelationshipField.ParentIndexFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.RelationshipField.ParentIndexFieldValueString)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="RelationshipField.RelationshipFieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,106 @@
+@page "/Entities/{entityId:int}/Edit"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Entities.EditModel
+
+@{
+    ViewData["Title"] = "Edit Entity";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Entities</a> &gt;
+    @Model.Entity.ValueString
+</p>
+<h1>Edit</h1>
+<h3>@Model.Entity.ValueString</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Entity.EntityId" />
+@if (true)
+{
+            <h4>Object Properties</h4>
+            <div class="form-group">
+                <label asp-for="Entity.EntityId" class="control-label"></label>
+                <input asp-for="Entity.EntityId" class="form-control" disabled="disabled" />
+                <span asp-validation-for="Entity.EntityId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.EntityName" class="control-label"></label>
+                <input asp-for="Entity.EntityName" class="form-control" />
+                <span asp-validation-for="Entity.EntityName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.DbSchemaName" class="control-label"></label>
+                <input asp-for="Entity.DbSchemaName" class="form-control" />
+                <span asp-validation-for="Entity.DbSchemaName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.DbTableName" class="control-label"></label>
+                <input asp-for="Entity.DbTableName" class="form-control" />
+                <span asp-validation-for="Entity.DbTableName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.EntityDescription" class="control-label"></label>
+                <input asp-for="Entity.EntityDescription" class="form-control" />
+                <span asp-validation-for="Entity.EntityDescription" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.IsCollectionItem" class="control-label"></label>
+                <select asp-for="Entity.IsCollectionItem" class="form-control" asp-items="Model.IsCollectionItemSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Entity.IsCollectionItem" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.ToStringExpression" class="control-label"></label>
+                <input asp-for="Entity.ToStringExpression" class="form-control" />
+                <span asp-validation-for="Entity.ToStringExpression" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.IsCreatable" class="control-label"></label>
+                <select asp-for="Entity.IsCreatable" class="form-control" asp-items="Model.IsCreatableSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Entity.IsCreatable" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.IsDeletable" class="control-label"></label>
+                <select asp-for="Entity.IsDeletable" class="form-control" asp-items="Model.IsDeletableSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Entity.IsDeletable" class="text-danger"></span>
+            </div>
+}
+@if (true)
+{
+            <h4>Common Properties</h4>
+            <div class="form-group">
+                <label asp-for="Entity.ModelKeyString" class="control-label"></label>
+                <select asp-for="Entity.ModelKeyString" class="form-control" asp-items="Model.ModelSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Entity.ModelKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Entity.IsUpdatable" class="control-label"></label>
+                <select asp-for="Entity.IsUpdatable" class="form-control" asp-items="Model.IsUpdatableSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Entity.IsUpdatable" class="text-danger"></span>
+            </div>
+}
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Details" asp-route-entityId="@Model.Entity.EntityId">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

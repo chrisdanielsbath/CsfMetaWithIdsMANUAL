@@ -1,0 +1,153 @@
+/****************************
+ * IndexField.java
+ ****************************/
+Package CsfMetaWithIds.entity;
+
+import java.io.Serializable;
+import javax.persistence.Column;
+import javax.persistence.Entity;
+import javax.persistence.Table;
+import javax.persistence.GeneratedValue;
+import javax.persistence.GenerationType;
+import javax.persistence.Id;
+import javax.persistence.JoinColumn;
+import javax.persistence.ManyToOne;
+import javax.persistence.OneToMany;
+import org.hibernate.annotations.Type;
+
+/**
+ * A field that appears within an Index in order to help consumers to find particular records
+ */
+@Entity
+@Table(name = "IndexField", schema = "dbo")
+public class IndexField {
+
+    // Instance Variables region
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "IndexFieldId")
+    private Integer indexFieldId;
+
+    @Column(name = "ModelId")
+    private Integer modelId;
+
+    @Column(name = "ModelName")
+    private String modelName;
+
+    @Column(name = "EntityId")
+    private Integer entityId;
+
+    @Column(name = "EntityName")
+    private String entityName;
+
+    @Column(name = "IndexId")
+    private Integer indexId;
+
+    @Column(name = "IndexName")
+    private String indexName;
+
+    @Column(name = "DataTypeId")
+    private Integer dataTypeId;
+
+    @Column(name = "DataTypeName")
+    private String dataTypeName;
+
+    @Column(name = "FieldId")
+    private Integer fieldId;
+
+    @Column(name = "FieldName")
+    private String fieldName;
+
+    @Column(name = "SeqNo")
+    private Integer seqNo;
+
+    @ManyToOne(fetch=FetchType.LAZY)
+    @JoinColumn(name = "IndexId")
+    private Index index;
+
+    @ManyToOne(fetch=FetchType.LAZY)
+    @JoinColumn(name = "FieldId")
+    private Field field;
+
+    @OneToMany(fetch=FetchType.LAZY, mappedBy="indexField")
+    private Set<RelationshipField> relationshipFields;
+
+    // end of region
+
+    // Instance Properties region
+
+    /**
+     * The ID of the Index Field
+     */
+    public Integer getIndexFieldId {
+        return this.indexFieldId;
+    }
+    public void setIndexFieldId {
+        indexFieldId = value;
+    }
+
+    /**
+     * The ID of the Index
+     */
+    public Integer getIndexId {
+        return this.indexId;
+    }
+    public void setIndexId {
+        indexId = value;
+    }
+
+    /**
+     * The ID of the Field
+     */
+    public Integer getFieldId {
+        return this.fieldId;
+    }
+    public void setFieldId {
+        fieldId = value;
+    }
+
+    /**
+     * The sequence number that determines the sort order of the current item within lists or collections
+     */
+    public Integer getSeqNo {
+        return this.seqNo;
+    }
+    public void setSeqNo {
+        seqNo = value;
+    }
+
+    /**
+     * the associated Index object
+     * that is referenced using the IndexId property
+     */
+    public Index getIndex {
+        return this.index;
+    }
+    public void setIndex {
+        index = value;
+    }
+
+    /**
+     * the associated Field object
+     * that is referenced using the FieldId property
+     */
+    public Field getField {
+        return this.field;
+    }
+    public void setField {
+        field = value;
+    }
+
+    /**
+     * the set of child RelationshipField objects
+     */
+    public Set<RelationshipField> getRelationshipFields {
+        return this.relationshipField;
+    }
+    public void setRelationshipFields {
+        relationshipField = value;
+    }
+
+    // end of region
+}

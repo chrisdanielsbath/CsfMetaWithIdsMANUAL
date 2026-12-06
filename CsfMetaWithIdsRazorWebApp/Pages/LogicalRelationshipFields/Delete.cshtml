@@ -1,0 +1,49 @@
+@page "/LogicalRelationshipFields/{logicalRelationshipFieldId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.LogicalRelationshipFields.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete LogicalRelationshipField";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Relationships/Details" asp-route-relationshipId="@Model.Breadcrumb_Relationship_RelationshipId">@Model.Breadcrumb_Relationship_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-relationshipId="@Model.RelationshipId">LogicalRelationshipFields</a> &gt;
+    @Model.LogicalRelationshipField.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.LogicalRelationshipField.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Default Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalRelationshipField.RelationshipValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalRelationshipField.RelationshipValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalRelationshipField.ChildFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalRelationshipField.ChildFieldValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.LogicalRelationshipField.ParentLogicalIndexFieldValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.LogicalRelationshipField.ParentLogicalIndexFieldValueString)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="LogicalRelationshipField.LogicalRelationshipFieldId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-relationshipId="@Model.RelationshipId">Back to List</a>
+        </div>
+    </form>
+</div>

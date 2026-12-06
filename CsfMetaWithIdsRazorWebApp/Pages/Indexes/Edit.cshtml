@@ -1,0 +1,67 @@
+@page "/Indexes/{indexId:int}/Edit"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Indexes.EditModel
+
+@{
+    ViewData["Title"] = "Edit Index";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="../Entities/Details" asp-route-entityId="@Model.Breadcrumb_Entity_EntityId">@Model.Breadcrumb_Entity_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">Indexes</a> &gt;
+    @Model.Index.ValueString
+</p>
+<h1>Edit</h1>
+<h3>@Model.Index.ValueString</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Index.IndexId" />
+@if (true)
+{
+            <h4>Default Properties</h4>
+            <div class="form-group">
+                <label asp-for="Index.IndexId" class="control-label"></label>
+                <input asp-for="Index.IndexId" class="form-control" disabled="disabled" />
+                <span asp-validation-for="Index.IndexId" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.EntityKeyString" class="control-label"></label>
+                <select asp-for="Index.EntityKeyString" class="form-control" asp-items="Model.EntitySL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Index.EntityKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.IndexName" class="control-label"></label>
+                <input asp-for="Index.IndexName" class="form-control" />
+                <span asp-validation-for="Index.IndexName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.DbIndexName" class="control-label"></label>
+                <input asp-for="Index.DbIndexName" class="form-control" />
+                <span asp-validation-for="Index.DbIndexName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Index.IndexType" class="control-label"></label>
+                <select asp-for="Index.IndexType" class="form-control" asp-items="Model.IndexTypeSL" >
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Index.IndexType" class="text-danger"></span>
+            </div>
+}
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+                <a asp-page="Details" asp-route-indexId="@Model.Index.IndexId">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-entityId="@Model.EntityId">Back to List</a>
+</div>
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

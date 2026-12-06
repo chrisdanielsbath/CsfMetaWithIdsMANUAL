@@ -1,0 +1,91 @@
+@page "/Entities/{entityId:int}/Delete"
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Entities.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete Entity";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Entities</a> &gt;
+    @Model.Entity.ValueString
+</p>
+<h1>Delete</h1>
+
+<h2>Are you sure you want to delete this?</h2>
+<div>
+    <h3>@Model.Entity.ValueString</h3>
+    <hr />
+    <dl class="dl-horizontal">
+        <h4>Object Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.EntityName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.EntityName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.DbSchemaName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.DbSchemaName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.DbTableName)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.DbTableName)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.EntityDescription)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.EntityDescription)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.IsCollectionItem)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.IsCollectionItem)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.ToStringExpression)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.ToStringExpression)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.IsCreatable)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.IsCreatable)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.IsDeletable)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.IsDeletable)
+        </dd>
+        <h4>Common Properties</h4>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.ModelValueString)
+        </dt>
+        <dd>
+           @Html.DisplayFor(model => model.Entity.ModelValueString)
+        </dd>
+        <dt>
+            @Html.DisplayNameFor(model => model.Entity.IsUpdatable)
+        </dt>
+        <dd>
+            @Html.DisplayFor(model => model.Entity.IsUpdatable)
+        </dd>
+    </dl>
+
+    <form method="post">
+        <input type="hidden" asp-for="Entity.EntityId" />
+        <div class="form-actions no-color">
+            <input type="submit" value="Delete" class="btn btn-danger" /> |
+            <a asp-page="./Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+        </div>
+    </form>
+</div>

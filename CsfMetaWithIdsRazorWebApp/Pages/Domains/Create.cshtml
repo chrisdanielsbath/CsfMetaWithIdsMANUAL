@@ -1,0 +1,137 @@
+@page
+@model CsfMetaWithIds.CsfMetaWithIdsDb.RazorWebApp.Pages.Domains.CreateModel
+
+@{
+    ViewData["Title"] = "Create Domain";
+}
+
+<p>
+    <a asp-page="../Models/Details" asp-route-modelId="@Model.Breadcrumb_Model_ModelId">@Model.Breadcrumb_Model_ValueString</a> &gt;
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Domains</a> &gt;
+    New Domain
+</p>
+<h1>Create</h1>
+
+<h3>New Domain</h3>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <h4>Scalar Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.DomainName" class="control-label"></label>
+                <input asp-for="Domain.DomainName" class="form-control" />
+                <span asp-validation-for="Domain.DomainName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DomainType" class="control-label"></label>
+                <select asp-for="Domain.DomainType" class="form-control" asp-items="Model.DomainTypeSL" >
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Domain.DomainType" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DomainDescription" class="control-label"></label>
+                <input asp-for="Domain.DomainDescription" class="form-control" />
+                <span asp-validation-for="Domain.DomainDescription" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DataTypeKeyString" class="control-label"></label>
+                <select asp-for="Domain.DataTypeKeyString" class="form-control" asp-items="Model.DataTypeSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Domain.DataTypeKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.BasedOnDomainValueString" class="control-label"></label>
+                <input asp-for="Domain.BasedOnDomainKeyString" id="hdnBasedOnDomainVal" type="hidden" class="form-control" />
+                <input id="hdnBasedOnDomainText" type="hidden" class="form-control" />
+                <input id="txtBasedOnDomainSearch" asp-for="Domain.BasedOnDomainValueString" type="text" class="form-control" />
+                <select id="selBasedOnDomain" class="form-control" multiple="multiple">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Domain.BasedOnDomainValueString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.ExampleValueAsString" class="control-label"></label>
+                <input asp-for="Domain.ExampleValueAsString" class="form-control" />
+                <span asp-validation-for="Domain.ExampleValueAsString" class="text-danger"></span>
+            </div>
+            <h4>Enumeration Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.EnumerationKeyString" class="control-label"></label>
+                <select asp-for="Domain.EnumerationKeyString" class="form-control" asp-items="Model.EnumerationSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Domain.EnumerationKeyString" class="text-danger"></span>
+            </div>
+            <h4>String Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.MinLength" class="control-label"></label>
+                <input asp-for="Domain.MinLength" class="form-control" />
+                <span asp-validation-for="Domain.MinLength" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.MaxLength" class="control-label"></label>
+                <input asp-for="Domain.MaxLength" class="form-control" />
+                <span asp-validation-for="Domain.MaxLength" class="text-danger"></span>
+            </div>
+            <h4>Number Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.MinValue" class="control-label"></label>
+                <input asp-for="Domain.MinValue" class="form-control" />
+                <span asp-validation-for="Domain.MinValue" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.MaxValue" class="control-label"></label>
+                <input asp-for="Domain.MaxValue" class="form-control" />
+                <span asp-validation-for="Domain.MaxValue" class="text-danger"></span>
+            </div>
+            <h4>Decimal Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.TotalDigits" class="control-label"></label>
+                <input asp-for="Domain.TotalDigits" class="form-control" />
+                <span asp-validation-for="Domain.TotalDigits" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Domain.DecimalPlaces" class="control-label"></label>
+                <input asp-for="Domain.DecimalPlaces" class="form-control" />
+                <span asp-validation-for="Domain.DecimalPlaces" class="text-danger"></span>
+            </div>
+            <h4>Date Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.DatePrecision" class="control-label"></label>
+                <input asp-for="Domain.DatePrecision" class="form-control" />
+                <span asp-validation-for="Domain.DatePrecision" class="text-danger"></span>
+            </div>
+            <h4>Common Properties</h4>
+            <div class="form-group">
+                <label asp-for="Domain.ModelKeyString" class="control-label"></label>
+                <select asp-for="Domain.ModelKeyString" class="form-control" asp-items="Model.ModelSL">
+                    <option value="">None</option>
+                </select>
+                <span asp-validation-for="Domain.ModelKeyString" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+<div>
+    <a asp-page="Index" asp-route-modelId="@Model.ModelId">Back to List</a>
+</div>
+@section Scripts {
+    <script src="~/js/SearchableSelector.js"></script>
+    <script>
+        function getBasedOnDomainQueryString() {
+            return "?modelId=@Model.ModelId";
+        }
+
+        $(document).ready(function () {
+            setupSearch("hdnBasedOnDomainVal", "hdnBasedOnDomainText", "txtBasedOnDomainSearch", "selBasedOnDomain", "Domain", getBasedOnDomainQueryString);
+        });
+    </script>
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
